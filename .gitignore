@@ -1,0 +1,12 @@
+saves/
+backups/
+logs/
+crash-reports/
+local/
+screenshots/
+command_history.txt
+.curseclient
+minecraftinstance.json
+user-prefs.json
+usercache.json
+usernamecache.json

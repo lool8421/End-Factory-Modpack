@@ -1,0 +1,23 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_1"
+	group: "39C2BFDCE2EB65B4"
+	id: "5EC49C65F7DDA1DE"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "0A5DB72BBE4C2241"
+		tasks: [{
+			dimension: "minecraft:the_end"
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "55585C39699869A4"
+			type: "dimension"
+		}]
+		x: -5.0d
+		y: 0.0d
+	}]
+}

@@ -1,0 +1,16 @@
+{
+	chapter.060C90928D7D9D5A.title: "Tier 3"
+	chapter.0D574DE69E2ED3C1.title: "Tier 2"
+	chapter.0F40E87DB3CA8E53.title: "Storage tools"
+	chapter.262D55FAF2E3AA37.title: "Tier 5"
+	chapter.40608CF687C18383.title: "Misc tools"
+	chapter.40D220136E4D6ABA.title: "Tier 4"
+	chapter.4404D3A6A0E9C2A7.title: "Tier 1"
+	chapter.49203C4C8C967B33.title: "Dragon stuff"
+	chapter.50C87AD60DC4EB69.title: "Item transportation"
+	chapter.5EC49C65F7DDA1DE.title: "Tier 0"
+	chapter_group.39C2BFDCE2EB65B4.title: "Progression"
+	chapter_group.57BD7FBE97823163.title: "Utilities"
+	quest.0A5DB72BBE4C2241.quest_desc: ["You're stranded in the void of the end dimension, your objective is to run a cult-factory of endermen to be able to build your own end portal."]
+	task.55585C39699869A4.title: "Welcome to the void"
+}

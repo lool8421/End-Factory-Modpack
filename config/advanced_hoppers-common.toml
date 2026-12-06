@@ -1,0 +1,112 @@
+#The number of ticks between each transfer operation for wooden hoppers.
+# Default: 20
+# Range: > 1
+woodenHopperTransferCooldown = 20
+#The number of ticks between each transfer operation for iron hoppers.
+# Default: 6
+# Range: > 1
+ironHopperTransferCooldown = 6
+#The number of ticks between each transfer operation for golden hoppers.
+# Default: 4
+# Range: > 1
+goldenHopperTransferCooldown = 4
+#The number of ticks between each transfer operation for diamond hoppers.
+# Default: 2
+# Range: > 1
+diamondHopperTransferCooldown = 2
+#The number of ticks between each transfer operation for filtered hoppers.
+# Default: 2
+# Range: > 1
+filteredHopperTransferCooldown = 2
+#The number of ticks between each transfer operation for netherite hoppers.
+# Default: 1
+# Range: > 1
+netheriteHopperTransferCooldown = 1
+#The fluid capacity (in mb) that can be stored in a flopper.
+# Default: 8000
+# Range: > 1
+flopperCapacity = 8000
+#The fluid transfer rate (in mb) of a flopper. This value defaults to the flopper capacity if it exceeds it.
+# Default: 50
+# Range: > 1
+flopperIORate = 50
+#The number of ticks between each transfer operation for copper hoppers.
+# Default: 10
+# Range: > 1
+copperHopperTransferCooldown = 10
+#The number of ticks between each transfer operation for exposed copper hoppers.
+# Default: 12
+# Range: > 1
+exposedCopperHopperTransferCooldown = 12
+#The number of ticks between each transfer operation for weathered copper hoppers.
+# Default: 14
+# Range: > 1
+weatheredCopperHopperTransferCooldown = 14
+#The number of ticks between each transfer operation for oxidized copper hoppers.
+# Default: 16
+# Range: > 1
+oxidizedCopperHopperTransferCooldown = 16
+#The number of ticks between each transfer operation for stack hoppers. Each operation moves a whole stack.
+# Default: 8
+# Range: > 1
+stackHopperTransferCooldown = 8
+#The number of ticks between each void operation for void hoppers.
+# Default: 4
+# Range: > 1
+voidHopperTransferCooldown = 4
+#The number of ticks between each transfer operation for splitter hoppers.
+# Default: 4
+# Range: > 1
+splitterHopperTransferCooldown = 4
+#The number of ticks between each transfer operation for vacuum hoppers.
+# Default: 4
+# Range: > 1
+vacuumHopperTransferCooldown = 4
+#The largest pickup range (in blocks) a vacuum hopper can be set to.
+# Default: 8
+# Range: > 1
+vacuumHopperMaxRange = 8
+#The number of ticks between each pull operation for pulse hoppers.
+# Default: 4
+# Range: > 1
+pulseHopperTransferCooldown = 4
+#The number of ticks between each transfer operation for upward hoppers.
+# Default: 4
+# Range: > 1
+upwardHopperTransferCooldown = 4
+#The number of ticks between each transfer operation for linked hoppers.
+# Default: 4
+# Range: > 1
+linkedHopperTransferCooldown = 4
+#The largest distance (in blocks) between two linked hoppers.
+# Default: 64
+# Range: > 1
+linkedHopperMaxDistance = 64
+#The number of ticks between each experience collection for XP hoppers.
+# Default: 4
+# Range: > 1
+xpHopperCollectInterval = 4
+#The fluid capacity (in mb) of an iron flopper.
+# Default: 16000
+# Range: > 1
+ironFlopperCapacity = 16000
+#The fluid transfer rate (in mb) of an iron flopper.
+# Default: 100
+# Range: > 1
+ironFlopperIORate = 100
+#The fluid capacity (in mb) of a golden flopper.
+# Default: 32000
+# Range: > 1
+goldenFlopperCapacity = 32000
+#The fluid transfer rate (in mb) of a golden flopper.
+# Default: 250
+# Range: > 1
+goldenFlopperIORate = 250
+#The fluid capacity (in mb) of a diamond flopper.
+# Default: 64000
+# Range: > 1
+diamondFlopperCapacity = 64000
+#The fluid transfer rate (in mb) of a diamond flopper.
+# Default: 1000
+# Range: > 1
+diamondFlopperIORate = 1000

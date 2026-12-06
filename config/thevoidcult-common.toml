@@ -1,0 +1,9 @@
+["Datapack settings"]
+	#Specifies custom end world spawn datapack to be loaded automatically upon world creation. 
+	#0 = unchanged world spawn 
+	#1 = central island (this mode removes the initial ender dragon, escape portal and gateway)
+	#2 = outer islands
+	#3 = end void ring (end skyblock experience)
+	# Default: 0
+	# Range: 0 ~ 3
+	DefaultDatapack = 3

@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "tier_3"
 	group: "39C2BFDCE2EB65B4"
+	icon: {
+		id: "thevoidcult:fruit_of_greed"
+	}
 	id: "060C90928D7D9D5A"
 	images: [ ]
 	order_index: 3

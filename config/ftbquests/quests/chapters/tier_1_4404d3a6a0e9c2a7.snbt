@@ -3,9 +3,109 @@
 	default_quest_shape: ""
 	filename: "tier_1_4404d3a6a0e9c2a7"
 	group: "39C2BFDCE2EB65B4"
+	icon: {
+		id: "thevoidcult:fruit_of_sloth"
+	}
 	id: "4404D3A6A0E9C2A7"
 	images: [ ]
 	order_index: 1
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "5333D3CD6A69999E"
+			tasks: [{
+				id: "5D6B6137583757D9"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5333D3CD6A69999E"]
+			id: "1A387359C8629064"
+			tasks: [{
+				id: "1FE8012166C67F9A"
+				item: { count: 1, id: "thevoidcult:cult_leader_staff" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			id: "2557F8AB3B78486A"
+			tasks: [
+				{
+					id: "26EA51F260655A34"
+					item: { count: 1, id: "thevoidcult:fruit_of_greed" }
+					type: "item"
+				}
+				{
+					id: "711A17F9FBCCC1A9"
+					item: { count: 1, id: "thevoidcult:fruit_of_wrath" }
+					type: "item"
+				}
+				{
+					id: "1731271A12215660"
+					item: { count: 1, id: "thevoidcult:fruit_of_pride" }
+					type: "item"
+				}
+				{
+					id: "18F65BEC5A6D6E45"
+					item: { count: 1, id: "thevoidcult:fruit_of_gluttony" }
+					type: "item"
+				}
+				{
+					id: "78FA22FEC91DA383"
+					item: { count: 1, id: "thevoidcult:fruit_of_envy" }
+					type: "item"
+				}
+				{
+					id: "276EB7A6A4BAF04C"
+					item: { count: 1, id: "thevoidcult:fruit_of_sloth" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5333D3CD6A69999E"]
+			id: "3B631F3A15DC4609"
+			tasks: [{
+				id: "3A3FD1B75C15633E"
+				item: { count: 1, id: "thevoidcult:ender_cultist_helmet" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6AD98C2D7C7276DA"]
+			id: "56677723A8B01E66"
+			tasks: [{
+				id: "673AFC8189146768"
+				item: { count: 1, id: "advanced_hoppers:wooden_hopper" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1A387359C8629064"
+				"2557F8AB3B78486A"
+			]
+			icon: {
+				id: "thevoidcult:portal_matter"
+			}
+			id: "6AD98C2D7C7276DA"
+			tasks: [{
+				id: "25997CD34FBE03D9"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+	]
 }

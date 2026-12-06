@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "tier_5"
 	group: "39C2BFDCE2EB65B4"
+	icon: {
+		id: "thevoidcult:fruit_of_wrath"
+	}
 	id: "262D55FAF2E3AA37"
 	images: [ ]
 	order_index: 5

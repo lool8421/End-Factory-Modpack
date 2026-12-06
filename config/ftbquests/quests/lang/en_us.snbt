@@ -12,5 +12,65 @@
 	chapter_group.39C2BFDCE2EB65B4.title: "Progression"
 	chapter_group.57BD7FBE97823163.title: "Utilities"
 	quest.0A5DB72BBE4C2241.quest_desc: ["You're stranded in the void of the end dimension, your objective is to run a cult-factory of endermen to be able to build your own end portal."]
+	quest.1A387359C8629064.quest_desc: [
+		"With this staff, you can right click on recruited endermen to tell them to follow you. "
+		""
+		"Right click on an altar to assign a cultist to it. "
+		""
+		"Shift+click in air to dismiss all following cultists."
+		""
+		"Cultists will also join altars passively, this staff just lets you control them."
+	]
+	quest.1A387359C8629064.title: "Enderman resources department"
+	quest.2557F8AB3B78486A.quest_desc: [
+		"You can craft sin infused chorus fruit which can be consumed for some funny side effects, but more importantly - to recruit endermen."
+		""
+		"Right click on an enderman with this fruit to recruit them into your cult. "
+		""
+		"Note: you cannot recruit endermen while they're angry at you, nor you can give fruit to endermen if they're already a cultist of a corresponding fruit type. Normally you'd need an ender cultist helmet for them to trust you, but because you're an ender dragon in this modpack, it doesn't apply to you."
+		""
+		"Endermen recruited with sin fruit can generate the following:"
+		"- Wrath - mobs (trapped in pearls)"
+		"- Greed - mining loot (recommended first)"
+		"- Envy - building blocks (recommended first)"
+		"- Pride - plants and woods (recommended first)"
+		"- Gluttony - food and enchanting items"
+		"- Sloth - structure loot (can cause clutter)"
+	]
+	quest.2557F8AB3B78486A.title: "Free candy!"
+	quest.2B44E2DBA3DBC422.quest_desc: ["Start off from harvesting some chorus flowers. Remember to cut the flower itself and not the stem, otherwise you may lose it. You can use nearby end rods if you don't know how to fly (or just press G and don't thank me)"]
+	quest.2B44E2DBA3DBC422.title: "Weird wood"
+	quest.3B631F3A15DC4609.quest_desc: ["While hunting endermen, they might lose tolerance towards you over time. This helmet will make sure that they won't attack you when stared at and will let you recruit them if you for some reason decide to become a human. "]
+	quest.5333D3CD6A69999E.quest_desc: [
+		"Since you're now capable of producing items, try to expand your starting island, ideally 30 blocks away so endermen can spawn."
+		""
+		"The resources you can obtain may also be used to craft weapons to fight them. Gather a few of their pearls, You might need at least one and ideally 5 before you proceed."
+	]
+	quest.5333D3CD6A69999E.title: "I thought we're gonna hire them..."
+	quest.56677723A8B01E66.quest_desc: ["Hoppers can be placed above the altar to automatically collect stolen items and funnel them into chests. Wooden hoppers are a cheap early game alternative to standard hoppers."]
+	quest.56677723A8B01E66.title: "Automation already?"
+	quest.6AD98C2D7C7276DA.quest_desc: ["Try to use sin fruit and the cult leader staff to get your first workers running. They will passively run rituals without spending any portal matter, in fact they might produce more of it, letting you spend it on other things."]
+	quest.6AD98C2D7C7276DA.title: "Unpaid workers"
+	quest.6D581692208BE34F.quest_desc: [
+		"With chorus pickaxe, you can mine crying obsidian to construct your first void altar. Make sure to preserve a 3x3 platform of crying obsidian in the center of your starting island because it will be the base for the altar."
+		""
+		"Once you get your altar running, right click on it with portal matter to spend it and steal some other item in exchange. Don't worry, you won't have to keep spending it for long."
+	]
+	quest.6D581692208BE34F.title: "\"Borrowed\" from other dimensions"
+	quest.6F4C2B1121F33DCE.quest_desc: [
+		"Try to use rituals to steal something useful from the overworld, let's say... a piece of oak wood. Right click on it with an empty hand to check its properties. Right click on it with portal matter to turn it into something else."
+		""
+		"Enjoy discovering items you can steal via these altars."
+	]
+	quest.6F4C2B1121F33DCE.title: "Not so weird wood"
+	quest.73B5AC094051CAEB.quest_desc: ["By using chorus fruit, you can craft a pickaxe capable of mining obsidian, however don't think you can use it this freely, its durability is horrible and may randomly teleport you when used."]
+	quest.73B5AC094051CAEB.title: "Starter tools"
+	quest.7959355A088A5FA8.quest_desc: [
+		"As you consume chorus fruit, its teleportation effects may fracture reality, giving you some portal matter. Portal matter is the core crafting component of items from The Void Cult mod."
+		""
+		"You can alternatively get portal matter from killing end-themed mobs."
+	]
+	quest.7959355A088A5FA8.title: "Glitch in the matrix"
+	task.25997CD34FBE03D9.title: "Cultists work at your altar."
 	task.55585C39699869A4.title: "Welcome to the void"
 }

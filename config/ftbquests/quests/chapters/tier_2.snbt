@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "tier_2"
 	group: "39C2BFDCE2EB65B4"
+	icon: {
+		id: "thevoidcult:fruit_of_envy"
+	}
 	id: "0D574DE69E2ED3C1"
 	images: [ ]
 	order_index: 2

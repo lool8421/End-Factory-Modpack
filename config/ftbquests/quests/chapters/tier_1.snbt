@@ -3,21 +3,92 @@
 	default_quest_shape: ""
 	filename: "tier_1"
 	group: "39C2BFDCE2EB65B4"
+	icon: {
+		id: "thevoidcult:fruit_of_pride"
+	}
 	id: "5EC49C65F7DDA1DE"
 	images: [ ]
 	order_index: 0
 	quest_links: [ ]
-	quests: [{
-		id: "0A5DB72BBE4C2241"
-		tasks: [{
-			dimension: "minecraft:the_end"
+	quests: [
+		{
+			id: "0A5DB72BBE4C2241"
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: {
+					id: "minecraft:ender_eye"
+				}
+				id: "55585C39699869A4"
+				type: "dimension"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A5DB72BBE4C2241"]
+			id: "2B44E2DBA3DBC422"
+			tasks: [{
+				count: 10L
+				id: "0E812C3D53DF9E86"
+				item: { count: 1, id: "minecraft:chorus_flower" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B44E2DBA3DBC422"]
 			icon: {
-				id: "minecraft:ender_eye"
+				id: "thevoidcult:chorus_pickaxe"
 			}
-			id: "55585C39699869A4"
-			type: "dimension"
-		}]
-		x: -5.0d
-		y: 0.0d
-	}]
+			id: "73B5AC094051CAEB"
+			tasks: [{
+				id: "42F7FE94CB2A9190"
+				item: { count: 1, id: "thevoidcult:chorus_pickaxe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2B44E2DBA3DBC422"]
+			id: "7959355A088A5FA8"
+			tasks: [{
+				count: 10L
+				id: "59E06CA12A41960E"
+				item: { count: 1, id: "thevoidcult:portal_matter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"73B5AC094051CAEB"
+				"7959355A088A5FA8"
+			]
+			icon: {
+				id: "thevoidcult:void_altar"
+			}
+			id: "6D581692208BE34F"
+			tasks: [{
+				id: "71B10882A5C232B9"
+				item: { count: 1, id: "thevoidcult:void_altar" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D581692208BE34F"]
+			id: "6F4C2B1121F33DCE"
+			tasks: [{
+				id: "5AE999880EB9E19D"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
 }

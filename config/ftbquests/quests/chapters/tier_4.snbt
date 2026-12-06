@@ -3,6 +3,9 @@
 	default_quest_shape: ""
 	filename: "tier_4"
 	group: "39C2BFDCE2EB65B4"
+	icon: {
+		id: "thevoidcult:fruit_of_gluttony"
+	}
 	id: "40D220136E4D6ABA"
 	images: [ ]
 	order_index: 4

@@ -14,11 +14,11 @@
 	#Chance to get a portal matter when a void altar produces something
 	# Default: 0.1
 	# Range: 0.0 ~ 1.0
-	altarMatterDropChance = 0.1
+	altarMatterDropChance = 0.05
 	#Chance to get portal matter from successful rituals every tier
 	# Default: 0.02
 	# Range: 0.0 ~ 1.0
-	altarMatterDropChancePerTier = 0.02
+	altarMatterDropChancePerTier = 0.05
 	#List of entity registry names that drop Portal Matter.
 	portalMatterEntities = ["minecraft:endermite", "minecraft:enderman", "minecraft:shulker"]
 	#The drop chances for the entities above (must match the order from portalMatterEntities)
@@ -60,7 +60,7 @@
 	#Sets a limit on the ritual tier when portal matter is being used on the altar, 0 disables the feature.
 	# Default: 5
 	# Range: 0 ~ 5
-	maxManualRitualTier = 5
+	maxManualRitualTier = 3
 	#Max amount of end crystals allowed to influence an altar
 	# Default: 4
 	# Range: 0 ~ 255

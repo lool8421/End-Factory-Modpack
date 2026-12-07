@@ -18,7 +18,7 @@
 				item: { count: 1, id: "minecraft:ender_pearl" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -5.0d
 			y: 0.0d
 		}
 		{
@@ -29,44 +29,7 @@
 				item: { count: 1, id: "thevoidcult:cult_leader_staff" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -1.5d
-		}
-		{
-			id: "2557F8AB3B78486A"
-			tasks: [
-				{
-					id: "26EA51F260655A34"
-					item: { count: 1, id: "thevoidcult:fruit_of_greed" }
-					type: "item"
-				}
-				{
-					id: "711A17F9FBCCC1A9"
-					item: { count: 1, id: "thevoidcult:fruit_of_wrath" }
-					type: "item"
-				}
-				{
-					id: "1731271A12215660"
-					item: { count: 1, id: "thevoidcult:fruit_of_pride" }
-					type: "item"
-				}
-				{
-					id: "18F65BEC5A6D6E45"
-					item: { count: 1, id: "thevoidcult:fruit_of_gluttony" }
-					type: "item"
-				}
-				{
-					id: "78FA22FEC91DA383"
-					item: { count: 1, id: "thevoidcult:fruit_of_envy" }
-					type: "item"
-				}
-				{
-					id: "276EB7A6A4BAF04C"
-					item: { count: 1, id: "thevoidcult:fruit_of_sloth" }
-					type: "item"
-				}
-			]
-			x: -2.5d
+			x: -3.0d
 			y: 0.0d
 		}
 		{
@@ -77,8 +40,8 @@
 				item: { count: 1, id: "thevoidcult:ender_cultist_helmet" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 1.5d
+			x: -5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["6AD98C2D7C7276DA"]
@@ -88,14 +51,19 @@
 				item: { count: 1, id: "advanced_hoppers:wooden_hopper" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: -1.5d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
-				"1A387359C8629064"
-				"2557F8AB3B78486A"
+				"69B6132F79D431AD"
+				"5F4E605F58E9F519"
+				"2B416BCFD9251AD8"
+				"6FCB321F4B528611"
+				"46F87D5B706BF8E4"
+				"2698ABE95B3C4E80"
 			]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "thevoidcult:portal_matter"
 			}
@@ -104,8 +72,86 @@
 				id: "25997CD34FBE03D9"
 				type: "checkmark"
 			}]
-			x: -1.0d
+			x: 2.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["1A387359C8629064"]
+			dependency_requirement: "one_completed"
+			id: "69B6132F79D431AD"
+			tasks: [{
+				id: "06907B366F45A787"
+				item: { count: 1, id: "thevoidcult:fruit_of_wrath" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1A387359C8629064"]
+			id: "2698ABE95B3C4E80"
+			tasks: [{
+				id: "7D142F7F7BE25BA0"
+				item: { count: 1, id: "thevoidcult:fruit_of_greed" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1A387359C8629064"]
+			id: "6FCB321F4B528611"
+			tasks: [{
+				id: "6E899011CE3E6CD8"
+				item: { count: 1, id: "thevoidcult:fruit_of_pride" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1A387359C8629064"]
+			id: "5F4E605F58E9F519"
+			tasks: [{
+				id: "372CB2DDF003E2DE"
+				item: { count: 1, id: "thevoidcult:fruit_of_envy" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1A387359C8629064"]
+			id: "2B416BCFD9251AD8"
+			tasks: [{
+				id: "069F19113FF817FA"
+				item: { count: 1, id: "thevoidcult:fruit_of_gluttony" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A387359C8629064"]
+			id: "46F87D5B706BF8E4"
+			tasks: [{
+				id: "37FFE0CDA588DA5D"
+				item: { count: 1, id: "thevoidcult:fruit_of_sloth" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6AD98C2D7C7276DA"]
+			id: "25DC7D604B5726BE"
+			tasks: [{
+				id: "10B4A01CD30D6526"
+				item: { count: 1, id: "storagedrawers:oak_full_drawers_4" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
 		}
 	]
 }

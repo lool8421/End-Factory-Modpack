@@ -22,25 +22,27 @@
 		"Cultists will also join altars passively, this staff just lets you control them."
 	]
 	quest.1A387359C8629064.title: "Enderman resources department"
-	quest.2557F8AB3B78486A.quest_desc: [
-		"You can craft sin infused chorus fruit which can be consumed for some funny side effects, but more importantly - to recruit endermen."
+	quest.25DC7D604B5726BE.quest_desc: ["Rituals may produce you a large variety of items you might have to sort, for now drawers are a classic method of storing large quantities of one item. Later you'll gain an ability to increase the convenience of managing your resources."]
+	quest.25DC7D604B5726BE.title: "More convenient storage"
+	quest.2698ABE95B3C4E80.quest_desc: [
+		"Fruit of greed are the same thing as fruit of wrath - click on an enderman to recruit them or change their type."
 		""
-		"Right click on an enderman with this fruit to recruit them into your cult. "
-		""
-		"Note: you cannot recruit endermen while they're angry at you, nor you can give fruit to endermen if they're already a cultist of a corresponding fruit type. Normally you'd need an ender cultist helmet for them to trust you, but because you're an ender dragon in this modpack, it doesn't apply to you."
-		""
-		"Endermen recruited with sin fruit can generate the following:"
-		"- Wrath - mobs (trapped in pearls)"
-		"- Greed - mining loot (recommended first)"
-		"- Envy - building blocks (recommended first)"
-		"- Pride - plants and woods (recommended first)"
-		"- Gluttony - food and enchanting items"
-		"- Sloth - structure loot (can cause clutter)"
+		"Greed cultists produce mining loot, lots of shiny stuff that can be used to flex your riches, upgrade altars and construct machinery."
 	]
-	quest.2557F8AB3B78486A.title: "Free candy!"
+	quest.2B416BCFD9251AD8.quest_desc: [
+		"You probably get the point already"
+		""
+		"Gluttony cultists produce earthly food and enchanting related items, can also give ominous bottles at higher tiers."
+	]
 	quest.2B44E2DBA3DBC422.quest_desc: ["Start off from harvesting some chorus flowers. Remember to cut the flower itself and not the stem, otherwise you may lose it. You can use nearby end rods if you don't know how to fly (or just press G and don't thank me)"]
 	quest.2B44E2DBA3DBC422.title: "Weird wood"
-	quest.3B631F3A15DC4609.quest_desc: ["While hunting endermen, they might lose tolerance towards you over time. This helmet will make sure that they won't attack you when stared at and will let you recruit them if you for some reason decide to become a human. "]
+	quest.3B631F3A15DC4609.quest_desc: ["While hunting endermen, they might lose tolerance towards you over time. This helmet will make sure that they won't attack you when stared at and will let you recruit them if you for some reason decide to become a human some day. "]
+	quest.46F87D5B706BF8E4.quest_desc: [
+		"too lazy to elaborate further..."
+		""
+		""
+		"These cultists give random structure loot, won't even bother having their own loot table, will just steal someone else's loot."
+	]
 	quest.5333D3CD6A69999E.quest_desc: [
 		"Since you're now capable of producing items, try to expand your starting island, ideally 30 blocks away so endermen can spawn."
 		""
@@ -49,6 +51,22 @@
 	quest.5333D3CD6A69999E.title: "I thought we're gonna hire them..."
 	quest.56677723A8B01E66.quest_desc: ["Hoppers can be placed above the altar to automatically collect stolen items and funnel them into chests. Wooden hoppers are a cheap early game alternative to standard hoppers."]
 	quest.56677723A8B01E66.title: "Automation already?"
+	quest.5F4E605F58E9F519.quest_desc: [
+		"Same as before"
+		""
+		"Envy cultists are jealous of what civilizations build in other dimensions, so they just borrow some of their blocks, they want a nice looking living space too."
+	]
+	quest.646ED1AF393A16C6.quest_desc: [
+		"Mob pearls are special pearls produced by rituals. Those store trapped mobs inside of them. You can release trapped mobs the same way you would use a spawn egg. Later down the line you can automate opening these with a dispenser, just make sure that it won't spawn a wither while you're off-guard but ah well... don't think too much about it now."
+		""
+		"There are however 2 caveats: these pearls cannot modify mob spawners and cannot summon baby variants of a mob by clicking a mob of the same type."
+	]
+	quest.646ED1AF393A16C6.title: "Spawn eggs? well... sort of"
+	quest.69B6132F79D431AD.quest_desc: [
+		"Fruit of wrath can be clicked on an enderman or a different kind of cultist to turn them into a wrath cultist."
+		""
+		"These cultists will kidnap mobs and trap them in mob pearls, which are like spawn eggs except can't modify spawners."
+	]
 	quest.6AD98C2D7C7276DA.quest_desc: ["Try to use sin fruit and the cult leader staff to get your first workers running. They will passively run rituals without spending any portal matter, in fact they might produce more of it, letting you spend it on other things."]
 	quest.6AD98C2D7C7276DA.title: "Unpaid workers"
 	quest.6D581692208BE34F.quest_desc: [
@@ -63,6 +81,11 @@
 		"Enjoy discovering items you can steal via these altars."
 	]
 	quest.6F4C2B1121F33DCE.title: "Not so weird wood"
+	quest.6FCB321F4B528611.quest_desc: [
+		"Same thing as before, except gives different effects when eaten and turns endermen into pride cultists."
+		""
+		"Pride cultists gather plant material since they see themselves as higher beings than it."
+	]
 	quest.73B5AC094051CAEB.quest_desc: ["By using chorus fruit, you can craft a pickaxe capable of mining obsidian, however don't think you can use it this freely, its durability is horrible and may randomly teleport you when used."]
 	quest.73B5AC094051CAEB.title: "Starter tools"
 	quest.7959355A088A5FA8.quest_desc: [

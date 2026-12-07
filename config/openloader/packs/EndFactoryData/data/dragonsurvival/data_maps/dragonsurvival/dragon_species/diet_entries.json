@@ -1,0 +1,80 @@
+{
+    "replace": false,
+    "values": {
+        "dragonsurvival:dseda_ender_dragon": {
+            "neoforge:conditions": [
+                {
+                    "type": "dragonsurvival:registered",
+                    "registry": "dragonsurvival:dragon_species",
+                    "value": "dragonsurvival:dseda_ender_dragon"
+                }
+            ],
+            "neoforge:value": [
+                {
+                    "items": "alexmobs:cosmic_cod",
+                    "properties": {
+                        "eat_seconds": 0.8,
+                        "nutrition": 4,
+                        "saturation": 1.0,
+                        "can_always_eat": false
+                    }
+                },
+                {
+                    "items": "thevoidcult:fruit_of_wrath",
+                    "properties": {
+                        "eat_seconds": 0.8,
+                        "nutrition": 6,
+                        "saturation": 1.5,
+                        "can_always_eat": true
+                    }
+                },
+                {
+                    "items": "thevoidcult:fruit_of_greed",
+                    "properties": {
+                        "eat_seconds": 0.8,
+                        "nutrition": 6,
+                        "saturation": 1.5,
+                        "can_always_eat": true
+                    }
+                },
+                {
+                    "items": "thevoidcult:fruit_of_pride",
+                    "properties": {
+                        "eat_seconds": 0.8,
+                        "nutrition": 6,
+                        "saturation": 1.5,
+                        "can_always_eat": true
+                    }
+                },
+                {
+                    "items": "thevoidcult:fruit_of_envy",
+                    "properties": {
+                        "eat_seconds": 0.8,
+                        "nutrition": 6,
+                        "saturation": 1.5,
+                        "can_always_eat": true
+                    }
+                },
+                {
+                    "items": "thevoidcult:fruit_of_sloth",
+                    "properties": {
+                        "eat_seconds": 0.8,
+                        "nutrition": 6,
+                        "saturation": 1.5,
+                        "can_always_eat": true
+                    }
+                },
+                {
+                    "items": "thevoidcult:fruit_of_gluttony",
+                    "properties": {
+                        "eat_seconds": 0.8,
+                        "nutrition": 12,
+                        "saturation": 3.0,
+                        "can_always_eat": true
+                    }
+                }
+
+            ]
+        }
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "criteria": {
+        "JoinWorld": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "rewards": {
+        "function": "endfactory:init-player"
+    }
+}

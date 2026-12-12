@@ -25,7 +25,7 @@
 	quest.25DC7D604B5726BE.quest_desc: ["Rituals may produce you a large variety of items you might have to sort, for now drawers are a classic method of storing large quantities of one item. Later you'll gain an ability to increase the convenience of managing your resources."]
 	quest.25DC7D604B5726BE.title: "More convenient storage"
 	quest.2698ABE95B3C4E80.quest_desc: [
-		"Fruit of greed are the same thing as fruit of wrath - click on an enderman to recruit them or change their type."
+		"Fruit of greed can be used to recruit endermen by right clicking on them with it, turning them into greed cultists."
 		""
 		"Greed cultists produce mining loot, lots of shiny stuff that can be used to flex your riches, upgrade altars and construct machinery."
 	]
@@ -37,6 +37,8 @@
 	quest.2B44E2DBA3DBC422.quest_desc: ["Start off from harvesting some chorus flowers. Remember to cut the flower itself and not the stem, otherwise you may lose it. You can use nearby end rods if you don't know how to fly (or just press G and don't thank me)"]
 	quest.2B44E2DBA3DBC422.title: "Weird wood"
 	quest.3B631F3A15DC4609.quest_desc: ["While hunting endermen, they might lose tolerance towards you over time. This helmet will make sure that they won't attack you when stared at and will let you recruit them if you for some reason decide to become a human some day. "]
+	quest.43A05EB954F94692.quest_desc: ["By using envy rituals, you can sand, gravel and clay, these can be crafted into grout which is how you get started with tinkers. It's recommended to craft half a stack of these before before moving on."]
+	quest.43A05EB954F94692.title: "I am Grout!"
 	quest.46F87D5B706BF8E4.quest_desc: [
 		"too lazy to elaborate further..."
 		""
@@ -49,8 +51,13 @@
 		"The resources you can obtain may also be used to craft weapons to fight them. Gather a few of their pearls, You might need at least one and ideally 5 before you proceed."
 	]
 	quest.5333D3CD6A69999E.title: "I thought we're gonna hire them..."
-	quest.56677723A8B01E66.quest_desc: ["Hoppers can be placed above the altar to automatically collect stolen items and funnel them into chests. Wooden hoppers are a cheap early game alternative to standard hoppers."]
+	quest.56677723A8B01E66.quest_desc: [
+		"Hoppers can be placed above the altar to automatically collect stolen items and funnel them into chests. Wooden hoppers are a cheap early game alternative to standard hoppers."
+		""
+		"Alternatively you can use these to automatically input resources into your melter."
+	]
 	quest.56677723A8B01E66.title: "Automation already?"
+	quest.56B287F1B3DB28C0.quest_desc: ["To build a tier 2 altar, you will need to gather a large amount of iron and cast it into a basin containing portal matter. The process should produce a warped iron block which is used as a base for an upgrade to your altar."]
 	quest.5F4E605F58E9F519.quest_desc: [
 		"Same as before"
 		""
@@ -62,8 +69,22 @@
 		"There are however 2 caveats: these pearls cannot modify mob spawners and cannot summon baby variants of a mob by clicking a mob of the same type."
 	]
 	quest.646ED1AF393A16C6.title: "Spawn eggs? well... sort of"
+	quest.66EA52EC64B0E683.quest_desc: [
+		"Expand your altar by creating an additional 5x5 layer underneath the crying obsidian layer out of warped iron blocks (similarly to a beacon). "
+		""
+		"Better altar will let you assign more cultists, make them produce more resources and most importantly - gain an access to tier 2 resources. "
+		""
+		"Upgrade your altar and perform a greed ritual on it to have a chance to obtain some new ores."
+	]
+	quest.66EA52EC64B0E683.title: "Tier 2 resources"
+	quest.69985DD653CC61DD.quest_desc: [
+		"Smelt grout as well as some extra sand to craft 4 core components of a basic melter - It should improve the efficiency of iron smelting by 2.6x."
+		""
+		"Later on you'll be able to build a bigger smeltery, but you need lava to run it which is not yet available."
+	]
+	quest.69985DD653CC61DD.title: "Basic smeltery"
 	quest.69B6132F79D431AD.quest_desc: [
-		"Fruit of wrath can be clicked on an enderman or a different kind of cultist to turn them into a wrath cultist."
+		"Fruit of wrath just like fruit of greed can be clicked on an enderman or a different kind of cultist to turn them into a wrath cultist."
 		""
 		"These cultists will kidnap mobs and trap them in mob pearls, which are like spawn eggs except can't modify spawners."
 	]

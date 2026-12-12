@@ -44,7 +44,11 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["6AD98C2D7C7276DA"]
+			dependencies: [
+				"6AD98C2D7C7276DA"
+				"69985DD653CC61DD"
+			]
+			dependency_requirement: "one_completed"
 			id: "56677723A8B01E66"
 			tasks: [{
 				id: "673AFC8189146768"
@@ -52,7 +56,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 2.0d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -85,7 +89,7 @@
 				type: "item"
 			}]
 			x: -0.5d
-			y: -2.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1A387359C8629064"]
@@ -96,7 +100,7 @@
 				type: "item"
 			}]
 			x: -0.5d
-			y: -1.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["1A387359C8629064"]
@@ -151,7 +155,102 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: -2.0d
+			y: 2.5d
+		}
+		{
+			id: "43A05EB954F94692"
+			tasks: [{
+				id: "65843AFAAB1A7369"
+				item: { count: 1, id: "tconstruct:grout" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["43A05EB954F94692"]
+			icon: {
+				id: "tconstruct:seared_brick"
+			}
+			id: "69985DD653CC61DD"
+			tasks: [
+				{
+					id: "247ACA86EB28F3AB"
+					item: { count: 1, id: "tconstruct:seared_melter" }
+					type: "item"
+				}
+				{
+					id: "17EFCE41AC291D84"
+					item: { count: 1, id: "tconstruct:seared_heater" }
+					type: "item"
+				}
+				{
+					id: "4D7ECB5888B3E6CB"
+					item: { count: 1, id: "tconstruct:seared_basin" }
+					type: "item"
+				}
+				{
+					id: "560178E2CE4467BD"
+					item: { count: 1, id: "tconstruct:seared_faucet" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["69985DD653CC61DD"]
+			id: "56B287F1B3DB28C0"
+			tasks: [{
+				count: 25L
+				id: "4900613464723445"
+				item: { count: 1, id: "thevoidcult:warped_iron_block" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"56B287F1B3DB28C0"
+				"2698ABE95B3C4E80"
+			]
+			id: "66EA52EC64B0E683"
+			size: 1.5d
+			tasks: [
+				{
+					id: "49C0FD36151EA918"
+					item: { count: 1, id: "minecraft:gold_ore" }
+					type: "item"
+				}
+				{
+					id: "0CD70149A722D5F9"
+					item: { count: 1, id: "minecraft:redstone_ore" }
+					type: "item"
+				}
+				{
+					id: "3D99532AF916336F"
+					item: { count: 1, id: "minecraft:lapis_ore" }
+					type: "item"
+				}
+				{
+					id: "4AB978D35FF856E5"
+					item: { count: 1, id: "minecraft:nether_quartz_ore" }
+					type: "item"
+				}
+				{
+					id: "25F1835F598BCA12"
+					item: { count: 1, id: "mekanism:tin_ore" }
+					type: "item"
+				}
+				{
+					id: "1D23902244854621"
+					item: { count: 1, id: "mekanism:osmium_ore" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -4.5d
 		}
 	]
 }

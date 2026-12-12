@@ -60,7 +60,7 @@
 	#Sets a limit on the ritual tier when portal matter is being used on the altar, 0 disables the feature.
 	# Default: 5
 	# Range: 0 ~ 5
-	maxManualRitualTier = 3
+	maxManualRitualTier = 2
 	#Max amount of end crystals allowed to influence an altar
 	# Default: 4
 	# Range: 0 ~ 255

@@ -1,0 +1,13 @@
+{
+    "type": "tconstruct:casting_basin",
+    "cast": {
+        "item": "thevoidcult:portal_matter"
+    },
+    "cast_consumed": true,
+    "cooling_time": 180,
+    "fluid": {
+        "amount": 810,
+        "tag": "c:molten_iron"
+    },
+    "result": "thevoidcult:warped_iron_block"
+}

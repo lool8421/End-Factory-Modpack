@@ -1,0 +1,82 @@
+["Portal Matter Settings"]
+	#Chance for an Enderman to drop Portal Matter when teleporting. (0.0 - 1.0)
+	# Default: 0.025
+	# Range: 0.0 ~ 1.0
+	endermanTpDropChance = 0.025
+	#Chance for a player/mob to drop Portal Matter when eating Chorus Fruit or Sin Fruit. (0.0 - 1.0)
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	chorusDropChance = 0.25
+	#Chance to get a portal matter when throwing an ender pearl
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	pearlUseDropChance = 0.25
+	#Chance to get a portal matter when a void altar produces something
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	altarMatterDropChance = 0.05
+	#Chance to get portal matter from successful rituals every tier
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	altarMatterDropChancePerTier = 0.05
+	#List of entity registry names that drop Portal Matter.
+	portalMatterEntities = ["minecraft:endermite", "minecraft:enderman", "minecraft:shulker"]
+	#The drop chances for the entities above (must match the order from portalMatterEntities)
+	portalMatterChances = [0.5, 0.2, 0.5]
+
+["Void altar settings"]
+	#Amount of allowed enderman cultists working at an altar at base
+	# Default: 2
+	# Range: 0 ~ 255
+	altarBaseCap = 2
+	#Amount of allowed enderman cultists working at an altar per altar tier
+	# Default: 2
+	# Range: 2 ~ 255
+	altarCapPerTier = 2
+	#Amount of extra allowed enderman cultists working at an altar per nearby end crystal
+	# Default: 1
+	# Range: 0 ~ 255
+	altarCapPerCrystal = 1
+	#Range of detection of end crystals by a void altar
+	# Default: 8
+	# Range: 0 ~ 64
+	altarCrystalRange = 8
+	#Overall hard cap of the allowed cultists at an altar
+	# Default: 16
+	# Range: 1 ~ 255
+	altarOverallCap = 16
+	#Work cooldown of enderman cultists (in ticks)
+	# Default: 900
+	# Range: 100 ~ 1728000
+	cultistWorkCooldown = 900
+	#Work cooldown of enderman cultists (in ticks)
+	# Default: 100
+	# Range: 10 ~ 36000
+	cultistWorkDuration = 100
+	#Determines how many items can a void altar near itself before it stops working. A necessary evil to prevent lag.
+	# Default: 50
+	# Range: 1 ~ 1000
+	altarItemCapacity = 50
+	#Sets a limit on the ritual tier when portal matter is being used on the altar, 0 disables the feature.
+	# Default: 5
+	# Range: 0 ~ 5
+	maxManualRitualTier = 2
+	#Max amount of end crystals allowed to influence an altar
+	# Default: 4
+	# Range: 0 ~ 255
+	altarCrystalCap = 4
+
+["Ender effigy settings"]
+	#Work cooldown for effigies (in ticks)
+	# Default: 300
+	# Range: 100 ~ 11728000
+	effigyWorkCooldown = 300
+	#How many altar slots an effigy will use
+	# Default: 2
+	# Range: 1 ~ 8
+	effigySlotUsage = 2
+	#To edit ritual loot tables, overwrite loot tables with a datapack at: data/thevoidcult/loot_tables/rituals/ritual_<type>_<tier>.json
+	#Example: ritual_wrath_1.json
+	#Possible types: wrath, greed, gluttony, envy, pride, sloth
+	#Tiers: 1 ~ 5
+	PointlessFieldSoNeoforgeLetsMeCreateTheMessageAboveBecauseItNeedsAnInputFieldToBeAbleToHaveComments = true

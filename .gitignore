@@ -4,6 +4,7 @@ logs/
 crash-reports/
 local/
 screenshots/
+modDissection/
 command_history.txt
 .curseclient
 minecraftinstance.json

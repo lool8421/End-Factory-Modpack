@@ -82,6 +82,7 @@
 		{
 			dependencies: ["6D581692208BE34F"]
 			id: "6F4C2B1121F33DCE"
+			size: 1.5d
 			tasks: [{
 				id: "5AE999880EB9E19D"
 				item: { count: 1, id: "minecraft:oak_log" }

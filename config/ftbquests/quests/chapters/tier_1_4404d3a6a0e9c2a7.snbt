@@ -12,6 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["6F4C2B1121F33DCE"]
 			id: "5333D3CD6A69999E"
 			tasks: [{
 				id: "5D6B6137583757D9"
@@ -158,14 +159,15 @@
 			y: 2.5d
 		}
 		{
+			dependencies: ["6F4C2B1121F33DCE"]
 			id: "43A05EB954F94692"
 			tasks: [{
 				id: "65843AFAAB1A7369"
 				item: { count: 1, id: "tconstruct:grout" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -2.5d
+			x: 4.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["43A05EB954F94692"]
@@ -195,7 +197,7 @@
 					type: "item"
 				}
 			]
-			x: -0.5d
+			x: 2.0d
 			y: -4.5d
 		}
 		{
@@ -207,7 +209,7 @@
 				item: { count: 1, id: "thevoidcult:warped_iron_block" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: -0.5d
 			y: -4.5d
 		}
 		{
@@ -248,8 +250,13 @@
 					item: { count: 1, id: "mekanism:osmium_ore" }
 					type: "item"
 				}
+				{
+					id: "5AFB999EAFA4824D"
+					item: { count: 1, id: "mekanism:lead_ore" }
+					type: "item"
+				}
 			]
-			x: 4.5d
+			x: -3.0d
 			y: -4.5d
 		}
 	]

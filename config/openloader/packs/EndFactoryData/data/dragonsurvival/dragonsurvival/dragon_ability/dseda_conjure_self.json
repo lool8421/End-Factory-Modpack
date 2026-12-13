@@ -1,0 +1,122 @@
+{
+    "activation": {
+        "activation_type": "dragonsurvival:simple",
+        "initial_mana_cost": 9,
+        "cast_time": 100,
+        "cooldown": 300,
+        "can_move_while_casting": false,
+        "animations": {
+            "start_and_charging": {
+                "animation_key": "casting_loop",
+                "layer": "BASE",
+                "locks_neck": true,
+                "locks_tail": true
+            },
+            "end": {
+                "animation_key": "casting_end",
+                "layer": "BASE",
+                "locks_neck": true,
+                "locks_tail": true
+            }
+        }
+    },
+    "upgrade": {
+        "upgrade_type": "dragonsurvival:experience_levels",
+        "maximum_level": 1,
+        "level_requirement": 100
+    },
+    "usage_blocked": {
+        "condition": "minecraft:any_of",
+        "terms": [
+            {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                    "effects": {
+                        "dragonsurvival:magic_disabled": {}
+                    }
+                }
+            },
+            {
+                "condition": "minecraft:inverted",
+                "term": {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "equipment": {
+                            "mainhand": {
+                                "items": "minecraft:end_crystal"
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "minecraft:inverted",
+                "term": {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "equipment": {
+                            "offhand": {
+                                "items": "minecraft:end_crystal"
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "minecraft:inverted",
+                "term": {
+                    "condition": "minecraft:entity_scores",
+                    "entity": "this",
+                    "scores": {
+                        "dseda_nearby_crystals": {
+                            "min": 4,
+                            "max": 999999
+                        }
+                    }
+                }
+            },
+            {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                    "flags": {
+                        "is_on_ground": false
+                    }
+                }
+            }
+        ]
+    },
+    "actions": [
+        {
+            "target_selection": {
+                "target_type": "dragonsurvival:self",
+                "applied_effects": {
+                    "entity_effect": [
+                        {
+                            "effect_type": "dragonsurvival:run_function",
+                            "function": "ds_ender_dragon_addon:crystal/ritual-abilities/conjure/conditions"
+                        }
+                    ],
+                    "targeting_mode": "all"
+                }
+            },
+            "trigger_rate": 0
+        }
+    ],
+    "can_be_manually_disabled": false,
+    "icon": {
+        "texture_entries": [
+            {
+                "texture_resource": "dragonsurvival:abilities/dseda_ender_dragon/conjure_self_0",
+                "from_level": 0
+            },
+            {
+                "texture_resource": "dragonsurvival:abilities/dseda_ender_dragon/conjure_self_1",
+                "from_level": 1
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "type": "draconicevolution:stack",
+    "count": 1,
+    "items": "minecraft:netherite_block"
+  },
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:volatile_portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:volatile_portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:volatile_portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:volatile_portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:draconium_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:draconium_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:draconium_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:draconium_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:warped_iron_block"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:warped_gold_block"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:warped_diamond_block"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "minecraft:crying_obsidian"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "thevoidcult:warped_netherite_block"
+  },
+  "techLevel": "draconic",
+  "totalEnergy": 50000000
+}

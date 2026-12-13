@@ -1,0 +1,16 @@
+{
+    "type": "mekanism:metallurgic_infusing",
+    "chemical_input": {
+        "amount": 90,
+        "tag": "mekanism:gold"
+    },
+    "item_input": {
+        "count": 1,
+        "item": "thevoidcult:volatile_portal_matter"
+    },
+    "output": {
+        "count": 1,
+        "id": "thevoidcult:warped_gold_block"
+    },
+    "per_tick_usage": false
+}

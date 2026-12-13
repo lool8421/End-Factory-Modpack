@@ -58,6 +58,7 @@
 	]
 	quest.56677723A8B01E66.title: "Automation already?"
 	quest.56B287F1B3DB28C0.quest_desc: ["To build a tier 2 altar, you will need to gather a large amount of iron and cast it into a basin containing portal matter. The process should produce a warped iron block which is used as a base for an upgrade to your altar."]
+	quest.56B287F1B3DB28C0.title: "Portal alloys?"
 	quest.5F4E605F58E9F519.quest_desc: [
 		"Same as before"
 		""
@@ -89,7 +90,7 @@
 		"These cultists will kidnap mobs and trap them in mob pearls, which are like spawn eggs except can't modify spawners."
 	]
 	quest.6AD98C2D7C7276DA.quest_desc: ["Try to use sin fruit and the cult leader staff to get your first workers running. They will passively run rituals without spending any portal matter, in fact they might produce more of it, letting you spend it on other things."]
-	quest.6AD98C2D7C7276DA.title: "Unpaid workers"
+	quest.6AD98C2D7C7276DA.title: "Unpaid employees"
 	quest.6D581692208BE34F.quest_desc: [
 		"With chorus pickaxe, you can mine crying obsidian to construct your first void altar. Make sure to preserve a 3x3 platform of crying obsidian in the center of your starting island because it will be the base for the altar."
 		""

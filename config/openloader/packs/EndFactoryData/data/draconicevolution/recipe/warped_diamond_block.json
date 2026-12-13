@@ -1,0 +1,64 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "type": "draconicevolution:stack",
+    "count": 1,
+    "items": "minecraft:diamond_block"
+  },
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:volatile_portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:volatile_portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:portal_matter"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "thevoidcult:portal_matter"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "thevoidcult:warped_diamond_block"
+  },
+  "techLevel": "draconium",
+  "totalEnergy": 500000
+}

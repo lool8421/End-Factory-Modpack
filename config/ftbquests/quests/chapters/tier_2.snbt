@@ -10,5 +10,151 @@
 	images: [ ]
 	order_index: 2
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "2AD08AB79B0AD6D3"
+			tasks: [{
+				id: "44938DF6556E7F54"
+				item: { count: 1, id: "mekanismgenerators:heat_generator" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AD08AB79B0AD6D3"]
+			id: "22C21C81B392CBBF"
+			tasks: [{
+				id: "5223060F770468F1"
+				item: { count: 1, id: "mekanism:metallurgic_infuser" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AD08AB79B0AD6D3"]
+			id: "7001475F356945C4"
+			tasks: [{
+				id: "5549E447629049C7"
+				item: { count: 1, id: "dragonsurvival:charged_coal" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22C21C81B392CBBF"]
+			id: "6AE4904C7C8A6E82"
+			tasks: [{
+				id: "4A70510E3496D08B"
+				item: { count: 1, id: "mekanism:alloy_infused" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["22C21C81B392CBBF"]
+			icon: {
+				id: "mekanism:steel_casing"
+			}
+			id: "24FF1F4E66B8E6A5"
+			tasks: [
+				{
+					id: "51C69662F5617FEE"
+					item: { count: 1, id: "mekanism:steel_casing" }
+					type: "item"
+				}
+				{
+					id: "35BD357311D83D5C"
+					item: { count: 1, id: "mekanism:ingot_steel" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6AE4904C7C8A6E82"]
+			id: "175F4010F5872C9B"
+			tasks: [
+				{
+					id: "5462E134C0F19743"
+					item: { count: 1, id: "toms_storage:inventory_connector" }
+					type: "item"
+				}
+				{
+					id: "245518F85F73F53F"
+					item: { count: 1, id: "toms_storage:inventory_cable" }
+					type: "item"
+				}
+				{
+					id: "51AE8E4BCD68EA5D"
+					item: { count: 1, id: "toms_storage:inventory_cable_connector" }
+					type: "item"
+				}
+				{
+					id: "726891E89D69038A"
+					item: { count: 1, id: "toms_storage:trim" }
+					type: "item"
+				}
+				{
+					id: "79FABA00153A71B0"
+					item: { count: 1, id: "toms_storage:storage_terminal" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["175F4010F5872C9B"]
+			id: "372AEA0354BF8DAB"
+			tasks: [
+				{
+					id: "4DBE3B8CEB5F48E7"
+					item: { count: 1, id: "toms_storage:inventory_configurator" }
+					type: "item"
+				}
+				{
+					id: "6740909660B7BD30"
+					item: { count: 1, id: "toms_storage:basic_inventory_hopper" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			id: "4669A5FB64CF2938"
+			tasks: [{
+				id: "4F30625B1C3FA647"
+				item: { count: 1, id: "minecraft:lava_bucket" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			id: "089FB1D82FAA32A3"
+			tasks: [{
+				id: "54123A92954671D2"
+				item: { count: 1, id: "mekanism:enrichment_chamber" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			id: "50AA6B671A5338BD"
+			tasks: [{
+				id: "78BD16844AE31A89"
+				item: { count: 1, id: "thevoidcult:warped_gold_block" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+	]
 }

@@ -1,0 +1,14 @@
+{
+    "type": "tconstruct:melting",
+    "ingredient": [
+        {
+            "item": "minecraft:basalt"
+        }
+    ],
+    "result": {
+        "amount": 100,
+        "fluid": "minecraft:lava"
+    },
+    "temperature": 800,
+    "time": 600
+}

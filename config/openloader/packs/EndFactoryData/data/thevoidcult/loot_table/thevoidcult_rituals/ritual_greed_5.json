@@ -292,8 +292,8 @@
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 6,
-                "max": 24
+                "min": 2,
+                "max": 6
               }
             }
           ]

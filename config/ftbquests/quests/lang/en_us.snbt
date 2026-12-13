@@ -11,7 +11,19 @@
 	chapter.5EC49C65F7DDA1DE.title: "Tier 0"
 	chapter_group.39C2BFDCE2EB65B4.title: "Progression"
 	chapter_group.57BD7FBE97823163.title: "Utilities"
+	quest.089FB1D82FAA32A3.quest_desc: ["You can produce crushed gold in this machine. It can be further processed to produce warped gold block which is needed for tier 3 resource production."]
+	quest.089FB1D82FAA32A3.title: "Becoming rich (not really)"
 	quest.0A5DB72BBE4C2241.quest_desc: ["You're stranded in the void of the end dimension, your objective is to run a cult-factory of endermen to be able to build your own end portal."]
+	quest.175F4010F5872C9B.quest_desc: [
+		"Using tom's simple storage you can gain an access to entirety of your storage from 1 place"
+		""
+		"Inventory connector creates a network and merges all adjacent inventories into one."
+		""
+		"Use inventory trims to expand the connector's adjacency surface area."
+		""
+		"Inventory cable connectors can be used to connect inventories other sub-networks to make them viewable from the parent network."
+	]
+	quest.175F4010F5872C9B.title: "Making storage simpler"
 	quest.1A387359C8629064.quest_desc: [
 		"With this staff, you can right click on recruited endermen to tell them to follow you. "
 		""
@@ -22,6 +34,13 @@
 		"Cultists will also join altars passively, this staff just lets you control them."
 	]
 	quest.1A387359C8629064.title: "Enderman resources department"
+	quest.22C21C81B392CBBF.quest_desc: [
+		"Metallurgic infuser can help you make alloys out of powdered items and some other materials. You should have an access to osmium by this point which can be used to craft this machine."
+		""
+		"Place it next to your heat generator to supply it with power. If it doesn't receive power, try to configure it input sides."
+	]
+	quest.24FF1F4E66B8E6A5.quest_desc: ["Steel casing will be needed for crafting machines that can accomplish more complex tasks. To craft it, you need to use metallurgic infuser to craft steel out of coal and iron."]
+	quest.24FF1F4E66B8E6A5.title: "More advanced machines"
 	quest.25DC7D604B5726BE.quest_desc: ["Rituals may produce you a large variety of items you might have to sort, for now drawers are a classic method of storing large quantities of one item. Later you'll gain an ability to increase the convenience of managing your resources."]
 	quest.25DC7D604B5726BE.title: "More convenient storage"
 	quest.2698ABE95B3C4E80.quest_desc: [
@@ -29,6 +48,7 @@
 		""
 		"Greed cultists produce mining loot, lots of shiny stuff that can be used to flex your riches, upgrade altars and construct machinery."
 	]
+	quest.2AD08AB79B0AD6D3.quest_desc: ["Now that you have an access to tier 2 resources, you can start producing power, it will be needed to run processing machines. This one isn't the best but will do for now."]
 	quest.2B416BCFD9251AD8.quest_desc: [
 		"You probably get the point already"
 		""
@@ -36,9 +56,20 @@
 	]
 	quest.2B44E2DBA3DBC422.quest_desc: ["Start off from harvesting some chorus flowers. Remember to cut the flower itself and not the stem, otherwise you may lose it. You can use nearby end rods if you don't know how to fly (or just press G and don't thank me)"]
 	quest.2B44E2DBA3DBC422.title: "Weird wood"
+	quest.372AEA0354BF8DAB.quest_desc: [
+		"You can use inventory hoppers to automatically input or output items between your network and external inventories."
+		""
+		"Additionally you can use invenotry configurator to choose the prioritiy of a specific inventory cable connector, so whenever you take or put an item into your network, it will check for that inventory first/last, additionally you can set up item filters in those."
+	]
+	quest.372AEA0354BF8DAB.title: "Making storage less simple?"
 	quest.3B631F3A15DC4609.quest_desc: ["While hunting endermen, they might lose tolerance towards you over time. This helmet will make sure that they won't attack you when stared at and will let you recruit them if you for some reason decide to become a human some day. "]
 	quest.43A05EB954F94692.quest_desc: ["By using envy rituals, you can sand, gravel and clay, these can be crafted into grout which is how you get started with tinkers. It's recommended to craft half a stack of these before before moving on."]
 	quest.43A05EB954F94692.title: "I am Grout!"
+	quest.4669A5FB64CF2938.quest_desc: [
+		"Tier 2 envy rituals should let you steal some basalt from the nether, melt that volcanic rock to produce some lava. "
+		""
+		"Note: the process is extremely slow"
+	]
 	quest.46F87D5B706BF8E4.quest_desc: [
 		"too lazy to elaborate further..."
 		""
@@ -49,6 +80,8 @@
 		"Since you're now capable of producing items, try to expand your starting island, ideally 30 blocks away so endermen can spawn."
 		""
 		"The resources you can obtain may also be used to craft weapons to fight them. Gather a few of their pearls, You might need at least one and ideally 5 before you proceed."
+		""
+		"If you really don't want to fight endermen however, ender pearls have 1% chance to drop from chorus stems."
 	]
 	quest.5333D3CD6A69999E.title: "I thought we're gonna hire them..."
 	quest.56677723A8B01E66.quest_desc: [
@@ -91,6 +124,7 @@
 	]
 	quest.6AD98C2D7C7276DA.quest_desc: ["Try to use sin fruit and the cult leader staff to get your first workers running. They will passively run rituals without spending any portal matter, in fact they might produce more of it, letting you spend it on other things."]
 	quest.6AD98C2D7C7276DA.title: "Unpaid employees"
+	quest.6AE4904C7C8A6E82.quest_desc: ["Combining copper with redstone in metallurgic infuser produces infused alloy. It's used for most crafting recipes in mekanism."]
 	quest.6D581692208BE34F.quest_desc: [
 		"With chorus pickaxe, you can mine crying obsidian to construct your first void altar. Make sure to preserve a 3x3 platform of crying obsidian in the center of your starting island because it will be the base for the altar."
 		""
@@ -108,6 +142,7 @@
 		""
 		"Pride cultists gather plant material since they see themselves as higher beings than it."
 	]
+	quest.7001475F356945C4.quest_desc: ["A way to preserve coal at the cost of redstone. This coal variant can smelt 20 items but will consume a lot of redstone to craft. "]
 	quest.73B5AC094051CAEB.quest_desc: ["By using chorus fruit, you can craft a pickaxe capable of mining obsidian, however don't think you can use it this freely, its durability is horrible and may randomly teleport you when used."]
 	quest.73B5AC094051CAEB.title: "Starter tools"
 	quest.7959355A088A5FA8.quest_desc: [

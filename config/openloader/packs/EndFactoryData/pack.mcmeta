@@ -2,5 +2,37 @@
   "pack": {
     "description": "Dragon Survival no abilities",
     "pack_format": 48
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "thevoidcult",
+        "path": "recipe/warped_diamond_block.json"
+      },
+      {
+        "namespace": "thevoidcult",
+        "path": "recipe/warped_gold_block.json"
+      },
+      {
+        "namespace": "thevoidcult",
+        "path": "recipe/warped_iron_block.json"
+      },
+      {
+        "namespace": "thevoidcult",
+        "path": "recipe/warped_netherite_block.json"
+      },
+      {
+        "namespace": "toms_storage",
+        "path": "recipe/adv_wireless_terminal.json"
+      },
+      {
+        "namespace": "toms_storage",
+        "path": "recipe/crafting_terminal.json"
+      },
+      {
+        "namespace": "toms_storage",
+        "path": "recipe/wireless_terminal.json"
+      }
+    ]
   }
 }

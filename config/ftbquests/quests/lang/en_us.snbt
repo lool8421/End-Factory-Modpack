@@ -11,9 +11,11 @@
 	chapter.5EC49C65F7DDA1DE.title: "Tier 0"
 	chapter_group.39C2BFDCE2EB65B4.title: "Progression"
 	chapter_group.57BD7FBE97823163.title: "Utilities"
-	quest.089FB1D82FAA32A3.quest_desc: ["You can produce crushed gold in this machine. It can be further processed to produce warped gold block which is needed for tier 3 resource production."]
-	quest.089FB1D82FAA32A3.title: "Becoming rich (not really)"
+	quest.0552D386BD1316EF.quest_desc: ["Lets you crush stuff into pulverized version. You need to pulverize gold to progress."]
+	quest.0552D386BD1316EF.title: "Hydraulic press youtube video"
 	quest.0A5DB72BBE4C2241.quest_desc: ["You're stranded in the void of the end dimension, your objective is to run a cult-factory of endermen to be able to build your own end portal."]
+	quest.0F91634D65C79448.quest_desc: ["Using energy cubes and cables allows you to store and move energy more conveniently than having to constantly move your generators next to your machines."]
+	quest.0F91634D65C79448.title: "Power and control"
 	quest.175F4010F5872C9B.quest_desc: [
 		"Using tom's simple storage you can gain an access to entirety of your storage from 1 place"
 		""
@@ -39,6 +41,8 @@
 		""
 		"Place it next to your heat generator to supply it with power. If it doesn't receive power, try to configure it input sides."
 	]
+	quest.24FACB2E45F4D6A0.quest_desc: ["By combining osmium and redstone in metallurgic infuser, you can craft some circuits which are a commonly used mekanism crafting ingredient."]
+	quest.24FACB2E45F4D6A0.title: "Basic electronics"
 	quest.24FF1F4E66B8E6A5.quest_desc: ["Steel casing will be needed for crafting machines that can accomplish more complex tasks. To craft it, you need to use metallurgic infuser to craft steel out of coal and iron."]
 	quest.24FF1F4E66B8E6A5.title: "More advanced machines"
 	quest.25DC7D604B5726BE.quest_desc: ["Rituals may produce you a large variety of items you might have to sort, for now drawers are a classic method of storing large quantities of one item. Later you'll gain an ability to increase the convenience of managing your resources."]
@@ -66,16 +70,24 @@
 	quest.43A05EB954F94692.quest_desc: ["By using envy rituals, you can sand, gravel and clay, these can be crafted into grout which is how you get started with tinkers. It's recommended to craft half a stack of these before before moving on."]
 	quest.43A05EB954F94692.title: "I am Grout!"
 	quest.4669A5FB64CF2938.quest_desc: [
-		"Tier 2 envy rituals should let you steal some basalt from the nether, melt that volcanic rock to produce some lava. "
+		"Tier 2 envy rituals should let you steal some basalt from the nether, melt that volcanic rock to produce some lava and perhaps get some extra obsidian for more altars, you can even mix it with water and cast afterwards to not have to mine it yourself."
 		""
 		"Note: the process is extremely slow"
 	]
+	quest.4669A5FB64CF2938.title: "Hot stuff"
 	quest.46F87D5B706BF8E4.quest_desc: [
 		"too lazy to elaborate further..."
 		""
 		""
 		"These cultists give random structure loot, won't even bother having their own loot table, will just steal someone else's loot."
 	]
+	quest.4A33DE2DE71335AA.title: "Tier 3 resources"
+	quest.50AA6B671A5338BD.quest_desc: [
+		"You can use pulverized gold in metallurgic infuser alongside some volatile portal matter to craft warped gold blocks - a block used to assemble a tier 3 void altar."
+		""
+		"Just be mindful of its high crafting costs, better altars ain't cheap."
+	]
+	quest.50AA6B671A5338BD.title: "Tier 3 preparations"
 	quest.5333D3CD6A69999E.quest_desc: [
 		"Since you're now capable of producing items, try to expand your starting island, ideally 30 blocks away so endermen can spawn."
 		""
@@ -143,6 +155,8 @@
 		"Pride cultists gather plant material since they see themselves as higher beings than it."
 	]
 	quest.7001475F356945C4.quest_desc: ["A way to preserve coal at the cost of redstone. This coal variant can smelt 20 items but will consume a lot of redstone to craft. "]
+	quest.72AA68CDB30AE239.quest_desc: ["Factories are upgraded versions of mekanism machines that let you run processes in bulk."]
+	quest.72AA68CDB30AE239.title: "Yet another generic factory modpack"
 	quest.73B5AC094051CAEB.quest_desc: ["By using chorus fruit, you can craft a pickaxe capable of mining obsidian, however don't think you can use it this freely, its durability is horrible and may randomly teleport you when used."]
 	quest.73B5AC094051CAEB.title: "Starter tools"
 	quest.7959355A088A5FA8.quest_desc: [
@@ -151,6 +165,7 @@
 		"You can alternatively get portal matter from killing end-themed mobs."
 	]
 	quest.7959355A088A5FA8.title: "Glitch in the matrix"
+	quest.798E4EF5655E8166.quest_desc: ["Melter might not be enough as you scale up, luckily you can craft smeltery. You could technically craft it before but it needs to be fueled with at least some lava, at least now you can obtain it so feel free to make an upgrade."]
 	task.25997CD34FBE03D9.title: "Cultists work at your altar."
 	task.55585C39699869A4.title: "Welcome to the void"
 }

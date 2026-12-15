@@ -32,6 +32,10 @@
       {
         "namespace": "toms_storage",
         "path": "recipe/wireless_terminal.json"
+      },
+      {
+        "namespace": "dragonsurvival",
+        "path": "recipe/.*_dragon_altar[.]json"
       }
     ]
   }

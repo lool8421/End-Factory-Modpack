@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "#E#",
+        "#G#"
+    ],
+    "key": {
+        "#": "minecraft:glass",
+        "E": "minecraft:ender_eye",
+        "G": "botania:gaia_spirit"
+    },
+    "result": {
+        "id": "minecraft:end_crystal"
+    }
+}

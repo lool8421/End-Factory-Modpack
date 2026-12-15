@@ -241,18 +241,8 @@
 					type: "item"
 				}
 				{
-					id: "25F1835F598BCA12"
-					item: { count: 1, id: "mekanism:tin_ore" }
-					type: "item"
-				}
-				{
 					id: "1D23902244854621"
 					item: { count: 1, id: "mekanism:osmium_ore" }
-					type: "item"
-				}
-				{
-					id: "5AFB999EAFA4824D"
-					item: { count: 1, id: "mekanism:lead_ore" }
 					type: "item"
 				}
 			]

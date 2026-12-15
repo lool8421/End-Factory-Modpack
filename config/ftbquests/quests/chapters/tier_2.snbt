@@ -52,7 +52,7 @@
 				type: "item"
 			}]
 			x: -0.5d
-			y: 1.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["22C21C81B392CBBF"]
@@ -73,10 +73,13 @@
 				}
 			]
 			x: -0.5d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6AE4904C7C8A6E82"]
+			icon: {
+				id: "toms_storage:inventory_connector"
+			}
 			id: "175F4010F5872C9B"
 			tasks: [
 				{
@@ -106,10 +109,13 @@
 				}
 			]
 			x: -2.0d
-			y: 2.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["175F4010F5872C9B"]
+			icon: {
+				id: "toms_storage:inventory_configurator"
+			}
 			id: "372AEA0354BF8DAB"
 			tasks: [
 				{
@@ -124,7 +130,7 @@
 				}
 			]
 			x: -3.5d
-			y: 2.5d
+			y: 3.0d
 		}
 		{
 			id: "4669A5FB64CF2938"
@@ -133,28 +139,141 @@
 				item: { count: 1, id: "minecraft:lava_bucket" }
 				type: "item"
 			}]
-			x: -3.5d
+			x: -0.5d
 			y: -3.0d
 		}
 		{
-			id: "089FB1D82FAA32A3"
-			tasks: [{
-				id: "54123A92954671D2"
-				item: { count: 1, id: "mekanism:enrichment_chamber" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: -1.0d
-		}
-		{
+			dependencies: ["0552D386BD1316EF"]
 			id: "50AA6B671A5338BD"
 			tasks: [{
+				count: 49L
 				id: "78BD16844AE31A89"
 				item: { count: 1, id: "thevoidcult:warped_gold_block" }
 				type: "item"
 			}]
 			x: 2.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["50AA6B671A5338BD"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "4A33DE2DE71335AA"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5BFF0BFD5964C9CB"
+					item: { count: 1, id: "minecraft:diamond_ore" }
+					type: "item"
+				}
+				{
+					id: "623645F43657E0D7"
+					item: { count: 1, id: "minecraft:emerald_ore" }
+					type: "item"
+				}
+				{
+					id: "662DF0DE779B662B"
+					item: { count: 1, id: "ae2:certus_quartz_crystal" }
+					type: "item"
+				}
+				{
+					id: "7C726A202009823E"
+					item: { count: 1, id: "minecraft:amethyst_cluster" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22C21C81B392CBBF"]
+			id: "24FACB2E45F4D6A0"
+			tasks: [{
+				id: "021B41C49854A1F9"
+				item: { count: 1, id: "mekanism:basic_control_circuit" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6AE4904C7C8A6E82"
+				"24FF1F4E66B8E6A5"
+			]
+			icon: {
+				components: {
+					"mekanism:energy": {
+						energy_containers: [L;4000000L]
+					}
+				}
+				id: "mekanism:basic_energy_cube"
+			}
+			id: "0F91634D65C79448"
+			tasks: [
+				{
+					id: "2E4A485323A15C79"
+					item: { count: 1, id: "mekanism:basic_universal_cable" }
+					type: "item"
+				}
+				{
+					id: "2F2E5033219438D8"
+					item: { count: 1, id: "mekanism:basic_energy_cube" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["24FF1F4E66B8E6A5"]
+			id: "72AA68CDB30AE239"
+			tasks: [{
+				id: "79220AFDD9ECEF6B"
+				item: { count: 1, id: "mekanism:basic_infusing_factory" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"24FACB2E45F4D6A0"
+				"24FF1F4E66B8E6A5"
+				"4669A5FB64CF2938"
+			]
+			id: "0552D386BD1316EF"
+			tasks: [{
+				id: "325B5BCD23DB5FDF"
+				item: { count: 1, id: "mekanism:crusher" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4669A5FB64CF2938"]
+			id: "798E4EF5655E8166"
+			tasks: [
+				{
+					id: "3A0ECAA89EC8B9F4"
+					item: { count: 1, id: "tconstruct:smeltery_controller" }
+					type: "item"
+				}
+				{
+					id: "765C0C1C5FF72FE4"
+					item: { count: 1, id: "tconstruct:seared_fuel_tank" }
+					type: "item"
+				}
+				{
+					id: "385A8A2DF08E0315"
+					item: { count: 1, id: "tconstruct:seared_drain" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -3.0d
 		}
 	]
 }

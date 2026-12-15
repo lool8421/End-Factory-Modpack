@@ -6,7 +6,7 @@
         }
     ],
     "result": {
-        "amount": 100,
+        "amount": 200,
         "fluid": "minecraft:lava"
     },
     "temperature": 800,

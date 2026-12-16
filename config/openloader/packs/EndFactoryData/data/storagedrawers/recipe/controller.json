@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "CXC",
+        "#D#"
+    ],
+    "key": {
+        "#": {
+            "item": "minecraft:stone"
+        },
+        "C": {
+            "item": "minecraft:comparator"
+        },
+        "X": {
+            "tag": "storagedrawers:drawers"
+        },
+        "D": {
+            "item": "mekanism:alloy_infused"
+        }
+    },
+    "result": {
+        "id": "storagedrawers:controller"
+    }
+}

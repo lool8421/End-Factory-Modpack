@@ -75,6 +75,28 @@
 	# Default: 2
 	# Range: 1 ~ 8
 	effigySlotUsage = 2
+
+["Misc settings"]
+	#Blast radius for volatile portal matter explosion
+	# Default: 3.5
+	# Range: 0.5 ~ 50.0
+	volatilePortalMatterRadius = 3.0
+	#Cooldown between throws of volatile portal matter
+	# Default: 20
+	# Range: 1 ~ 72000
+	volatilePortalMatterCooldown = 20
+	#Sets the increment to distortion effect duration on violent teleport (in ticks)
+	# Default: 100
+	# Range: 1 ~ 1728000
+	ViolentExplosionDistortionTimeIncrement = 100
+	#Limit to how long distortion effect can last
+	# Default: 1200
+	# Range: 1 ~ 1728000
+	ViolentExplosionDistortionTimeCap = 1200
+	#Max distortion level from violent explosions (counting from 0)
+	# Default: 4
+	# Range: 0 ~ 255
+	ViolentExplosionAmplifierCap = 4
 	#To edit ritual loot tables, overwrite loot tables with a datapack at: data/thevoidcult/loot_tables/rituals/ritual_<type>_<tier>.json
 	#Example: ritual_wrath_1.json
 	#Possible types: wrath, greed, gluttony, envy, pride, sloth

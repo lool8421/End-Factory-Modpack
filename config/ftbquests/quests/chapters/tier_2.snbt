@@ -12,6 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["66EA52EC64B0E683"]
 			id: "2AD08AB79B0AD6D3"
 			tasks: [{
 				id: "44938DF6556E7F54"
@@ -108,7 +109,7 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
+			x: -0.5d
 			y: 3.0d
 		}
 		{
@@ -129,10 +130,11 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
+			x: -2.0d
 			y: 3.0d
 		}
 		{
+			dependencies: ["66EA52EC64B0E683"]
 			id: "4669A5FB64CF2938"
 			tasks: [{
 				id: "4F30625B1C3FA647"
@@ -274,6 +276,28 @@
 			]
 			x: -2.0d
 			y: -3.0d
+		}
+		{
+			dependencies: ["66EA52EC64B0E683"]
+			id: "1C552E38CDBA47CF"
+			tasks: [{
+				id: "519290D9477D20FE"
+				item: { count: 1, id: "mekanism:configurator" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6AE4904C7C8A6E82"]
+			id: "57FC7BA6EA7F949A"
+			tasks: [{
+				id: "02D091BBC90C5C93"
+				item: { count: 1, id: "storagedrawers:controller" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.5d
 		}
 	]
 }

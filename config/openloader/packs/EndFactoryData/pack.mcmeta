@@ -36,6 +36,14 @@
       {
         "namespace": "dragonsurvival",
         "path": "recipe/.*_dragon_altar[.]json"
+      },
+      {
+        "namespace": "alexsmobs",
+        "path": "recipe/dimensional_carver.json"
+      },
+      {
+        "namespace": "draconicevolution",
+        "path": "recipe/tools/advanced_dislocator.json"
       }
     ]
   }

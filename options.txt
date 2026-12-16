@@ -133,8 +133,10 @@ key_key.mekanism.key_boost:key.keyboard.left.control
 key_key.mekanism.key_hud:key.keyboard.h
 key_placebo.toggleTrails:key.keyboard.keypad.9
 key_placebo.toggleWings:key.keyboard.keypad.8
+key_key.modernfix.config:key.keyboard.unknown
 key_key.configured.open_mod_list:key.keyboard.unknown
 key_key.guideme.guide:key.keyboard.g
+key_chloride.zoom:key.keyboard.unknown
 key_key.dragonmounts.flight_descent:key.keyboard.z
 key_key.dragonmounts.camera_flight:key.keyboard.f6
 key_key.freelookneoforge.freelook:key.keyboard.y
@@ -153,7 +155,7 @@ key_key.ae2.part_placement_opposite:key.keyboard.left.control
 key_key.ae2.portable_item_cell:key.keyboard.unknown
 key_key.ae2.portable_fluid_cell:key.keyboard.unknown
 key_key.ae2.wireless_terminal:key.keyboard.unknown
-key_key.botania_corporea_request:key.keyboard.c
+key_key.botania_corporea_request:key.keyboard.unknown
 key_key.lightoverlay.enable_overlay:key.keyboard.f7
 key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.ftbchunks.map:key.keyboard.m
@@ -202,7 +204,7 @@ key_key.ftbquests.gui_quest_panel.edit_quest_props:key.keyboard.q
 key_key.toms_storage.open_terminal:key.keyboard.n
 key_cos.key.opencosarmorinventory:key.keyboard.unknown
 key_key.draconicevolution.place_item:key.keyboard.p
-key_key.draconicevolution.tool_config:key.keyboard.c
+key_key.draconicevolution.tool_config:key.keyboard.unknown
 key_key.draconicevolution.tool_modules:key.keyboard.c:SHIFT
 key_key.draconicevolution.toggle_flight:key.keyboard.unknown
 key_key.draconicevolution.toggle_magnet:key.keyboard.unknown
@@ -271,6 +273,9 @@ key_key.jei.previousCategory:key.keyboard.page.up:SHIFT
 key_key.jei.nextCategory:key.keyboard.page.down:SHIFT
 key_key.jei.closeRecipeGui:key.keyboard.escape
 key_key.jei.copy.recipe.id:key.keyboard.unknown
+key_key.constructionwand.void_sack_toggle:key.keyboard.m
+key_key.constructionwand.wand_undo:key.keyboard.k
+key_key.constructionwand.exchange_select:key.keyboard.keypad.7
 soundCategory_master:0.51
 soundCategory_music:1.0
 soundCategory_record:1.0

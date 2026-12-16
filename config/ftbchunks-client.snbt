@@ -138,16 +138,16 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:endermite": true
-			"alexsmobs:cosmic_cod": true
-			"minecraft:ravager": true
-			"minecraft:witch": true
-			"minecraft:vindicator": true
-			"minecraft:enderman": true
-			"thevoidcult:enderman_cultist": true
-			"minecraft:evoker": true
-			"minecraft:villager": true
 			"minecraft:pillager": true
+			"minecraft:witch": true
+			"minecraft:enderman": true
+			"minecraft:evoker": true
+			"minecraft:vindicator": true
+			"minecraft:ravager": true
+			"minecraft:villager": true
+			"thevoidcult:enderman_cultist": true
+			"alexsmobs:cosmic_cod": true
+			"minecraft:endermite": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "dragonsurvival:elder_dragon_dust"
+        },
+        {
+            "item": "thevoidcult:portal_matter"
+        },
+        {
+            "item": "thevoidcult:portal_matter"
+        },
+        {
+            "item": "thevoidcult:portal_matter"
+        }
+    ],
+    "result": {
+        "id": "draconicevolution:draconium_dust"
+    }
+}

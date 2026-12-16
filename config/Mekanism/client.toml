@@ -124,27 +124,27 @@
 	#The last position the Crafting window was in when it was closed, and whether it was pinned.
 	[window.crafting0]
 		#The x component of this window's last position.
-		x = 2147483647
+		x = -171
 		#The y component of this window's last position.
-		y = 2147483647
+		y = 1
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false
 
 	#The last position the Crafting window was in when it was closed, and whether it was pinned.
 	[window.crafting1]
 		#The x component of this window's last position.
-		x = 2147483647
+		x = -173
 		#The y component of this window's last position.
-		y = 2147483647
+		y = 80
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false
 
 	#The last position the Crafting window was in when it was closed, and whether it was pinned.
 	[window.crafting2]
 		#The x component of this window's last position.
-		x = 2147483647
+		x = -173
 		#The y component of this window's last position.
-		y = 2147483647
+		y = 160
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false
 

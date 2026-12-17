@@ -1,0 +1,112 @@
+{
+    "type": "draconicevolution:fusion_crafting",
+    "catalyst": {
+        "type": "draconicevolution:stack",
+        "count": 1,
+        "items": "thevoidcult:warped_netherite_block"
+    },
+    "ingredients": [
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "thevoidcult:volatile_portal_matter_block"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "thevoidcult:volatile_portal_matter_block"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "thevoidcult:volatile_portal_matter_block"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "thevoidcult:volatile_portal_matter_block"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "draconicevolution:chaotic_core"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "draconicevolution:chaotic_core"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "draconicevolution:chaotic_core"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "draconicevolution:chaotic_core"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "minecraft:end_crystal"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "minecraft:end_crystal"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "minecraft:end_crystal"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "minecraft:end_crystal"
+            }
+        }
+    ],
+    "result": {
+        "count": 1,
+        "id": "minecraft:end_portal_frame"
+    },
+    "techLevel": "chaotic",
+    "totalEnergy": 25000000000
+}

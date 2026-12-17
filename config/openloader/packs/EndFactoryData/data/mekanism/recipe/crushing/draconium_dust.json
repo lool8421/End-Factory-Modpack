@@ -1,0 +1,11 @@
+{
+    "type": "mekanism:crushing",
+    "input": {
+        "count": 1,
+        "tag": "c:ores/draconium"
+    },
+    "output": {
+        "count": 8,
+        "id": "draconicevolution:draconium_dust"
+    }
+}

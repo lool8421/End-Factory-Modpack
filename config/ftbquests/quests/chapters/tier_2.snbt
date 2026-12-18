@@ -154,7 +154,7 @@
 				type: "item"
 			}]
 			x: 2.5d
-			y: 0.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["50AA6B671A5338BD"]
@@ -297,6 +297,28 @@
 				type: "item"
 			}]
 			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0552D386BD1316EF"]
+			id: "495DB4CD3940E617"
+			tasks: [{
+				id: "2E257D05F35312EE"
+				item: { count: 1, id: "mekanism:bio_fuel" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["495DB4CD3940E617"]
+			id: "12B591A110474AA3"
+			tasks: [{
+				id: "684B999CF0DE2990"
+				item: { count: 1, id: "mekanismgenerators:bio_generator" }
+				type: "item"
+			}]
+			x: 2.5d
 			y: 1.5d
 		}
 	]

@@ -10,5 +10,653 @@
 	images: [ ]
 	order_index: 3
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "1B15ED6AD3FB040C"
+			tasks: [{
+				id: "56E9A46135AA5933"
+				item: { count: 1, id: "mekanism:dust_diamond" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			id: "5B6C99C530EB2C27"
+			tasks: [{
+				id: "77C3A82384F2242B"
+				item: { count: 1, id: "mekanism:dust_obsidian" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5B6C99C530EB2C27"
+				"1B15ED6AD3FB040C"
+			]
+			id: "65B35C554CD44A0F"
+			tasks: [{
+				id: "36EF1954BBD5AA82"
+				item: { count: 1, id: "mekanism:dust_refined_obsidian" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1B15ED6AD3FB040C"
+				"10735A51AE10ECC0"
+			]
+			id: "717B5F7F4244E488"
+			tasks: [
+				{
+					id: "1A41D891BFC83DF9"
+					item: { count: 1, id: "mekanism:alloy_reinforced" }
+					type: "item"
+				}
+				{
+					id: "44A6A4C4DE34B321"
+					item: { count: 1, id: "mekanism:elite_control_circuit" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"65B35C554CD44A0F"
+				"717B5F7F4244E488"
+			]
+			id: "4139EDB5722BEF7A"
+			tasks: [
+				{
+					id: "38A5787E46A8D28E"
+					item: { count: 1, id: "mekanism:ultimate_control_circuit" }
+					type: "item"
+				}
+				{
+					id: "510295DDA488058B"
+					item: { count: 1, id: "mekanism:alloy_atomic" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4139EDB5722BEF7A"]
+			id: "50A31F9827B6F362"
+			tasks: [{
+				id: "750AFB7F99421CF3"
+				item: { count: 1, id: "mekanism:enrichment_chamber" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "10735A51AE10ECC0"
+			tasks: [{
+				id: "5BC7E3CE8337BFCF"
+				item: { count: 1, id: "mekanism:advanced_control_circuit" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0E8DB5D28E93ADC3"]
+			id: "7EF53E999506682C"
+			tasks: [{
+				id: "0EEC455FF54F5F79"
+				item: { count: 1, id: "mekanism:combiner" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"50A31F9827B6F362"
+				"786CE983A20D33A5"
+			]
+			id: "0E8DB5D28E93ADC3"
+			tasks: [{
+				id: "62B430A330B80F43"
+				item: { count: 1, id: "mekanism:hdpe_sheet" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"50A31F9827B6F362"
+				"659758F2A24FD948"
+				"181CC521A3524B4D"
+			]
+			id: "0159612698F43B37"
+			tasks: [{
+				id: "6680F87DCF5D8915"
+				item: { count: 1, id: "mekanism:pressurized_reaction_chamber" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"0159612698F43B37"
+				"6B9A2E9A770AB1DD"
+			]
+			id: "732003AF8861CDBF"
+			tasks: [{
+				id: "7EDB1720FF01CD80"
+				item: { count: 1, id: "mekanism:substrate" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"732003AF8861CDBF"
+				"0159612698F43B37"
+			]
+			id: "786CE983A20D33A5"
+			tasks: [{
+				id: "213C8F5923F74C3D"
+				item: { count: 1, id: "mekanism:hdpe_pellet" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"7EF53E999506682C"
+				"65B35C554CD44A0F"
+			]
+			id: "6508A5DE5A043D10"
+			rewards: [{
+				count: 32
+				id: "55328C82A0F0C43A"
+				item: {
+					count: 1
+					id: "thevoidcult:volatile_portal_matter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "196BB4CDA9DF1315"
+				item: { count: 1, id: "alexsmobs:mysterious_worm" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6508A5DE5A043D10"]
+			id: "60E3D4A2F1E84C5C"
+			tasks: [{
+				id: "080F30056D2F0B4D"
+				item: { count: 1, id: "alexsmobs:void_worm_eye" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E8DB5D28E93ADC3"]
+			id: "692C800DBD5F08F7"
+			tasks: [{
+				id: "1E28F1BDC6E719E2"
+				item: { count: 1, id: "draconicevolution:basic_crafting_injector" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["60E3D4A2F1E84C5C"]
+			id: "4D589681BC86D2CF"
+			tasks: [{
+				id: "4D80DE6ACEFF6FBF"
+				item: { count: 1, id: "draconicevolution:crafting_core" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4D589681BC86D2CF"
+				"692C800DBD5F08F7"
+			]
+			id: "2C206CC9AA34BBE0"
+			tasks: [{
+				count: 81L
+				id: "7E8443C05C75B93F"
+				item: { count: 1, id: "thevoidcult:warped_diamond_block" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			id: "659758F2A24FD948"
+			tasks: [
+				{
+					id: "2697A9087FC2D888"
+					item: { count: 1, id: "mekanism:basic_mechanical_pipe" }
+					type: "item"
+				}
+				{
+					id: "6661B015618A4E20"
+					item: { count: 1, id: "mekanism:basic_fluid_tank" }
+					type: "item"
+				}
+				{
+					id: "34EE5BFB676E0F07"
+					item: { count: 1, id: "mekanism:electric_pump" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["659758F2A24FD948"]
+			id: "6B9A2E9A770AB1DD"
+			tasks: [{
+				id: "618F68EA2C45EF6C"
+				item: { count: 1, id: "mekanism:electrolytic_separator" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			id: "40C915CCB46762E6"
+			tasks: [{
+				id: "62C4474C79FC7BA5"
+				item: { count: 1, id: "minecraft:ominous_bottle" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["40C915CCB46762E6"]
+			id: "49DBD00A68D89B3F"
+			tasks: [{
+				id: "1E6BD87F532B335F"
+				item: { count: 1, id: "minecraft:totem_of_undying" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["49DBD00A68D89B3F"]
+			id: "010D9920AC6FE02E"
+			tasks: [{
+				id: "35D9BB5A2FE5A730"
+				item: { count: 1, id: "thevoidcult:ender_effigy" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 1.5d
+		}
+		{
+			id: "181CC521A3524B4D"
+			tasks: [
+				{
+					id: "38A2E91D8282AB40"
+					item: { count: 1, id: "mekanism:basic_pressurized_tube" }
+					type: "item"
+				}
+				{
+					id: "7DF73C25E1660B3B"
+					item: { count: 1, id: "mekanism:basic_chemical_tank" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2C206CC9AA34BBE0"]
+			id: "6B17EA4961215D5F"
+			size: 1.5d
+			tasks: [{
+				id: "36671E75C898B78A"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6393521617DB8537"]
+			id: "329B16CAA102B41B"
+			tasks: [{
+				id: "5E68E068F23857F5"
+				item: { count: 1, id: "minecraft:end_crystal" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6CA6E8645806C19E"
+				"24909C8A29A5A59A"
+			]
+			id: "6393521617DB8537"
+			tasks: [{
+				id: "452C6EDEADCB1232"
+				item: { count: 1, id: "botania:life_essence" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6393521617DB8537"]
+			id: "02B1A7E3DD8C8D3C"
+			tasks: [{
+				id: "0A86D2BE80375F82"
+				item: { count: 1, id: "botania:gaia_ingot" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2D91C16DF608ECAC"]
+			id: "5C1C45F5A91F3C09"
+			tasks: [{
+				id: "76C4B34CEA5BF641"
+				item: { count: 1, id: "botania:terrasteel_ingot" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5C1C45F5A91F3C09"]
+			id: "054F0F5E979AC5CC"
+			tasks: [
+				{
+					id: "3995968FA359C2ED"
+					item: { count: 1, id: "botania:elementium_ingot" }
+					type: "item"
+				}
+				{
+					id: "592D57CD3949B891"
+					item: { count: 1, id: "botania:pixie_dust" }
+					type: "item"
+				}
+				{
+					id: "3107BB5F07C371D3"
+					item: { count: 1, id: "botania:dragonstone" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 3.0d
+		}
+		{
+			id: "2D91C16DF608ECAC"
+			tasks: [
+				{
+					id: "0EC8C2EB15ECA9C2"
+					item: { count: 1, id: "botania:manasteel_ingot" }
+					type: "item"
+				}
+				{
+					id: "276489B41BEADB30"
+					item: { count: 1, id: "botania:mana_pearl" }
+					type: "item"
+				}
+				{
+					id: "342AE0C72A681AE1"
+					item: { count: 1, id: "botania:mana_diamond" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 7.5d
+		}
+		{
+			id: "5A1DAAD5D24BDFC0"
+			tasks: [{
+				id: "020522FD3A84A13C"
+				item: { count: 1, id: "mekanism:basic_logistical_transporter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["732003AF8861CDBF"]
+			id: "05132F722B432873"
+			tasks: [{
+				id: "35E07055FB0C6A94"
+				item: { count: 1, id: "botania:fertilizer" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5C88875226D697D0"]
+			id: "6CA6E8645806C19E"
+			tasks: [{
+				id: "556A8CA4BF12CE3F"
+				item: { count: 1, id: "minecraft:beacon" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			id: "5C88875226D697D0"
+			tasks: [{
+				count: 3L
+				id: "19DEC9538726ABD0"
+				item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["05132F722B432873"]
+			id: "392BA1209E3124FA"
+			tasks: [
+				{
+					id: "19B7C7D685A9794C"
+					item: { count: 1, id: "botania:white_petal" }
+					type: "item"
+				}
+				{
+					id: "6D17EBF3BE8A2B16"
+					item: { count: 1, id: "botania:apothecary_default" }
+					type: "item"
+				}
+				{
+					id: "4C7B159C33F59072"
+					item: { count: 1, id: "botania:pure_daisy" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["392BA1209E3124FA"]
+			id: "50B32EE024F3B14E"
+			tasks: [
+				{
+					id: "06B3529B18FD4EAA"
+					item: { count: 1, id: "botania:livingrock" }
+					type: "item"
+				}
+				{
+					id: "3AF830682E37D965"
+					item: { count: 1, id: "botania:livingwood_log" }
+					type: "item"
+				}
+				{
+					id: "0CFA42D10A5EA734"
+					item: { count: 1, id: "botania:mana_pool" }
+					type: "item"
+				}
+				{
+					id: "2A7B47D7A95F0837"
+					item: { count: 1, id: "botania:mana_spreader" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["50B32EE024F3B14E"]
+			id: "7F79F7B22E99EEA7"
+			tasks: [{
+				id: "0F22DA4B65639B02"
+				item: { count: 1, id: "botania:runic_altar" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7F79F7B22E99EEA7"]
+			id: "63B98F43E24166D0"
+			tasks: [
+				{
+					id: "5DB4E97E31487190"
+					item: { count: 1, id: "botania:terra_plate" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5B44A04648A5B573"
+					item: { count: 1, id: "minecraft:lapis_block" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "40CD581BD9B679F1"
+					item: { count: 1, id: "botania:livingrock" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5C1C45F5A91F3C09"
+				"63B98F43E24166D0"
+			]
+			id: "47A1373F6C7B9971"
+			tasks: [
+				{
+					count: 2L
+					id: "5F0F00A9BF161B4D"
+					item: { count: 1, id: "botania:natura_pylon" }
+					type: "item"
+				}
+				{
+					id: "1202B9E84004059F"
+					item: { count: 1, id: "botania:alfheim_portal" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["054F0F5E979AC5CC"]
+			id: "24909C8A29A5A59A"
+			tasks: [{
+				count: 4L
+				id: "11D26899CB15DA58"
+				item: { count: 1, id: "botania:gaia_pylon" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["329B16CAA102B41B"]
+			id: "17DCBA993E2DB67E"
+			tasks: [
+				{
+					id: "06F11146D5F865AB"
+					item: { count: 1, id: "minecraft:dragon_egg" }
+					type: "item"
+				}
+				{
+					id: "17F944DD72D3458B"
+					item: { count: 1, id: "draconicevolution:dragon_heart" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["732003AF8861CDBF"]
+			id: "473C6BA7225FE715"
+			tasks: [{
+				id: "35ECBEF3D2AE2F30"
+				item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			id: "79896772711B9AB0"
+			tasks: [
+				{
+					id: "60A45CE4EDE7BA40"
+					item: { count: 1, id: "ae2:inscriber" }
+					type: "item"
+				}
+				{
+					id: "1B00F71F2BAA16EB"
+					item: { count: 1, id: "ae2:calculation_processor_press" }
+					type: "item"
+				}
+				{
+					id: "187D99D2D273B0C1"
+					item: { count: 1, id: "ae2:engineering_processor_press" }
+					type: "item"
+				}
+				{
+					id: "007F2BF986D4F1D9"
+					item: { count: 1, id: "ae2:silicon_press" }
+					type: "item"
+				}
+				{
+					id: "4F33B89A6D2BBA91"
+					item: { count: 1, id: "ae2:logic_processor_press" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 1.5d
+		}
+	]
 }

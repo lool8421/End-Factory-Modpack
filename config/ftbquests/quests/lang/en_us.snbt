@@ -3,6 +3,7 @@
 	chapter.0D574DE69E2ED3C1.title: "Tier 2"
 	chapter.0F40E87DB3CA8E53.title: "Storage tools"
 	chapter.262D55FAF2E3AA37.title: "Tier 5"
+	chapter.2FB7A32BA830F35C.title: "Guide books"
 	chapter.40608CF687C18383.title: "Misc tools"
 	chapter.40D220136E4D6ABA.title: "Tier 4"
 	chapter.4404D3A6A0E9C2A7.title: "Tier 1"
@@ -11,11 +12,17 @@
 	chapter.5EC49C65F7DDA1DE.title: "Tier 0"
 	chapter_group.39C2BFDCE2EB65B4.title: "Progression"
 	chapter_group.57BD7FBE97823163.title: "Utilities"
+	quest.05132F722B432873.quest_desc: [
+		"A fertilizer that will let you grow mythical flowers that will let you get started with botania."
+		""
+		"Just FYI, you don't have to take on this branch, you can wait until tier 4 chapter and skip to ritual of gaia by stealing terrasteel from elven dimension if you don't like playing with botania."
+	]
 	quest.0552D386BD1316EF.quest_desc: ["Lets you crush stuff into pulverized version. You need to pulverize gold to progress. It is also an alternative way to process ores with x2 output from melter/smeltery."]
 	quest.0552D386BD1316EF.title: "Hydraulic press youtube video"
 	quest.0A5DB72BBE4C2241.quest_desc: ["You're stranded in the void of the end dimension, your objective is to run a cult-factory of endermen to be able to build your own end portal."]
 	quest.0F91634D65C79448.quest_desc: ["Using energy cubes and cables allows you to store and move energy more conveniently than having to constantly move your generators next to your machines."]
 	quest.0F91634D65C79448.title: "Power and control"
+	quest.12B591A110474AA3.quest_desc: ["A much better energy generator. Requires bio fuel to run."]
 	quest.175F4010F5872C9B.quest_desc: [
 		"Using tom's simple storage you can gain an access to entirety of your storage from 1 place"
 		""
@@ -36,8 +43,12 @@
 		"Cultists will also join altars passively, this staff just lets you control them."
 	]
 	quest.1A387359C8629064.title: "Enderman resources department"
-	quest.1C552E38CDBA47CF.quest_desc: ["Configurator lets you configure faces of mekanism blocks and cables easier."]
-	quest.1C552E38CDBA47CF.title: "Engineering for dummies"
+	quest.1C552E38CDBA47CF.quest_desc: [
+		"Configurator lets you configure faces of mekanism blocks and cables easier. Now you're like a real engineer."
+		""
+		"Sneak+scroll to change the setting of the configurator."
+	]
+	quest.1C552E38CDBA47CF.title: "Pi = 3"
 	quest.22C21C81B392CBBF.quest_desc: [
 		"Metallurgic infuser can help you make alloys out of powdered items and some other materials. You should have an access to osmium by this point which can be used to craft this machine."
 		""
@@ -62,6 +73,7 @@
 	]
 	quest.2B44E2DBA3DBC422.quest_desc: ["Start off from harvesting some chorus flowers. Remember to cut the flower itself and not the stem, otherwise you may lose it. You can use nearby end rods if you don't know how to fly (or just press G and don't thank me)"]
 	quest.2B44E2DBA3DBC422.title: "Weird wood"
+	quest.2D91C16DF608ECAC.quest_desc: ["You probably got some mana resources to start from rituals already so that's a freebie, better focus on harder resources."]
 	quest.372AEA0354BF8DAB.quest_desc: [
 		"You can use inventory hoppers to automatically input or output items between your network and external inventories."
 		""
@@ -81,8 +93,10 @@
 		"too lazy to elaborate further..."
 		""
 		""
-		"These cultists give random structure loot, won't even bother having their own loot table, will just steal someone else's loot."
+		"These cultists may not bother running rituals all the time and may produce absurdly low amounts of items, but if they fetch you something, it may happen to be extremely useful. Have fun gambling."
 	]
+	quest.473C6BA7225FE715.quest_desc: ["Now power generation is getting somewhere. Burn ethene for a large amount of power."]
+	quest.495DB4CD3940E617.quest_desc: ["Crushing plants can create some bio fuel. It can come in handy for power generation and later recipes."]
 	quest.4A33DE2DE71335AA.title: "Tier 3 resources"
 	quest.50AA6B671A5338BD.quest_desc: [
 		"You can use pulverized gold in metallurgic infuser alongside some volatile portal matter to craft warped gold blocks - a block used to assemble a tier 3 void altar."
@@ -108,6 +122,7 @@
 	quest.56B287F1B3DB28C0.title: "Portal alloys?"
 	quest.57FC7BA6EA7F949A.quest_desc: ["Lets you merge drawers in a large area into 1, making it the access point through which you can insert items or attach an inventory cable connector to view all drawer contents in your storage network."]
 	quest.57FC7BA6EA7F949A.title: "Just a bigger drawer"
+	quest.5C1C45F5A91F3C09.quest_desc: ["As i said... if you're too lazy to play with botania, you can use tier 4 sloth rituals to have a small chance to steal some terrasteel from elven dimension."]
 	quest.5F4E605F58E9F519.quest_desc: [
 		"Same as before"
 		""

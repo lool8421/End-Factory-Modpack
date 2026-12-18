@@ -3,22 +3,22 @@
     "category": "misc",
     "key": {
         "A": {
-            "tag": "mekanism:alloys/basic"
+            "tag": "mekanism:alloys/atomic"
         },
         "C": {
-            "tag": "c:circuits/basic"
+            "tag": "c:circuits/ultimate"
         },
         "I": {
-            "item": "minecraft:emerald"
+            "tag": "c:ingots/steel"
         },
         "X": {
             "item": "mekanism:steel_casing"
         }
     },
     "pattern": [
-        "ACA",
-        "IXI",
-        "ACA"
+        "ICI",
+        "AXA",
+        "ICI"
     ],
     "result": {
         "count": 1,

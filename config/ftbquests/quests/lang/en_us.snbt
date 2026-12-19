@@ -12,14 +12,35 @@
 	chapter.5EC49C65F7DDA1DE.title: "Tier 0"
 	chapter_group.39C2BFDCE2EB65B4.title: "Progression"
 	chapter_group.57BD7FBE97823163.title: "Utilities"
+	quest.010D9920AC6FE02E.quest_desc: [
+		"Ender effigies cost totems to craft. These are an upgrade to enderman cultists in a way that these can't die, don't wander around, don't take breaks and are always obedient. "
+		""
+		"A single effigy takes 2x the altar capacity, but can steal 3-4x as many items. Place one near a void altar, give it a sin fruit and it will produce appropriate items."
+	]
+	quest.010D9920AC6FE02E.title: "AI took our jobs"
+	quest.0159612698F43B37.quest_desc: ["Wait. it's not what PRC stands for? anyways... you can use this machine to chemically process items under pressure. Usually reactions take a liquid, a gas and an item and output an item with a gas."]
+	quest.0159612698F43B37.title: "People's Republic of China"
+	quest.02B1A7E3DD8C8D3C.quest_desc: ["If gaia bossfight wasn't challenging enough, you can give harder variant a shot, Click on a beacon with gaia spirit ingot to make the boss harder but increase its reward."]
+	quest.02B1A7E3DD8C8D3C.title: "That's all you've got?"
+	quest.02D53EEFE6F69EF7.quest_desc: ["Boiler is a mekanism multiblock which lets you use heat (or electricity/superheated sodium) to produce steam. Using electricity is generally wasteful unless you don't care about electricity costs. Placing heat sources next to it should deliver heat into the device."]
+	quest.02D53EEFE6F69EF7.title: "Boil the hell out of it"
 	quest.05132F722B432873.quest_desc: [
 		"A fertilizer that will let you grow mythical flowers that will let you get started with botania."
 		""
 		"Just FYI, you don't have to take on this branch, you can wait until tier 4 chapter and skip to ritual of gaia by stealing terrasteel from elven dimension if you don't like playing with botania."
 	]
+	quest.05132F722B432873.title: "Fertilizer, but better"
+	quest.054F0F5E979AC5CC.quest_desc: [
+		"Chug mana items into the elven portal"
+		""
+		"Eventually steal them from the elves if you're already tier 4+"
+	]
+	quest.054F0F5E979AC5CC.title: "Elven resources"
 	quest.0552D386BD1316EF.quest_desc: ["Lets you crush stuff into pulverized version. You need to pulverize gold to progress. It is also an alternative way to process ores with x2 output from melter/smeltery."]
 	quest.0552D386BD1316EF.title: "Hydraulic press youtube video"
 	quest.0A5DB72BBE4C2241.quest_desc: ["You're stranded in the void of the end dimension, your objective is to run a cult-factory of endermen to be able to build your own end portal."]
+	quest.0E8DB5D28E93ADC3.quest_desc: ["Just shaping it into a sheet."]
+	quest.0E8DB5D28E93ADC3.title: "Age of plastic"
 	quest.0F91634D65C79448.quest_desc: ["Using energy cubes and cables allows you to store and move energy more conveniently than having to constantly move your generators next to your machines."]
 	quest.0F91634D65C79448.title: "Power and control"
 	quest.12B591A110474AA3.quest_desc: ["A much better energy generator. Requires bio fuel to run."]
@@ -33,6 +54,14 @@
 		"Inventory cable connectors can be used to connect inventories other sub-networks to make them viewable from the parent network."
 	]
 	quest.175F4010F5872C9B.title: "Making storage simpler"
+	quest.17DCBA993E2DB67E.quest_desc: [
+		"Normally you would have to defeat the ender dragon, but you're one already, so instead of fighting, you can clone yourself - Stand near 4 end crystals, select the \"Conjure Self\" ability in your ability loadout and \"clone yourself\" by creating ender dragon loot without actually having to fight anything."
+		""
+		"Eggs can be hatched by the way... does that mean you're your own parent now?"
+	]
+	quest.17DCBA993E2DB67E.title: "Create new life"
+	quest.181CC521A3524B4D.quest_desc: ["Tubes are used for transporting gases and chemicals which can be stored in chemical tanks."]
+	quest.181CC521A3524B4D.title: "Under pressure"
 	quest.1A387359C8629064.quest_desc: [
 		"With this staff, you can right click on recruited endermen to tell them to follow you. "
 		""
@@ -54,6 +83,7 @@
 		""
 		"Place it next to your heat generator to supply it with power. If it doesn't receive power, try to configure it input sides."
 	]
+	quest.24909C8A29A5A59A.quest_desc: ["Component of the gaia altar. Place these 4 blocks diagonally and 1 block up away from a beacon block."]
 	quest.24FACB2E45F4D6A0.quest_desc: ["By combining osmium and redstone in metallurgic infuser, you can craft some circuits which are a commonly used mekanism crafting ingredient."]
 	quest.24FACB2E45F4D6A0.title: "Basic electronics"
 	quest.24FF1F4E66B8E6A5.quest_desc: ["Steel casing will be needed for crafting machines that can accomplish more complex tasks. To craft it, you need to use metallurgic infuser to craft steel out of coal and iron."]
@@ -73,14 +103,33 @@
 	]
 	quest.2B44E2DBA3DBC422.quest_desc: ["Start off from harvesting some chorus flowers. Remember to cut the flower itself and not the stem, otherwise you may lose it. You can use nearby end rods if you don't know how to fly (or just press G and don't thank me)"]
 	quest.2B44E2DBA3DBC422.title: "Weird wood"
+	quest.2C206CC9AA34BBE0.quest_desc: ["Yeah, you know the pattern now, You need warped diamond blocks to build a tier 4 void altar, unlocking you even more resources and boosting your generation even more."]
+	quest.2C206CC9AA34BBE0.title: "Tier 4 soon"
 	quest.2D91C16DF608ECAC.quest_desc: ["You probably got some mana resources to start from rituals already so that's a freebie, better focus on harder resources."]
+	quest.2D91C16DF608ECAC.title: "Mana resources"
+	quest.2EC002CC26E3F323.quest_desc: ["Best food source for an ender dragon outside of end crystals. Essentially a golden apple but with a lot more nutritional value. May come in handy because this chapter has several combat challenges to overcome."]
+	quest.329B16CAA102B41B.quest_desc: [
+		"End crystals are extremely useful in this modpack for several reasons:"
+		""
+		"- These can be used to increase void altar capacity by yet another 4 slots"
+		"- You can heal and feed off these, so you no longer need to eat."
+		"- You can use these crystals to perform ritual abilities"
+		"- Craft end portal frames (and beat the modpack)"
+	]
+	quest.329B16CAA102B41B.title: "Harness the life"
 	quest.372AEA0354BF8DAB.quest_desc: [
 		"You can use inventory hoppers to automatically input or output items between your network and external inventories."
 		""
 		"Additionally you can use invenotry configurator to choose the prioritiy of a specific inventory cable connector, so whenever you take or put an item into your network, it will check for that inventory first/last, additionally you can set up item filters in those."
 	]
 	quest.372AEA0354BF8DAB.title: "Making storage less simple?"
+	quest.392BA1209E3124FA.quest_desc: ["Pure daisy can be used to make living wood and living rock for botania progression."]
+	quest.392BA1209E3124FA.title: "Flower that took a shower"
 	quest.3B631F3A15DC4609.quest_desc: ["While hunting endermen, they might lose tolerance towards you over time. This helmet will make sure that they won't attack you when stared at and will let you recruit them if you for some reason decide to become a human some day. "]
+	quest.3D39EF5F2C0E64DA.quest_desc: ["Turbine is an another multiblock, used to convert steam into power, it can also condense steam back into water for further heating. The process is way more efficient and scalable than simple generators."]
+	quest.3D39EF5F2C0E64DA.title: "Spinny power"
+	quest.40C915CCB46762E6.quest_desc: ["Tier 3 wrath rituals can kidnap you some zombie villagers and tier 3 gluttony rituals can produce ominous bottles. You can make use of these to create conditions for a pillager raid."]
+	quest.40C915CCB46762E6.title: "Pillagers want to know your location."
 	quest.43A05EB954F94692.quest_desc: ["By using envy rituals, you can sand, gravel and clay, these can be crafted into grout which is how you get started with tinkers. It's recommended to craft half a stack of these before before moving on."]
 	quest.43A05EB954F94692.title: "I am Grout!"
 	quest.4669A5FB64CF2938.quest_desc: [
@@ -95,15 +144,35 @@
 		""
 		"These cultists may not bother running rituals all the time and may produce absurdly low amounts of items, but if they fetch you something, it may happen to be extremely useful. Have fun gambling."
 	]
-	quest.473C6BA7225FE715.quest_desc: ["Now power generation is getting somewhere. Burn ethene for a large amount of power."]
+	quest.473C6BA7225FE715.quest_desc: [
+		"Instead of burning fossil fuels or bio fuel, you can burn ethene instead for even more power."
+		""
+		"Alternatively if you produce oxygen, you can burn hydrogen to recover some energy, although due to conservation of energy, you will end up net-negative regardless."
+	]
+	quest.473C6BA7225FE715.title: "I love the burning smell in the morning"
+	quest.47A1373F6C7B9971.quest_desc: ["You can build an elven portal which cannot be crossed by living beings, however it can be crossed by items to trade mana items for elven items such as elementium ingots."]
+	quest.47A1373F6C7B9971.title: "A different kind of trading."
+	quest.47C59D83E23149FB.quest_desc: ["You might've noticed that mining ores or killing mobs drops elder dragon fragments, which are remnants of some ancient draconic civilization. You can either consume these to get stronger or disassemble into dust, then infuse it with portal matter to create draconium dust. Smelt it to make ingots."]
+	quest.47C59D83E23149FB.title: "Quite literally a you-steel"
 	quest.495DB4CD3940E617.quest_desc: ["Crushing plants can create some bio fuel. It can come in handy for power generation and later recipes."]
+	quest.49DBD00A68D89B3F.quest_desc: [
+		"Raids can make you obtain some totems of undying, assuming you didn't just knock all the evokers into the void."
+		""
+		"Hint: use hard difficulty for more totems. You may not get any totems on easy difficulty as well."
+	]
+	quest.49DBD00A68D89B3F.title: "Refusing to die"
 	quest.4A33DE2DE71335AA.title: "Tier 3 resources"
+	quest.4D589681BC86D2CF.quest_desc: ["The core component of draconic fusion crafting."]
+	quest.4D589681BC86D2CF.title: "Always."
+	quest.50A31F9827B6F362.title: "Becoming rich (not really)"
 	quest.50AA6B671A5338BD.quest_desc: [
 		"You can use pulverized gold in metallurgic infuser alongside some volatile portal matter to craft warped gold blocks - a block used to assemble a tier 3 void altar."
 		""
 		"Just be mindful of its high crafting costs, better altars ain't cheap."
 	]
 	quest.50AA6B671A5338BD.title: "Tier 3 preparations"
+	quest.50B32EE024F3B14E.quest_desc: ["You can harness mana with living materials, as well as a mana generating flower of your choice (check lexica botania book)"]
+	quest.50B32EE024F3B14E.title: "It's alive!"
 	quest.5333D3CD6A69999E.quest_desc: [
 		"Since you're now capable of producing items, try to expand your starting island, ideally 30 blocks away so endermen can spawn."
 		""
@@ -112,6 +181,8 @@
 		"If you really don't want to fight endermen however, ender pearls have 1% chance to drop from chorus stems."
 	]
 	quest.5333D3CD6A69999E.title: "I thought we're gonna hire them..."
+	quest.549D1427507D2F47.quest_desc: ["It can be used to produce heat without electricity costs. If you want to lose energy, use electric heater instead."]
+	quest.549D1427507D2F47.title: "Staying warm"
 	quest.56677723A8B01E66.quest_desc: [
 		"Hoppers can be placed above the altar to automatically collect stolen items and funnel them into chests. Wooden hoppers are a cheap early game alternative to standard hoppers."
 		""
@@ -122,18 +193,50 @@
 	quest.56B287F1B3DB28C0.title: "Portal alloys?"
 	quest.57FC7BA6EA7F949A.quest_desc: ["Lets you merge drawers in a large area into 1, making it the access point through which you can insert items or attach an inventory cable connector to view all drawer contents in your storage network."]
 	quest.57FC7BA6EA7F949A.title: "Just a bigger drawer"
-	quest.5C1C45F5A91F3C09.quest_desc: ["As i said... if you're too lazy to play with botania, you can use tier 4 sloth rituals to have a small chance to steal some terrasteel from elven dimension."]
+	quest.5A1DAAD5D24BDFC0.quest_desc: ["Logistical transporters move items around. Higher tiers can be better than hoppers and not be limited to moving items sideways or upwards."]
+	quest.5A1DAAD5D24BDFC0.title: "Hoppers v3"
+	quest.5C1C45F5A91F3C09.quest_desc: [
+		"As i said... if you're too lazy to play with botania, you can use tier 4 sloth rituals to have a small chance to steal some terrasteel from elven dimension."
+		""
+		"Anyways, if you still insist, drop mana pearl, diamond and steel on this plate and concentrate a lot of mana on it."
+	]
+	quest.5C1C45F5A91F3C09.title: "Now that's a lot of mana"
+	quest.5C88875226D697D0.quest_desc: ["Wrath rituals can kidnap some wither skeletons from tier 3 onwards."]
 	quest.5F4E605F58E9F519.quest_desc: [
 		"Same as before"
 		""
 		"Envy cultists are jealous of what civilizations build in other dimensions, so they just borrow some of their blocks, they want a nice looking living space too."
 	]
+	quest.60E3D4A2F1E84C5C.quest_desc: [
+		"Before you begin the void worm bossfight, there's something you might need to know..."
+		""
+		"The void worm is immune to physical damage and your breath. However it has 1 major weakness - distortion."
+		""
+		"Distortion is an effect applied by volatile portal matter. When thrown, it violently teleports nearby entities, applying distortion effect. It increases damage dealt by 10%*lvl and damage received by 20%*lvl, as well as causes random teleportation when taking or dealing damage."
+		""
+		"Void worm seems to be vulnerable to distortion effect and volatile portal matter explosions apply that effect for 2x duration and in a 3x larger radius towards the void worm in particular. "
+		""
+		"Ideally fight the boss away from your main island above a large platform and build a few pillars to splash portal matter off those. Void worm bossfight can become a small 3D bullet hell and it may damage your cultists or end crystals."
+		""
+		"You need to obtain its eye to proceed. "
+	]
+	quest.60E3D4A2F1E84C5C.title: "The Void Worm"
+	quest.6393521617DB8537.quest_desc: [
+		"Once you assemble the altar of gaia, you can shift-click the beacon with a terrasteel ingot to begin the gaia bossfight. During the fight, your flight ability will be disabled and the boss is immune to your breath attacks, however growth-related buffs do still apply."
+		""
+		"Fleeing from the arena will result in guardian of gaia despawning. Defeating the boss will grant you gaia spirits."
+	]
+	quest.6393521617DB8537.title: "Drain the life"
+	quest.63B98F43E24166D0.quest_desc: ["Lets you synthesize terrasteel, takes a lot of mana."]
 	quest.646ED1AF393A16C6.quest_desc: [
 		"Mob pearls are special pearls produced by rituals. Those store trapped mobs inside of them. You can release trapped mobs the same way you would use a spawn egg. Later down the line you can automate opening these with a dispenser, just make sure that it won't spawn a wither while you're off-guard but ah well... don't think too much about it now."
 		""
 		"There are however 2 caveats: these pearls cannot modify mob spawners and cannot summon baby variants of a mob by clicking a mob of the same type."
 	]
 	quest.646ED1AF393A16C6.title: "Spawn eggs? well... sort of"
+	quest.6508A5DE5A043D10.quest_desc: ["This item can be used to summon the void worm boss. If you have fought it before, just to let you know - in this modpack that bossfight is a little different."]
+	quest.659758F2A24FD948.quest_desc: ["Pipes and tanks can be used for movement of fluids. Additionally electric pump can be used to automate water production."]
+	quest.659758F2A24FD948.title: "Pipe dream"
 	quest.66EA52EC64B0E683.quest_desc: [
 		"Expand your altar by creating an additional 5x5 layer underneath the crying obsidian layer out of warped iron blocks (similarly to a beacon). "
 		""
@@ -142,6 +245,8 @@
 		"Upgrade your altar and perform a greed ritual on it to have a chance to obtain some new ores."
 	]
 	quest.66EA52EC64B0E683.title: "Tier 2 resources"
+	quest.692C800DBD5F08F7.quest_desc: ["Fusion injectors can be used to run the fusion crafting from draconic evolution. 8 will be enough for now but it's strongly recommended to get 16 to be done for good."]
+	quest.692C800DBD5F08F7.title: "Fusion is always 20 years away."
 	quest.69985DD653CC61DD.quest_desc: [
 		"Smelt grout as well as some extra sand to craft 4 core components of a basic melter - It should improve the efficiency of iron smelting by 2.6x."
 		""
@@ -156,6 +261,11 @@
 	quest.6AD98C2D7C7276DA.quest_desc: ["Try to use sin fruit and the cult leader staff to get your first workers running. They will passively run rituals without spending any portal matter, in fact they might produce more of it, letting you spend it on other things."]
 	quest.6AD98C2D7C7276DA.title: "Unpaid employees"
 	quest.6AE4904C7C8A6E82.quest_desc: ["Combining copper with redstone in metallurgic infuser produces infused alloy. It's used for most crafting recipes in mekanism as well as unlock an access to tom's simple storage network components."]
+	quest.6B17EA4961215D5F.quest_desc: ["Tier 4 rituals will produce you some new resources that are required to progress further towards escaping this dimension. Prepare for more chemical processing, draconic evolution progression and construction of nuclear reactors."]
+	quest.6B17EA4961215D5F.title: "Tier 4 resources"
+	quest.6B9A2E9A770AB1DD.quest_desc: ["You can use this machine to separate water into hydrogen and oxygen. Costs a lot of power to run."]
+	quest.6B9A2E9A770AB1DD.title: "2H2O = 2H2 + O2"
+	quest.6CA6E8645806C19E.quest_desc: ["Needed to begin the ritual of gaia. Center piece of the altar."]
 	quest.6D581692208BE34F.quest_desc: [
 		"With chorus pickaxe, you can mine crying obsidian to construct your first void altar. Make sure to preserve a 3x3 platform of crying obsidian in the center of your starting island because it will be the base for the altar."
 		""
@@ -176,16 +286,28 @@
 	quest.7001475F356945C4.quest_desc: ["A way to preserve coal at the cost of redstone. This coal variant can smelt 20 items but will consume a lot of redstone to craft. "]
 	quest.72AA68CDB30AE239.quest_desc: ["Factories are upgraded versions of mekanism machines that let you run processes in bulk."]
 	quest.72AA68CDB30AE239.title: "Yet another generic factory modpack"
+	quest.732003AF8861CDBF.quest_desc: ["It's still an organic compound and is used for organic chemistry."]
+	quest.732003AF8861CDBF.title: "Less plant than plant"
 	quest.73B5AC094051CAEB.quest_desc: ["By using chorus fruit, you can craft a pickaxe capable of mining obsidian, however don't think you can use it this freely, its durability is horrible and may randomly teleport you when used."]
 	quest.73B5AC094051CAEB.title: "Starter tools"
+	quest.76B89739DF03B4C9.quest_desc: ["Can be use to move heat around. Note that a cable may lose heat over vast distances."]
+	quest.76B89739DF03B4C9.title: "Hotter stuff"
+	quest.786CE983A20D33A5.quest_desc: ["Processing organic compounds a bit more under pressure to polymerize organic compounds produces HDPE, although it still need to be shaped."]
+	quest.786CE983A20D33A5.title: "Definitely not good for the environment..."
 	quest.7959355A088A5FA8.quest_desc: [
 		"As you consume chorus fruit, its teleportation effects may fracture reality, giving you some portal matter. Portal matter is the core crafting component of items from The Void Cult mod."
 		""
 		"You can alternatively get portal matter from killing end-themed mobs."
 	]
 	quest.7959355A088A5FA8.title: "Glitch in the matrix"
+	quest.79896772711B9AB0.quest_desc: ["Processor presses can be used to advance to applied energistics. Check storage tools tab for more information."]
+	quest.79896772711B9AB0.title: "Wait. Processors past ultimate?"
 	quest.798E4EF5655E8166.quest_desc: ["Melter might not be enough as you scale up, luckily you can craft smeltery. You could technically craft it before but it needs to be fueled with at least some lava, at least now you can obtain it so feel free to make an upgrade."]
 	quest.798E4EF5655E8166.title: "Becoming a true blacksmith"
+	quest.7EF53E999506682C.quest_desc: ["A combiner lets you combine stuff, what did you expect?"]
+	quest.7EF53E999506682C.title: "1+1=2"
+	quest.7F79F7B22E99EEA7.quest_desc: ["By being able to control mana, you can now synthesize some runes which are crafting components of midgame botania items."]
+	quest.7F79F7B22E99EEA7.title: "Arcanism for dummies"
 	task.25997CD34FBE03D9.title: "Cultists work at your altar."
 	task.55585C39699869A4.title: "Welcome to the void"
 }

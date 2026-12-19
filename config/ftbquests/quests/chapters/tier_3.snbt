@@ -50,6 +50,9 @@
 				"1B15ED6AD3FB040C"
 				"10735A51AE10ECC0"
 			]
+			icon: {
+				id: "mekanism:elite_control_circuit"
+			}
 			id: "717B5F7F4244E488"
 			tasks: [
 				{
@@ -71,6 +74,9 @@
 				"65B35C554CD44A0F"
 				"717B5F7F4244E488"
 			]
+			icon: {
+				id: "mekanism:ultimate_control_circuit"
+			}
 			id: "4139EDB5722BEF7A"
 			tasks: [
 				{
@@ -152,6 +158,7 @@
 			dependencies: [
 				"0159612698F43B37"
 				"6B9A2E9A770AB1DD"
+				"495DB4CD3940E617"
 			]
 			id: "732003AF8861CDBF"
 			tasks: [{
@@ -202,18 +209,24 @@
 		{
 			dependencies: ["6508A5DE5A043D10"]
 			id: "60E3D4A2F1E84C5C"
+			min_width: 400
+			shape: "diamond"
 			tasks: [{
 				id: "080F30056D2F0B4D"
 				item: { count: 1, id: "alexsmobs:void_worm_eye" }
 				type: "item"
 			}]
 			x: 2.5d
-			y: 0.0d
+			y: 1.5d
 		}
 		{
-			dependencies: ["0E8DB5D28E93ADC3"]
+			dependencies: [
+				"0E8DB5D28E93ADC3"
+				"47C59D83E23149FB"
+			]
 			id: "692C800DBD5F08F7"
 			tasks: [{
+				count: 8L
 				id: "1E28F1BDC6E719E2"
 				item: { count: 1, id: "draconicevolution:basic_crafting_injector" }
 				type: "item"
@@ -248,6 +261,9 @@
 			y: 4.5d
 		}
 		{
+			icon: {
+				id: "mekanism:basic_fluid_tank"
+			}
 			id: "659758F2A24FD948"
 			tasks: [
 				{
@@ -293,6 +309,7 @@
 		{
 			dependencies: ["40C915CCB46762E6"]
 			id: "49DBD00A68D89B3F"
+			shape: "diamond"
 			tasks: [{
 				id: "1E6BD87F532B335F"
 				item: { count: 1, id: "minecraft:totem_of_undying" }
@@ -313,6 +330,9 @@
 			y: 1.5d
 		}
 		{
+			icon: {
+				id: "mekanism:basic_chemical_tank"
+			}
 			id: "181CC521A3524B4D"
 			tasks: [
 				{
@@ -333,11 +353,28 @@
 			dependencies: ["2C206CC9AA34BBE0"]
 			id: "6B17EA4961215D5F"
 			size: 1.5d
-			tasks: [{
-				id: "36671E75C898B78A"
-				item: { count: 1, id: "minecraft:netherite_ingot" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7BB59927195C5173"
+					item: { count: 1, id: "draconicevolution:overworld_draconium_ore" }
+					type: "item"
+				}
+				{
+					id: "4E9D8EF67A6C855B"
+					item: { count: 1, id: "minecraft:ancient_debris" }
+					type: "item"
+				}
+				{
+					id: "3E7F0D0BADF6185B"
+					item: { count: 1, id: "mekanism:uranium_ore" }
+					type: "item"
+				}
+				{
+					id: "22F6FB8729B70AC4"
+					item: { count: 1, id: "mekanism:fluorite_ore" }
+					type: "item"
+				}
+			]
 			x: 2.5d
 			y: 7.5d
 		}
@@ -358,6 +395,7 @@
 				"24909C8A29A5A59A"
 			]
 			id: "6393521617DB8537"
+			shape: "diamond"
 			tasks: [{
 				id: "452C6EDEADCB1232"
 				item: { count: 1, id: "botania:life_essence" }
@@ -412,6 +450,9 @@
 			y: 3.0d
 		}
 		{
+			icon: {
+				id: "botania:manasteel_ingot"
+			}
 			id: "2D91C16DF608ECAC"
 			tasks: [
 				{
@@ -431,7 +472,7 @@
 				}
 			]
 			x: -8.0d
-			y: 7.5d
+			y: 6.0d
 		}
 		{
 			id: "5A1DAAD5D24BDFC0"
@@ -568,6 +609,7 @@
 				"5C1C45F5A91F3C09"
 				"63B98F43E24166D0"
 			]
+			dependency_requirement: "one_completed"
 			id: "47A1373F6C7B9971"
 			tasks: [
 				{
@@ -623,10 +665,14 @@
 				item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 6.0d
+			x: -0.5d
+			y: 7.5d
 		}
 		{
+			dependencies: [
+				"4139EDB5722BEF7A"
+				"0E8DB5D28E93ADC3"
+			]
 			id: "79896772711B9AB0"
 			tasks: [
 				{
@@ -657,6 +703,145 @@
 			]
 			x: -0.5d
 			y: 1.5d
+		}
+		{
+			dependencies: ["549D1427507D2F47"]
+			id: "76B89739DF03B4C9"
+			tasks: [{
+				id: "1447311F46D79B12"
+				item: { count: 1, id: "mekanism:basic_thermodynamic_conductor" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			id: "549D1427507D2F47"
+			tasks: [{
+				id: "032B171A745FC39C"
+				item: { count: 1, id: "mekanism:fuelwood_heater" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["549D1427507D2F47"]
+			icon: {
+				id: "mekanism:superheating_element"
+			}
+			id: "02D53EEFE6F69EF7"
+			tasks: [
+				{
+					count: 96L
+					id: "75E5D60A2821E8BE"
+					item: { count: 1, id: "mekanism:boiler_casing" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "0AEEC20D360DBC99"
+					item: { count: 1, id: "mekanism:pressure_disperser" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "399618951DE7D998"
+					item: { count: 1, id: "mekanism:boiler_valve" }
+					type: "item"
+				}
+				{
+					id: "3BEBB39BAAD39329"
+					item: { count: 1, id: "mekanism:superheating_element" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["02D53EEFE6F69EF7"]
+			icon: {
+				id: "mekanismgenerators:turbine_blade"
+			}
+			id: "3D39EF5F2C0E64DA"
+			tasks: [
+				{
+					count: 2L
+					id: "7C3778092BF94748"
+					item: { count: 1, id: "mekanismgenerators:turbine_valve" }
+					type: "item"
+				}
+				{
+					count: 117L
+					id: "5BE9C021FB157CB6"
+					item: { count: 1, id: "mekanismgenerators:turbine_casing" }
+					type: "item"
+				}
+				{
+					count: 45L
+					id: "62D08F990BC9FE5A"
+					item: { count: 1, id: "mekanismgenerators:turbine_vent" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "51EAB881514D678E"
+					item: { count: 1, id: "mekanismgenerators:saturating_condenser" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7E5F90F9C8F36818"
+					item: { count: 1, id: "mekanism:pressure_disperser" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3C40B33F3BF66207"
+					item: { count: 1, id: "mekanismgenerators:turbine_rotor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "24442C5AD5FA22B5"
+					item: { count: 1, id: "mekanismgenerators:turbine_blade" }
+					type: "item"
+				}
+				{
+					id: "019766471A77FD95"
+					item: { count: 1, id: "mekanismgenerators:rotational_complex" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "26B89622DD7E0F0E"
+					item: { count: 1, id: "mekanismgenerators:electromagnetic_coil" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			id: "47C59D83E23149FB"
+			tasks: [{
+				id: "0B54E9DE27FE0FDF"
+				item: { count: 1, id: "draconicevolution:draconium_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			id: "2EC002CC26E3F323"
+			tasks: [{
+				id: "21C2C1ED686BC776"
+				item: { count: 1, id: "dragonsurvival:diamond_chorus" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
 		}
 	]
 }

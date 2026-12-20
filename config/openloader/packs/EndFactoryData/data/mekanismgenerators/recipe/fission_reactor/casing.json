@@ -1,0 +1,21 @@
+{
+    "type": "mekanism:mek_data",
+    "category": "misc",
+    "key": {
+        "X": {
+            "tag": "c:ingots/lead"
+        },
+        "Y": {
+            "item": "minecraft:netherite_scrap"
+        }
+    },
+    "pattern": [
+        " X ",
+        "XYX",
+        " X "
+    ],
+    "result": {
+        "count": 4,
+        "id": "mekanismgenerators:fission_reactor_casing"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "type": "mekanism:injecting",
+    "chemical_input": {
+        "amount": 1,
+        "chemical": "mekanism:plutonium"
+    },
+    "item_input": {
+        "count": 4,
+        "item": "draconicevolution:draconium_core"
+    },
+    "output": {
+        "count": 1,
+        "id": "draconicevolution:wyvern_core"
+    },
+    "per_tick_usage": true
+}

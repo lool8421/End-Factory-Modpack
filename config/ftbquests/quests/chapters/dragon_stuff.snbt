@@ -3,9 +3,205 @@
 	default_quest_shape: ""
 	filename: "dragon_stuff"
 	group: "57BD7FBE97823163"
+	icon: {
+		id: "dragonsurvival:elder_dragon_bone"
+	}
 	id: "49203C4C8C967B33"
 	images: [ ]
-	order_index: 2
+	order_index: 1
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "7506A59F972250A9"
+			tasks: [{
+				id: "086E9C9E7F2660F3"
+				item: { count: 1, id: "minecraft:dragon_breath" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.5d
+		}
+		{
+			id: "0425481CDA22A812"
+			tasks: [{
+				id: "1A2D8D8AF8B0467A"
+				item: { count: 1, id: "dragonsurvival:elder_dragon_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0425481CDA22A812"]
+			id: "4EA733A25D01C694"
+			tasks: [{
+				id: "78392CDE2C402961"
+				item: { count: 1, id: "dragonsurvival:elder_dragon_bone" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4EA733A25D01C694"]
+			id: "485CA6191D5FD0B0"
+			tasks: [{
+				id: "5015910C4D9C96A1"
+				item: { count: 1, id: "dragonsurvival:heart_element" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["485CA6191D5FD0B0"]
+			id: "50BC586E5937D4E0"
+			tasks: [{
+				id: "1C66BDB1E73AA929"
+				item: { count: 1, id: "dragonsurvival:weak_dragon_heart" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["50BC586E5937D4E0"]
+			id: "63003222F3CA0AEA"
+			tasks: [{
+				id: "78C7326C3D06A2AD"
+				item: { count: 1, id: "dragonsurvival:elder_dragon_heart" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4EA733A25D01C694"]
+			id: "52351BE5E398A206"
+			tasks: [{
+				id: "44F75C834435BD05"
+				item: { count: 1, id: "dragonsurvival:star_bone" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["63003222F3CA0AEA"]
+			id: "0E93CB07173F9AC2"
+			tasks: [{
+				id: "5A540AC11007F096"
+				item: { count: 1, id: "dragonsurvival:star_heart" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0425481CDA22A812"]
+			id: "44DDB74BC5E8A661"
+			tasks: [{
+				id: "78B938A93B8B5F70"
+				item: { count: 1, id: "dragonsurvival:iron_dragon_treasure" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["17DCBA993E2DB67E"]
+			id: "5C5055800196EEBA"
+			tasks: [{
+				id: "540AB0D575065C2E"
+				item: { components: { "dragonmounts:dragon_breed": "dragonmounts:end" }, count: 1, id: "dragonmounts:dragon_egg" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C5055800196EEBA"]
+			id: "669C2F3319F3847F"
+			tasks: [{
+				id: "7E54DE75E9C2394F"
+				item: { components: { "dragonmounts:dragon_breed": "dragonmounts:water" }, count: 1, id: "dragonmounts:dragon_egg" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5C5055800196EEBA"]
+			id: "6C1ECF3412D5B77A"
+			tasks: [{
+				id: "7321BEA5B84BE8A8"
+				item: { components: { "dragonmounts:dragon_breed": "dragonmounts:aether" }, count: 1, id: "dragonmounts:dragon_egg" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5C5055800196EEBA"]
+			id: "1438EA53603D6E78"
+			tasks: [{
+				id: "09AEE04099C1F27C"
+				item: { components: { "dragonmounts:dragon_breed": "dragonmounts:fire" }, count: 1, id: "dragonmounts:dragon_egg" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5C5055800196EEBA"]
+			id: "572224C59F5308E3"
+			tasks: [{
+				id: "3288F3326E5B536A"
+				item: { components: { "dragonmounts:dragon_breed": "dragonmounts:nether" }, count: 1, id: "dragonmounts:dragon_egg" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C5055800196EEBA"]
+			id: "6073ABD9CEE3375F"
+			tasks: [{
+				id: "49D34B92F4CD2D63"
+				item: { components: { "dragonmounts:dragon_breed": "dragonmounts:ice" }, count: 1, id: "dragonmounts:dragon_egg" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C5055800196EEBA"]
+			id: "263491D47F2BD5B2"
+			tasks: [{
+				id: "37047C71E8435C22"
+				item: { components: { "dragonmounts:dragon_breed": "dragonmounts:ghost" }, count: 1, id: "dragonmounts:dragon_egg" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C5055800196EEBA"]
+			id: "041945DF248E7A7C"
+			tasks: [{
+				id: "0022601B5D0F9CD3"
+				item: { components: { "dragonmounts:dragon_breed": "dragonmounts:forest" }, count: 1, id: "dragonmounts:dragon_egg" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+	]
 }

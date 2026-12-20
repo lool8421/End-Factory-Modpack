@@ -7,7 +7,7 @@ entityShadows:true
 forceUnicodeFont:false
 japaneseGlyphVariants:false
 fov:1.0
-fovEffectScale:1.0
+fovEffectScale:0.25709184685578257
 darknessEffectScale:1.0
 glintSpeed:0.5
 glintStrength:0.75

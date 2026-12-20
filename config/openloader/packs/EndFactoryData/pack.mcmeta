@@ -44,6 +44,26 @@
       {
         "namespace": "draconicevolution",
         "path": "recipe/tools/advanced_dislocator.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/netherite_ingot.json"
+      },
+      {
+        "namespace": "mekanism",
+        "path": "recipe/processing/netherite/scrap_to_dust.json"
+      },
+      {
+        "namespace": "mekanism",
+        "path": "recipe/reaction/coal_gasification/coals.json"
+      },
+      {
+        "namespace": "mekanism",
+        "path": "recipe/reaction/coal_gasification/dusts_coals.json"
+      },
+      {
+        "namespace": "mekanism",
+        "path": "recipe/reaction/coal_gasification/blocks_coals.json"
       }
     ]
   }

@@ -1,0 +1,27 @@
+{
+    "type": "mekanism:mek_data",
+    "category": "misc",
+    "key": {
+        "A": {
+            "item": "minecraft:netherite_ingot"
+        },
+        "C": {
+            "tag": "c:circuits/ultimate"
+        },
+        "X": {
+            "item": "mekanism:ultimate_chemical_tank"
+        },
+        "O": {
+            "tag": "c:ingots/lead"
+        }
+    },
+    "pattern": [
+        "OAO",
+        "CXC",
+        "OAO"
+    ],
+    "result": {
+        "count": 1,
+        "id": "mekanism:isotopic_centrifuge"
+    }
+}

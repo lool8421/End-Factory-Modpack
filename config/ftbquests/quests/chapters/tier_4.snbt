@@ -10,5 +10,604 @@
 	images: [ ]
 	order_index: 4
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "745F9E4D0DB6BA6B"
+			tasks: [{
+				id: "002F6F528B3A4F31"
+				item: { count: 1, id: "tconstruct:blazing_blood_bucket" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"745F9E4D0DB6BA6B"
+				"6B17EA4961215D5F"
+			]
+			id: "293545C8C4CB95A4"
+			tasks: [{
+				id: "1D945DF270D5B474"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6B17EA4961215D5F"]
+			id: "6A5C697EDAE7D8A6"
+			tasks: [{
+				id: "30A9637C7046CAD2"
+				item: { count: 1, id: "mekanism:yellow_cake_uranium" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6B17EA4961215D5F"]
+			id: "1C1FB7F8CF2ADFAE"
+			tasks: [{
+				id: "6295298B635CD807"
+				item: { count: 1, id: "mekanism:chemical_oxidizer" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"0E5CE06D49DC9DF2"
+				"366E3601588956B7"
+			]
+			id: "5DB4F62386C1EA20"
+			tasks: [{
+				id: "5BC804C7AB6829C2"
+				item: { count: 1, id: "mekanism:dust_sulfur" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"0E5CE06D49DC9DF2"
+				"03310F4292013CAA"
+				"1C1FB7F8CF2ADFAE"
+			]
+			id: "25A0D4D83E66BDE6"
+			tasks: [{
+				id: "0453680D221ABBEC"
+				item: { count: 1, id: "mekanism:salt" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -7.5d
+		}
+		{
+			icon: {
+				id: "mekanism:thermal_evaporation_block"
+			}
+			id: "0E5CE06D49DC9DF2"
+			tasks: [
+				{
+					count: 34L
+					id: "56D64EDE0F99129E"
+					item: { count: 1, id: "mekanism:thermal_evaporation_block" }
+					type: "item"
+				}
+				{
+					id: "77E09BBE1BBB2317"
+					item: { count: 1, id: "mekanism:thermal_evaporation_controller" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "2BF3CD87137AB089"
+					item: { count: 1, id: "mekanism:thermal_evaporation_valve" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"03310F4292013CAA"
+				"0E5CE06D49DC9DF2"
+			]
+			id: "279DB34F1C0F82B5"
+			tasks: [{
+				id: "2C663E196D4ACDE1"
+				item: { count: 1, id: "mekanism:dust_lithium" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"0E5CE06D49DC9DF2"
+				"293545C8C4CB95A4"
+			]
+			id: "03310F4292013CAA"
+			tasks: [{
+				id: "35884CEA069F87AF"
+				item: { count: 1, id: "mekanism:chemical_crystallizer" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"50FB98D0FE233AD7"
+				"293545C8C4CB95A4"
+			]
+			id: "1D4E70AB3F84E021"
+			tasks: [{
+				id: "2EDFE2C2D533122B"
+				item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"366E3601588956B7"
+				"5DB4F62386C1EA20"
+				"1C1FB7F8CF2ADFAE"
+			]
+			icon: {
+				id: "mekanism:sulfuric_acid_bucket"
+			}
+			id: "50FB98D0FE233AD7"
+			tasks: [{
+				id: "2CC047C3A3A22759"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6B17EA4961215D5F"]
+			id: "366E3601588956B7"
+			tasks: [{
+				id: "72DA96DA13FB03C6"
+				item: { count: 1, id: "mekanism:chemical_infuser" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"6A5C697EDAE7D8A6"
+				"1D4E70AB3F84E021"
+			]
+			icon: {
+				id: "mekanism:ingot_uranium"
+			}
+			id: "1E6393C8592B9981"
+			tasks: [{
+				id: "2DE15C10002510C1"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6B17EA4961215D5F"]
+			id: "5780B51A049D58A2"
+			tasks: [{
+				id: "5DA498D4B4721556"
+				item: { count: 1, id: "mekanism:isotopic_centrifuge" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5780B51A049D58A2"
+				"1E6393C8592B9981"
+			]
+			icon: {
+				id: "mekanismgenerators:fission_fuel_assembly"
+			}
+			id: "71A74B292E703470"
+			tasks: [{
+				id: "34040B14CA95166A"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			icon: {
+				id: "mekanism:hazmat_mask"
+			}
+			id: "0E4A94344079A573"
+			min_width: 400
+			tasks: [
+				{
+					id: "23DB5B94AACA1381"
+					item: { count: 1, id: "mekanism:hazmat_mask" }
+					type: "item"
+				}
+				{
+					id: "05A73F0C37F7591C"
+					item: { count: 1, id: "mekanism:hazmat_gown" }
+					type: "item"
+				}
+				{
+					id: "1FF75D5E78AF9E4E"
+					item: { count: 1, id: "mekanism:hazmat_pants" }
+					type: "item"
+				}
+				{
+					id: "7288087C929E129F"
+					item: { count: 1, id: "mekanism:hazmat_boots" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "7382D815E3CE179D"
+					item: { count: 1, id: "mekanism:radioactive_waste_barrel" }
+					type: "item"
+				}
+				{
+					id: "586BA483D30D66E6"
+					item: { count: 1, id: "mekanism:geiger_counter" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"0E4A94344079A573"
+				"293545C8C4CB95A4"
+				"71A74B292E703470"
+			]
+			icon: {
+				id: "mekanismgenerators:control_rod_assembly"
+			}
+			id: "0BEF37631DE9716C"
+			tasks: [
+				{
+					count: 10L
+					id: "5BEC409BB0C0E3FC"
+					item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "1F0291F4054AB0E7"
+					item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "6CB0AF38BE50D65C"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_port" }
+					type: "item"
+				}
+				{
+					count: 62L
+					id: "73BF2BD7DA6B5FAF"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }
+					type: "item"
+				}
+				{
+					count: 33L
+					id: "204C60D6BA5F4BB8"
+					item: { count: 1, id: "mekanismgenerators:reactor_glass" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["279DB34F1C0F82B5"]
+			icon: {
+				id: "mekanism:basic_induction_cell"
+			}
+			id: "39FE38DB80F088C7"
+			tasks: [
+				{
+					id: "5F0CCE6EF376A118"
+					item: { count: 1, id: "mekanism:basic_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "6B6B96D491B08656"
+					item: { count: 1, id: "mekanism:basic_induction_provider" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4752C52FEAFAEDA2"
+					item: { count: 1, id: "mekanism:induction_port" }
+					type: "item"
+				}
+				{
+					count: 96L
+					id: "472DA6C2D1DE9856"
+					item: { count: 1, id: "mekanism:induction_casing" }
+					type: "item"
+				}
+			]
+			x: -9.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["0BEF37631DE9716C"]
+			id: "2B6EB7A8C18B91F0"
+			tasks: [{
+				id: "5A781324902513F6"
+				item: { count: 1, id: "mekanism:pellet_plutonium" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2B6EB7A8C18B91F0"]
+			id: "439C04FCB8CFD0BE"
+			tasks: [{
+				id: "2D811D3F7CDA7C37"
+				item: { count: 1, id: "mekanism:reprocessed_fissile_fragment" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2B6EB7A8C18B91F0"]
+			id: "68A73CA76DACCA2D"
+			tasks: [{
+				id: "6C4373EED5FBFEA5"
+				item: { count: 1, id: "mekanism:pellet_polonium" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2B6EB7A8C18B91F0"]
+			id: "34498C586D92CE9B"
+			tasks: [{
+				id: "53D37F07B33A6750"
+				item: { count: 1, id: "draconicevolution:wyvern_core" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["34498C586D92CE9B"]
+			id: "632200161D0B4DC3"
+			tasks: [{
+				count: 12L
+				id: "42472D122F17D136"
+				item: { count: 1, id: "draconicevolution:wyvern_crafting_injector" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["68A73CA76DACCA2D"]
+			id: "39D2DEBC3F7A4998"
+			tasks: [{
+				id: "5BF6DDB81175E43B"
+				item: { count: 1, id: "mekanism:pellet_antimatter" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["39D2DEBC3F7A4998"]
+			id: "15CC2098D8626501"
+			tasks: [{
+				id: "1DD416F2C69DDAFA"
+				item: { count: 1, id: "mekanism:antiprotonic_nucleosynthesizer" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"15CC2098D8626501"
+				"632200161D0B4DC3"
+			]
+			dependency_requirement: "one_completed"
+			id: "59262A57EF6E15B4"
+			tasks: [{
+				id: "2240B9C6B3A84EB4"
+				item: { count: 1, id: "draconicevolution:awakened_draconium_block" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"632200161D0B4DC3"
+				"59262A57EF6E15B4"
+			]
+			id: "2B18D77E3EB2E6DA"
+			tasks: [{
+				count: 12L
+				id: "610F4BBE7B7953D3"
+				item: { count: 1, id: "draconicevolution:awakened_crafting_injector" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2B18D77E3EB2E6DA"]
+			id: "6205EF3BB70DCC15"
+			tasks: [{
+				count: 121L
+				id: "14A66535981F0BC0"
+				item: { count: 1, id: "thevoidcult:warped_netherite_block" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["47C59D83E23149FB"]
+			icon: {
+				id: "draconicevolution:basic_relay_crystal"
+			}
+			id: "6CC69FE4669D2984"
+			tasks: [
+				{
+					id: "26A598EC530FD9C0"
+					item: { count: 1, id: "draconicevolution:basic_io_crystal" }
+					type: "item"
+				}
+				{
+					id: "362828897A08F5B3"
+					item: { count: 1, id: "draconicevolution:basic_relay_crystal" }
+					type: "item"
+				}
+				{
+					id: "6F2BDCE2D71029E1"
+					item: { count: 1, id: "draconicevolution:basic_wireless_crystal" }
+					type: "item"
+				}
+				{
+					id: "6531E2C27CCFD905"
+					item: { count: 1, id: "draconicevolution:crystal_binder" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6205EF3BB70DCC15"]
+			id: "27B541EAE8915F8E"
+			size: 1.5d
+			tasks: [{
+				id: "66462E987CE6107F"
+				item: { count: 1, id: "draconicevolution:small_chaos_frag" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1D4E70AB3F84E021"]
+			icon: {
+				id: "mekanism:crystal_uranium"
+			}
+			id: "730117F5E55B91F5"
+			min_width: 400
+			tasks: [
+				{
+					id: "51D751D490C8B17F"
+					item: { count: 1, id: "mekanism:crystal_uranium" }
+					type: "item"
+				}
+				{
+					id: "5BE28B19DF893219"
+					item: { count: 1, id: "mekanism:shard_uranium" }
+					type: "item"
+				}
+				{
+					id: "215C182FBD5F5EC3"
+					item: { count: 1, id: "mekanism:clump_uranium" }
+					type: "item"
+				}
+				{
+					id: "428D7A9AA44E894A"
+					item: { count: 1, id: "mekanism:dirty_dust_uranium" }
+					type: "item"
+				}
+				{
+					id: "1250DABCAA0D47EF"
+					item: { count: 1, id: "mekanism:dust_uranium" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["68A73CA76DACCA2D"]
+			icon: {
+				components: {
+					"mekanism:energy": {
+						energy_containers: [L;16000000L]
+					}
+				}
+				id: "mekanism:mekasuit_helmet"
+			}
+			id: "2BC59E9B826FD628"
+			tasks: [
+				{
+					id: "7693B27AC5D21FD9"
+					item: { count: 1, id: "mekanism:mekasuit_helmet" }
+					type: "item"
+				}
+				{
+					id: "7E5BB9721F473439"
+					item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }
+					type: "item"
+				}
+				{
+					id: "5688C5082F816506"
+					item: { count: 1, id: "mekanism:mekasuit_pants" }
+					type: "item"
+				}
+				{
+					id: "39325FC16740025F"
+					item: { count: 1, id: "mekanism:mekasuit_boots" }
+					type: "item"
+				}
+				{
+					id: "155C3831242FBD46"
+					item: { count: 1, id: "mekanism:meka_tool" }
+					type: "item"
+				}
+			]
+			x: -9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["68A73CA76DACCA2D"]
+			id: "4A324B29C5789F72"
+			tasks: [{
+				id: "0375E747C4C36FBB"
+				item: { count: 1, id: "mekanism:modification_station" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2BC59E9B826FD628"]
+			id: "579404B4446A21DE"
+			tasks: [{
+				id: "16D1D2917D102DBD"
+				item: { count: 1, id: "mekanism:chargepad" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: -1.5d
+		}
+	]
 }

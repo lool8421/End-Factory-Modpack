@@ -10,5 +10,63 @@
 	images: [ ]
 	order_index: 5
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			dependencies: ["03227DA8CD52156C"]
+			id: "5F0F40D10D9F4964"
+			tasks: [{
+				count: 12L
+				id: "792B743C0B02B6BF"
+				item: { count: 1, id: "minecraft:end_portal_frame" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71C2CD32D7C1F9CA"]
+			id: "4605CDB61CDEDC3F"
+			tasks: [{
+				count: 16L
+				id: "5BEB4ECEDCF55F03"
+				item: { count: 1, id: "draconicevolution:chaotic_crafting_injector" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4605CDB61CDEDC3F"]
+			id: "03227DA8CD52156C"
+			tasks: [{
+				id: "6C7B2D08A96DB218"
+				item: { count: 1, id: "draconicevolution:chaotic_core" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E1571D56A526024"]
+			id: "71C2CD32D7C1F9CA"
+			tasks: [{
+				id: "5F19AA3ABB9995E5"
+				item: { count: 1, id: "draconicevolution:large_chaos_frag" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27B541EAE8915F8E"]
+			id: "1E1571D56A526024"
+			tasks: [{
+				id: "71AB455D59C3BE6B"
+				item: { count: 1, id: "draconicevolution:medium_chaos_frag" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+	]
 }

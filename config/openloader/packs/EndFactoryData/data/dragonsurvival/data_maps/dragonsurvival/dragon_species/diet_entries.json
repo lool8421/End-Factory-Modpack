@@ -11,7 +11,7 @@
             ],
             "neoforge:value": [
                 {
-                    "items": "alexmobs:cosmic_cod",
+                    "items": "alexsmobs:cosmic_cod",
                     "properties": {
                         "eat_seconds": 0.8,
                         "nutrition": 4,

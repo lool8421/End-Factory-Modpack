@@ -24,6 +24,8 @@
 	quest.02B1A7E3DD8C8D3C.title: "That's all you've got?"
 	quest.02D53EEFE6F69EF7.quest_desc: ["Boiler is a mekanism multiblock which lets you use heat (or electricity/superheated sodium) to produce steam. Using electricity is generally wasteful unless you don't care about electricity costs. Placing heat sources next to it should deliver heat into the device."]
 	quest.02D53EEFE6F69EF7.title: "Boil the hell out of it"
+	quest.03227DA8CD52156C.quest_desc: ["Yeah, you'll need EVEN MORE antimatter to bind the chaos fragments into entire shards, You'll have to prepare 48 of these cores to win."]
+	quest.03227DA8CD52156C.title: "Recipies getting a bit chaotic"
 	quest.03310F4292013CAA.quest_desc: ["Crystalizer can be used to turn chemicals into other metals."]
 	quest.03310F4292013CAA.title: "Crystalize"
 	quest.041945DF248E7A7C.quest_desc: ["Forest eggs can be created by placing any dragon egg on a patch of leaves."]
@@ -93,6 +95,8 @@
 		"Normally you would have to defeat the ender dragon, but you're one already, so instead of fighting, you can clone yourself - Stand near 4 end crystals, select the \"Conjure Self\" ability in your ability loadout and \"clone yourself\" by creating ender dragon loot without actually having to fight anything. The ability will also require you to hold end crystals in both hands and be level 100+. 10 levels and 2 end crystals will be consumed upon activation."
 		""
 		"Eggs can be hatched by the way... does that mean you're your own parent now?"
+		""
+		"If you insist on remaining a human, you'll need to reach late tier 4 to be able to synthesize eggs or awakened draconium."
 	]
 	quest.17DCBA993E2DB67E.title: "Create new life"
 	quest.181CC521A3524B4D.quest_desc: ["Tubes are used for transporting gases and chemicals which can be stored in chemical tanks."]
@@ -121,6 +125,11 @@
 	quest.1C552E38CDBA47CF.title: "Pi = 3"
 	quest.1D4E70AB3F84E021.quest_desc: ["This machine will let you process sulfuric acid into hydrofluoric acid, also dissolving ores is the first step in quintupling ore yield"]
 	quest.1D4E70AB3F84E021.title: "Don't take a bath in it, okay?"
+	quest.1E1571D56A526024.quest_desc: [
+		"This chapter is going to be pretty simple, but simple doesn't mean easy... Now it's time to fully upscale everything you've learned..."
+		""
+		"You need quite a bit of antimatter to bind chaos shards into larger ones"
+	]
 	quest.1E6393C8592B9981.quest_desc: [
 		"Again, i won't be checking if you got the chemical produced, but you will need it later so don't lie that you're done. "
 		""
@@ -151,7 +160,7 @@
 		"Greed cultists produce mining loot, lots of shiny stuff that can be used to flex your riches, upgrade altars and construct machinery."
 	]
 	quest.279DB34F1C0F82B5.title: "Lithic revolution"
-	quest.27B541EAE8915F8E.quest_desc: ["Tier 5 is the last one. Good job on getting this far."]
+	quest.27B541EAE8915F8E.quest_desc: ["Tier 5 is the last one. Good job on getting this far, but now things are only going to get ridiculous."]
 	quest.27B541EAE8915F8E.title: "Into tier 5"
 	quest.293545C8C4CB95A4.quest_desc: ["By being able to generate even higher temperatures with blazing blood, you can now alloy netherite inside of smeltery. "]
 	quest.2AD08AB79B0AD6D3.quest_desc: ["Now that you have an access to tier 2 resources, you can start producing power, it will be needed to run processing machines. This one isn't the best but will do for now."]
@@ -162,7 +171,7 @@
 		""
 		"Gluttony cultists produce earthly food and enchanting related items, can also give ominous bottles at higher tiers."
 	]
-	quest.2B44E2DBA3DBC422.quest_desc: ["Start off from harvesting some chorus flowers. Remember to cut the flower itself and not the stem, otherwise you may lose it. You can use nearby end rods if you don't know how to fly (or just press G and don't thank me)"]
+	quest.2B44E2DBA3DBC422.quest_desc: ["Start off from harvesting some chorus flowers. Remember to cut the flower itself and not the stem, otherwise you may lose it. You can use nearby end rods if you can't or don't know how to fly (or just press G if you're a dragon and don't thank me)"]
 	quest.2B44E2DBA3DBC422.title: "Weird wood"
 	quest.2B6EB7A8C18B91F0.quest_desc: ["You can recycle nuclear waste into plutonium before disposing of the used up fuel for good. You will still be left with nuclear waste, just one that won't be useful for processing anymore."]
 	quest.2B6EB7A8C18B91F0.title: "Plutonium is not a planet"
@@ -209,7 +218,7 @@
 	quest.3D39EF5F2C0E64DA.title: "Spinny power"
 	quest.40C915CCB46762E6.quest_desc: ["Tier 3 wrath rituals can kidnap you some zombie villagers and tier 3 gluttony rituals can produce ominous bottles. You can make use of these to create conditions for a pillager raid."]
 	quest.40C915CCB46762E6.title: "Pillagers want to know your location."
-	quest.439C04FCB8CFD0BE.quest_desc: ["Plutonium can be further recycled into more fissile fuel, letting you recover effectively 80% of the fuel every time, which translates to 5x more energy from used up nuclear fuel."]
+	quest.439C04FCB8CFD0BE.quest_desc: ["Plutonium can be further recycled into more fissile fuel, letting you recover effectively 80% of the fuel every time, which translates to 5x more energy from used up nuclear fuel, however it comes at an expense of being unable to produce other resources you could produce out of plutonium."]
 	quest.43A05EB954F94692.quest_desc: ["By using envy rituals, you can sand, gravel and clay, these can be crafted into grout which is how you get started with tinkers. It's recommended to craft half a stack of these before before moving on."]
 	quest.43A05EB954F94692.title: "I am Grout!"
 	quest.44DDB74BC5E8A661.quest_desc: [
@@ -220,6 +229,8 @@
 		"Just remember to reset your spawn point once you finally build the escape end portal and finally beat the modpack."
 	]
 	quest.44DDB74BC5E8A661.title: "Flexing riches"
+	quest.4605CDB61CDEDC3F.quest_desc: ["As mentioned, 16 injectors will get you all the way to the end of the game."]
+	quest.4605CDB61CDEDC3F.title: "THE BEST fusion crafting"
 	quest.4669A5FB64CF2938.quest_desc: [
 		"Tier 2 envy rituals should let you steal some basalt from the nether, melt that volcanic rock to produce some lava and perhaps get some extra obsidian for more altars, you can even mix it with water and cast afterwards to not have to mine it yourself."
 		""
@@ -250,6 +261,11 @@
 		"Hint: use hard difficulty for more totems. You may not get any totems on easy difficulty as well."
 	]
 	quest.49DBD00A68D89B3F.title: "Refusing to die"
+	quest.49EB1378B5BBF13A.quest_desc: [
+		"Altar lets you customize your appearance as a dragon or turn into a human."
+		""
+		"Dragon soul lets you swap between forms without losing ability levels or growth."
+	]
 	quest.4A324B29C5789F72.quest_desc: ["Lets you upgrade meka suit with modules."]
 	quest.4A33DE2DE71335AA.quest_desc: [
 		"Tier 3 altar lets you produce tier 3 resources which will let you advance to the next chapter. "
@@ -298,6 +314,19 @@
 	quest.56677723A8B01E66.title: "Automation already?"
 	quest.56B287F1B3DB28C0.quest_desc: ["To build a tier 2 altar, you will need to gather a large amount of iron and cast it into a basin containing portal matter. The process should produce a warped iron block which is used as a base for an upgrade to your altar."]
 	quest.56B287F1B3DB28C0.title: "Portal alloys?"
+	quest.570BED2B66573262.quest_desc: [
+		"In case you have picked playing as an ender dragon to start, there are some mechanics you should be aware of:"
+		""
+		"- Special inventory - you got an access to a portable 3x3 crafting table and claws tab which acts as a tool belt. You got tabs above your inventory but only the 2nd one will be relevant for you where you can upgrade abilities or swap ability loadout."
+		""
+		"- Active abilities - there are 2 types of active abilities: regular active abilities that can be used at any time and ritual ones, which can be performed only while near 4 end crystals. You can swap"
+		""
+		"- Growth - Over time, your stats and size will increase, The process can be accelerated via special dragon heart items (dragon survival ones, not draconic evolution ones)."
+		""
+		"- Custom diet - instead of eating regular food, you mainly get nourished by magical items"
+		""
+		"- Default controls: G - toggle flight, C - cycle abilities, R - use ability, T - dash ability (mid-flight)"
+	]
 	quest.572224C59F5308E3.quest_desc: ["Eggs will turn into nether variant when placed on top of netherrack."]
 	quest.5780B51A049D58A2.quest_desc: ["This machine is used for separating isotopes by spinning them... very fast."]
 	quest.5780B51A049D58A2.title: "Just a really big mixer"
@@ -329,6 +358,12 @@
 		"If you need to produce more gunpowder and creepers don't cut it, remember that you can crush gravel into flint and flint into gunpowder."
 	]
 	quest.5DB4F62386C1EA20.title: "Stinky"
+	quest.5F0F40D10D9F4964.quest_desc: [
+		"Craft 12 end portal frames to escape this void to win."
+		""
+		"In case you misplace a frame, a mod is installed that should make it possible to break these."
+	]
+	quest.5F0F40D10D9F4964.title: "Farawell, this is indeed the end"
 	quest.5F4E605F58E9F519.quest_desc: [
 		"Same as before"
 		""
@@ -348,7 +383,7 @@
 		""
 		"You need to obtain its eye to proceed. "
 	]
-	quest.60E3D4A2F1E84C5C.title: "The Void Worm"
+	quest.60E3D4A2F1E84C5C.title: "It came from space!"
 	quest.6205EF3BB70DCC15.quest_desc: ["Tier 5 altar is coming soon."]
 	quest.6205EF3BB70DCC15.title: "Preparations for tier 5"
 	quest.63003222F3CA0AEA.quest_desc: ["Same as before, but even better. Rarely Drops from mobs with +50hp"]
@@ -368,6 +403,7 @@
 	]
 	quest.646ED1AF393A16C6.title: "Spawn eggs? well... sort of"
 	quest.6508A5DE5A043D10.quest_desc: ["This item can be used to summon the void worm boss. If you have fought it before, just to let you know - in this modpack that bossfight is a little different."]
+	quest.6508A5DE5A043D10.title: "I don't like where this is going..."
 	quest.659758F2A24FD948.quest_desc: ["Pipes and tanks can be used for movement of fluids. Additionally electric pump can be used to automate water production."]
 	quest.659758F2A24FD948.title: "Pipe dream"
 	quest.669C2F3319F3847F.quest_desc: ["Eggs will turn into water dragon eggs when put into water for a while"]
@@ -426,6 +462,7 @@
 	quest.7001475F356945C4.quest_desc: ["A way to preserve coal at the cost of redstone. This coal variant can smelt 20 items but will consume a lot of redstone to craft. "]
 	quest.71A74B292E703470.quest_desc: ["You can enrich uranium hexafluoride inside of centrifuge to produce a proper fissile fuel eligible for powering the nuclear reactor."]
 	quest.71A74B292E703470.title: "Fissile fuel"
+	quest.71C2CD32D7C1F9CA.quest_desc: ["More antimatter is needed to bind these shards"]
 	quest.72AA68CDB30AE239.quest_desc: ["Factories are upgraded versions of mekanism machines that let you run processes in bulk."]
 	quest.72AA68CDB30AE239.title: "Yet another generic factory modpack"
 	quest.730117F5E55B91F5.quest_desc: [
@@ -475,4 +512,5 @@
 	task.2DE15C10002510C1.title: "Uranium hexafluoride"
 	task.34040B14CA95166A.title: "Fissile fuel"
 	task.55585C39699869A4.title: "Welcome to the void"
+	task.761630C8FEA7522B.title: "Being an Ender Dragon"
 }

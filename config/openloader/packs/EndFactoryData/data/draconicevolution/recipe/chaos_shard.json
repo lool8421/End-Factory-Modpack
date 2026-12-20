@@ -1,0 +1,52 @@
+{
+    "type": "draconicevolution:fusion_crafting",
+    "catalyst": {
+        "type": "draconicevolution:stack",
+        "count": 9,
+        "items": "draconicevolution:large_chaos_frag"
+    },
+    "ingredients": [
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        },
+        {
+            "consume": true,
+            "ingredient": {
+                "item": "mekanism:pellet_antimatter"
+            }
+        }
+    ],
+    "result": {
+        "count": 1,
+        "id": "draconicevolution:chaos_shard"
+    },
+    "techLevel": "chaotic",
+    "totalEnergy": 50000000
+}

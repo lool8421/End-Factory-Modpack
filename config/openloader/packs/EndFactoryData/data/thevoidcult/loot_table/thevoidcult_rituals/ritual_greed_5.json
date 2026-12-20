@@ -2,7 +2,7 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "rolls": 3,
+      "rolls": 5,
       "entries": [
         {
           "type": "minecraft:item",
@@ -287,7 +287,7 @@
         {
           "type": "minecraft:item",
           "name": "draconicevolution:small_chaos_frag",
-          "weight": 50,
+          "weight": 100,
           "functions": [
             {
               "function": "minecraft:set_count",

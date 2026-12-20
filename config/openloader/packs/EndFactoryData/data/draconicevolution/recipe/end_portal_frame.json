@@ -2,7 +2,7 @@
     "type": "draconicevolution:fusion_crafting",
     "catalyst": {
         "type": "draconicevolution:stack",
-        "count": 1,
+        "count": 64,
         "items": "thevoidcult:warped_netherite_block"
     },
     "ingredients": [
@@ -108,5 +108,5 @@
         "id": "minecraft:end_portal_frame"
     },
     "techLevel": "chaotic",
-    "totalEnergy": 25000000000
+    "totalEnergy": 2500000000000
 }

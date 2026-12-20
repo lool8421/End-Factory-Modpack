@@ -18,7 +18,7 @@
 				item: { count: 1, id: "minecraft:dragon_breath" }
 				type: "item"
 			}]
-			x: -3.5d
+			x: -0.5d
 			y: -4.5d
 		}
 		{
@@ -202,6 +202,19 @@
 			}]
 			x: -3.5d
 			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "570BED2B66573262"
+			min_width: 400
+			tasks: [{
+				id: "761630C8FEA7522B"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -4.5d
 		}
 	]
 }

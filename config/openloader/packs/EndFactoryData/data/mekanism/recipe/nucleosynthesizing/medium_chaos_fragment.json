@@ -1,0 +1,17 @@
+{
+    "type": "mekanism:nucleosynthesizing",
+    "chemical_input": {
+        "amount": 100,
+        "chemical": "mekanism:antimatter"
+    },
+    "duration": 2000,
+    "item_input": {
+        "count": 9,
+        "item": "draconicevolution:small_chaos_frag"
+    },
+    "output": {
+        "count": 1,
+        "id": "draconicevolution:medium_chaos_frag"
+    },
+    "per_tick_usage": false
+}

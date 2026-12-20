@@ -6,9 +6,15 @@
         "#G#"
     ],
     "key": {
-        "#": "minecraft:glass",
-        "E": "minecraft:ender_eye",
-        "G": "botania:gaia_spirit"
+        "#": {
+            "item": "minecraft:glass"
+        },
+        "E": {
+            "item": "minecraft:ender_eye"
+        },
+        "G": {
+            "item": "botania:life_essence"
+        }
     },
     "result": {
         "id": "minecraft:end_crystal"

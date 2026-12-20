@@ -709,5 +709,26 @@
 			x: 4.0d
 			y: 6.0d
 		}
+		{
+			dependencies: ["6393521617DB8537"]
+			icon: {
+				id: "dragonsurvival:dragon_soul"
+			}
+			id: "49EB1378B5BBF13A"
+			tasks: [
+				{
+					id: "6FD47E4C13D01ABE"
+					item: { count: 1, id: "dragonsurvival:dragon_soul" }
+					type: "item"
+				}
+				{
+					id: "0D55F6887D52F6A0"
+					item: { count: 1, id: "dragonsurvival:obsidian_dragon_altar" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -1.5d
+		}
 	]
 }

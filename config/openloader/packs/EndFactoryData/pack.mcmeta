@@ -64,6 +64,26 @@
       {
         "namespace": "mekanism",
         "path": "recipe/reaction/coal_gasification/blocks_coals.json"
+      },
+      {
+        "namespace": "draconicevolution",
+        "path": "recipe/compress/.*chaos.*[.]json"
+      },
+      {
+        "namespace": "dragonsurvival",
+        "path": "dragonsurvival/dragon_species/cave_dragon.json"
+      },
+      {
+        "namespace": "dragonsurvival",
+        "path": "dragonsurvival/dragon_species/forest_dragon.json"
+      },
+      {
+        "namespace": "dragonsurvival",
+        "path": "dragonsurvival/dragon_species/sea_dragon.json"
+      },
+      {
+        "namespace": "dragonsurvival",
+        "path": "advancement/.*/be_dragon.json"
       }
     ]
   }

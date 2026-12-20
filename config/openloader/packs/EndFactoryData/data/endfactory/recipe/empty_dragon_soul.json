@@ -1,0 +1,19 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "GGG",
+        "GEG",
+        "GGG"
+    ],
+    "key": {
+        "E": {
+            "item": "minecraft:nether_star"
+        },
+        "G": {
+            "item": "botania:life_essence"
+        }
+    },
+    "result": {
+        "id": "dragonsurvival:dragon_soul"
+    }
+}

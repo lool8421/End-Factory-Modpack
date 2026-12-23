@@ -3,9 +3,313 @@
 	default_quest_shape: ""
 	filename: "misc_tools"
 	group: "57BD7FBE97823163"
+	icon: {
+		id: "constructionwand:infinity_wand"
+	}
 	id: "40608CF687C18383"
 	images: [ ]
 	order_index: 2
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "69F18052CCC9AEA9"
+			tasks: [{
+				id: "3620A0B1FB8CA252"
+				item: { count: 1, id: "torchmaster:feral_flare_lantern" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			id: "0267AF676722835D"
+			tasks: [{
+				id: "3F79B6B159FBB41C"
+				item: { count: 1, id: "torchmaster:megatorch" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			id: "1E0993D632B2B7E5"
+			tasks: [{
+				id: "6BBAFE960D0EF31A"
+				item: { count: 1, id: "advanced_hoppers:golden_hopper" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			id: "7E65487C6A4FA1A9"
+			tasks: [{
+				id: "2786663A404911F7"
+				item: { count: 1, id: "advanced_hoppers:diamond_hopper" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			id: "06AA5A7CE0A4C2A1"
+			tasks: [{
+				id: "4A2A1480872ACAA2"
+				item: { count: 1, id: "advanced_hoppers:iron_hopper" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			id: "39C1382622816C4E"
+			tasks: [{
+				id: "1643A104BA7F9508"
+				item: { count: 1, id: "advanced_hoppers:netherite_hopper" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			id: "194722B00E20DBDC"
+			tasks: [{
+				id: "2FFC0B67860F1133"
+				item: { count: 1, id: "advanced_hoppers:filtered_hopper" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			id: "6812E281D8CC4806"
+			tasks: [{
+				id: "220E782B5A392EBC"
+				item: { count: 1, id: "advanced_hoppers:xp_hopper" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			id: "291CD0F88F417EE7"
+			tasks: [{
+				id: "6A2B396077785051"
+				item: { count: 1, id: "advanced_hoppers:upward_hopper" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "5903B8F0836B64E4"
+			tasks: [{
+				id: "117C1B028F55A0D3"
+				item: { count: 1, id: "advanced_hoppers:vacuum_hopper" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			id: "2EF983E0A9DB6730"
+			tasks: [{
+				id: "58F5521A22084866"
+				item: { count: 1, id: "advanced_hoppers:void_hopper" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			id: "6774893144EDEBF5"
+			tasks: [{
+				id: "59AEC7DFDA89F200"
+				item: { count: 1, id: "advanced_hoppers:copper_hopper" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			id: "2EEFF78D82FE83DB"
+			tasks: [{
+				id: "797F463CB36B4B61"
+				item: { count: 1, id: "advanced_hoppers:splitter_hopper" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			id: "05AB08B27A4F4F84"
+			tasks: [{
+				id: "0141A8C177A8F5CA"
+				item: { count: 1, id: "advanced_hoppers:stack_hopper" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "advanced_hoppers:linked_hopper"
+			}
+			id: "4609B3D63D0E2069"
+			tasks: [
+				{
+					id: "5DF62713BE42B610"
+					item: { count: 1, id: "advanced_hoppers:linked_hopper" }
+					type: "item"
+				}
+				{
+					id: "0BFAF5C40008D82D"
+					item: { count: 1, id: "advanced_hoppers:hopper_linker" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			id: "6B348B71A20D7830"
+			tasks: [{
+				id: "096AF8A3ED24F606"
+				item: { count: 1, id: "constructionwand:stone_wand" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			id: "399019D0B3D6E6E9"
+			tasks: [{
+				id: "3643C5A9C1F62652"
+				item: { count: 1, id: "constructionwand:copper_wand" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			id: "0B30E6A434103D8D"
+			tasks: [{
+				id: "702677A9965C6CE8"
+				item: { count: 1, id: "constructionwand:iron_wand" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			id: "33A482069ABEBA05"
+			tasks: [{
+				id: "387BE963BF3E3714"
+				item: { count: 1, id: "constructionwand:gold_wand" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			id: "1AB0B6DC226C5513"
+			tasks: [{
+				id: "30DAF929193EAEC0"
+				item: { count: 1, id: "constructionwand:diamond_wand" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			id: "6BE29599AE53CC0B"
+			tasks: [{
+				id: "6998469F59EEE98D"
+				item: { count: 1, id: "constructionwand:netherite_wand" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			id: "346AB504F8E02A5C"
+			tasks: [{
+				id: "30C8489D41E3CED4"
+				item: { count: 1, id: "constructionwand:infinity_wand" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			id: "050A7D5144C41F9B"
+			tasks: [{
+				id: "0B4A2A23F72D1571"
+				item: { count: 1, id: "constructionwand:core_angel" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			id: "3DEDA0658CF5F861"
+			tasks: [{
+				id: "75DCB20A293877DA"
+				item: { count: 1, id: "constructionwand:core_destruction" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			id: "66025A835B5DBA9E"
+			tasks: [{
+				id: "48648F69C8F9385E"
+				item: { count: 1, id: "constructionwand:core_exchange" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			id: "264EB48A707D5E85"
+			tasks: [{
+				id: "224AF1D80A5D297F"
+				item: { count: 1, id: "torchmaster:frozen_pearl" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			id: "634A2FD66ED564FD"
+			tasks: [{
+				id: "45232A83234F41B1"
+				item: { count: 1, id: "draconicevolution:disenchanter" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			id: "3487C0891915BD0B"
+			tasks: [{
+				id: "53745D78EED1E6D9"
+				item: { count: 1, id: "elevatorid:elevator_white" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			id: "120FC1B63AA17F16"
+			tasks: [{
+				id: "27FF171A8293A7DB"
+				item: { count: 1, id: "draconicevolution:grinder" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+	]
 }

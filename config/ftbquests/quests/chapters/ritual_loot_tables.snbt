@@ -1,11 +1,4719 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	disable_toast: true
 	filename: "ritual_loot_tables"
 	group: "57BD7FBE97823163"
+	icon: {
+		id: "thevoidcult:void_altar"
+	}
 	id: "707EE1E49973C5AD"
 	images: [ ]
 	order_index: 4
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_wrath"
+			}
+			id: "273097253CB9A464"
+			tasks: [
+				{
+					disable_toast: true
+					id: "353BB6F0B2520F23"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5060019D11100866"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "56878EB33A8AEEF1"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4B6BCC43AB6C28CE"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2C563E85ABC95E6A"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "430CEA6B436EE5EC"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_greed"
+			}
+			id: "7D99FA86FFCB8D32"
+			tasks: [
+				{
+					disable_toast: true
+					id: "203C6EAACE9EEC35"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5E9868FDC8A91314"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "470204605949F29C"
+					item: { count: 1, id: "minecraft:raw_copper" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4DE646AA1FC018A7"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "60FDD9ED3A510A3A"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_pride"
+			}
+			id: "0ABE7D63A925CDBC"
+			tasks: [
+				{
+					disable_toast: true
+					id: "48074FE6FB056FB2"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0FCE95BE36322187"
+					item: { count: 1, id: "minecraft:grass_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2E28987EC10EF988"
+					item: { count: 1, id: "minecraft:brown_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "066BFB0403FF0D00"
+					item: { count: 1, id: "minecraft:red_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "485B3E2F8D6363D5"
+					item: { count: 1, id: "minecraft:dandelion" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3961C4B5E3F89991"
+					item: { count: 1, id: "minecraft:poppy" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2B397CA4769FBA85"
+					item: { count: 1, id: "minecraft:blue_orchid" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "18ADA034085CEDA7"
+					item: { count: 1, id: "minecraft:allium" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2C37BF5B84A14FAB"
+					item: { count: 1, id: "minecraft:red_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "62254ABAE58C991A"
+					item: { count: 1, id: "minecraft:orange_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "746AAED4FEBA37BF"
+					item: { count: 1, id: "minecraft:pink_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "42EB8851BDDC853F"
+					item: { count: 1, id: "minecraft:white_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0ADB911F4AFB356C"
+					item: { count: 1, id: "minecraft:azure_bluet" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "764D843182A8B4C4"
+					item: { count: 1, id: "minecraft:lily_of_the_valley" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "639E198A63F49E60"
+					item: { count: 1, id: "minecraft:cornflower" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "270D90065823F7BE"
+					item: { count: 1, id: "minecraft:oxeye_daisy" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6F5BE8B2D76FC684"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4033DCA7AD7382A0"
+					item: { count: 1, id: "minecraft:seagrass" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3F346405EDAEFB7F"
+					item: { count: 1, id: "minecraft:vine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "63FB28DDD492BAA4"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "63292B6A4733EA81"
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "40F252CB41E6E91B"
+					item: { count: 1, id: "minecraft:mushroom_stem" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "656CBAD20938FFFA"
+					item: { count: 1, id: "minecraft:brown_mushroom_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2F61C86561F69EB0"
+					item: { count: 1, id: "minecraft:red_mushroom_block" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_gluttony"
+			}
+			id: "39944DAD8838E80E"
+			tasks: [
+				{
+					disable_toast: true
+					id: "5C8B25687CC8D66F"
+					item: { count: 1, id: "minecraft:dried_kelp" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "68D0CE738FF0C7F4"
+					item: { count: 1, id: "minecraft:rotten_flesh" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "38528A705CAA0D71"
+					item: { count: 1, id: "minecraft:beetroot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1D84C23D1005CCA7"
+					item: { count: 1, id: "minecraft:poisonous_potato" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "53A180B9E22906BE"
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "57E46BCD72DFDC03"
+					item: { count: 1, id: "minecraft:tropical_fish" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1790184B23E5C4A4"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_envy"
+			}
+			id: "1307ACBDDFCFD7E0"
+			tasks: [
+				{
+					disable_toast: true
+					id: "6DAD159C9484F691"
+					item: { count: 1, id: "minecraft:dirt" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "09AF86B41BBC2D9B"
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "68F50DEDBD35BB76"
+					item: { count: 1, id: "minecraft:clay" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0D774B76472144D2"
+					item: { count: 1, id: "minecraft:gravel" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6BBACEB13DE54304"
+					item: { count: 1, id: "minecraft:end_stone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "793E4CE35D229891"
+					item: { count: 1, id: "minecraft:ice" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_sloth"
+			}
+			id: "3EA4A61325CFC8A4"
+			tasks: [
+				{
+					disable_toast: true
+					id: "38CAB1BE97D7D0ED"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "7AAACB7CAB89FAE3"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "183617F33B0C6050"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "75960AC9879CF66D"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "1C14301D010E9E0D"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_wrath"
+			}
+			id: "0FFA62BFFD6806FE"
+			tasks: [
+				{
+					disable_toast: true
+					id: "2C994E204F886521"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "460D04D7181403B4"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "66352B4B7484741F"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "14597132C6958C97"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "66A2CF91A3F0E4C0"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5571A05553658059"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2758036546950D9B"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "17170598887DA2E3"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "058F4C34C7421507"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "29E2887FC3B7FCDA"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5173418BF20B2352"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "095EB3E4D86F2A75"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "43835FFAADDD894B"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "572A2180A29B4716"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5E06CB449932ADEF"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "19C61A4E32D3A127"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0C39312319D5E6AB"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_greed"
+			}
+			id: "397148D7E0F9AA28"
+			tasks: [
+				{
+					disable_toast: true
+					id: "2178B9C5C3E2286E"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "40CFDE24D4C58AC3"
+					item: { count: 1, id: "minecraft:iron_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1741C8535A1A2295"
+					item: { count: 1, id: "minecraft:copper_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2FB6A5F02D5C8474"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "50A05666E94BD3E7"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "600452F2C012A4B2"
+					item: { count: 1, id: "minecraft:gold_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3DBB00F022308B41"
+					item: { count: 1, id: "minecraft:redstone_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6ECB24F7A0E465A4"
+					item: { count: 1, id: "minecraft:lapis_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "69829C9D5CB9BDA7"
+					item: { count: 1, id: "mekanism:tin_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5EE83393BE182118"
+					item: { count: 1, id: "mekanism:osmium_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1CA9C83215D7F598"
+					item: { count: 1, id: "minecraft:nether_quartz_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1E62615151B24283"
+					item: { count: 1, id: "mekanism:lead_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6DFB7CF57ABEF2EC"
+					item: { count: 1, id: "botania:manasteel_ingot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4755D7927EC2FD38"
+					item: { count: 1, id: "botania:mana_pearl" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_pride"
+			}
+			id: "376CB4C16B5C0A41"
+			tasks: [
+				{
+					disable_toast: true
+					id: "4A12CF6D49078176"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "147C9252D9D95CB7"
+					item: { count: 1, id: "minecraft:grass_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1D47225941A9FE38"
+					item: { count: 1, id: "minecraft:brown_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "312F44804D5D3DC0"
+					item: { count: 1, id: "minecraft:red_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "721791B4E4326740"
+					item: { count: 1, id: "minecraft:dandelion" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "11FE847B64A1FFD6"
+					item: { count: 1, id: "minecraft:poppy" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5271A117F24CBF4E"
+					item: { count: 1, id: "minecraft:blue_orchid" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1F75FEB5141A1AB1"
+					item: { count: 1, id: "minecraft:allium" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "13B20F3A115C7585"
+					item: { count: 1, id: "minecraft:red_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "00D90C63A2884D54"
+					item: { count: 1, id: "minecraft:orange_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4031BD5108FBCDB2"
+					item: { count: 1, id: "minecraft:pink_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1AF46646E78B19B1"
+					item: { count: 1, id: "minecraft:white_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5B4CD680507CDF32"
+					item: { count: 1, id: "minecraft:azure_bluet" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0D10429B7DE6FDC7"
+					item: { count: 1, id: "minecraft:lily_of_the_valley" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "00588DA42F550344"
+					item: { count: 1, id: "minecraft:cornflower" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "46DBB5F0F64C8216"
+					item: { count: 1, id: "minecraft:oxeye_daisy" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "20E756C3D923E45E"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5EBF499760DD590B"
+					item: { count: 1, id: "minecraft:seagrass" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "48C936E1DAB3D919"
+					item: { count: 1, id: "minecraft:vine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "65B47B2D12C447D4"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "28253A5FE826165B"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1CCB4691A53353D9"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "29B5E7FAB15A2A92"
+					item: { count: 1, id: "minecraft:melon_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0B5C7ED98D49F752"
+					item: { count: 1, id: "minecraft:pumpkin_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "38DDF19593DA7327"
+					item: { count: 1, id: "minecraft:beetroot_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5BD2063D95155586"
+					item: { count: 1, id: "minecraft:cocoa_beans" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3ADD27220AE6E9CE"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "56A8495720492FF0"
+					item: { count: 1, id: "minecraft:large_fern" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5E03DDAC97683435"
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "47B152636FBC26AA"
+					item: { count: 1, id: "minecraft:pitcher_pod" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5730CD2369E5DA61"
+					item: { count: 1, id: "minecraft:torchflower_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "60A59D72127EB31C"
+					item: { count: 1, id: "minecraft:moss_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "699277E38E34FD6C"
+					item: { count: 1, id: "minecraft:azalea" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "651E3C65B6863F48"
+					item: { count: 1, id: "minecraft:birch_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0E0746763037E5C0"
+					item: { count: 1, id: "minecraft:spruce_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "72AAD92D68EF0DDD"
+					item: { count: 1, id: "minecraft:jungle_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "564727115E902699"
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5C34FB2DE087DA34"
+					item: { count: 1, id: "minecraft:spruce_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6E00B099AE79AA8F"
+					item: { count: 1, id: "minecraft:birch_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4949EFD0072BFFA7"
+					item: { count: 1, id: "minecraft:jungle_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6F52DC87B9FA9960"
+					item: { count: 1, id: "minecraft:mushroom_stem" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4A4C33D62BE21468"
+					item: { count: 1, id: "minecraft:brown_mushroom_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5E86713CBD8D3A6E"
+					item: { count: 1, id: "minecraft:red_mushroom_block" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_gluttony"
+			}
+			id: "5312CE9332AA0926"
+			tasks: [
+				{
+					disable_toast: true
+					id: "41609F813715122A"
+					item: { count: 1, id: "minecraft:dried_kelp" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "481AA664F4949A7C"
+					item: { count: 1, id: "minecraft:rotten_flesh" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3959CE97D1F027FD"
+					item: { count: 1, id: "minecraft:beetroot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5E89F1F840321E77"
+					item: { count: 1, id: "minecraft:poisonous_potato" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7B755C52A0F38855"
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "590C854D56EBC3AC"
+					item: { count: 1, id: "minecraft:tropical_fish" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "11A0FFD5BEC4A557"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4F59A7125C489E6E"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "72BA7570258F62F5"
+					item: { count: 1, id: "minecraft:apple" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "24091F03E51E9B12"
+					item: { count: 1, id: "minecraft:melon_slice" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4E422BA395813846"
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "156618484D692387"
+					item: { count: 1, id: "minecraft:porkchop" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0979C087C280ADF6"
+					item: { count: 1, id: "minecraft:beef" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2861C314E7A7635C"
+					item: { count: 1, id: "minecraft:chicken" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "65A1E3BCA1F7F013"
+					item: { count: 1, id: "minecraft:mutton" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "18382D99A8FFC8AB"
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4C5DD05760BC0B47"
+					item: { count: 1, id: "minecraft:glow_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "683E081B6F2CB407"
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4BDAB65B1631CB93"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_envy"
+			}
+			id: "74309C452644C3FA"
+			tasks: [
+				{
+					disable_toast: true
+					id: "1E1306C89604353B"
+					item: { count: 1, id: "minecraft:dirt" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "32A65CD23B205DF3"
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3E938F7FFE11DF93"
+					item: { count: 1, id: "minecraft:clay" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "726122DE36698E9A"
+					item: { count: 1, id: "minecraft:gravel" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "37D590D47CE7F2F0"
+					item: { count: 1, id: "minecraft:end_stone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "49F2CAA587F16737"
+					item: { count: 1, id: "minecraft:basalt" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "222C7EED90B0F4F1"
+					item: { count: 1, id: "minecraft:netherrack" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "01074305C4E69095"
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2FF4B206D0DBD6DB"
+					item: { count: 1, id: "minecraft:andesite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3368DE27877148F8"
+					item: { count: 1, id: "minecraft:diorite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2B8FBD5606DB83CF"
+					item: { count: 1, id: "minecraft:granite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "562721BAFB5C1078"
+					item: { count: 1, id: "minecraft:tuff" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6A43576AD2814E84"
+					item: { count: 1, id: "minecraft:calcite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "22A753B53E64682B"
+					item: { count: 1, id: "minecraft:red_sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4A7ED830F28AB756"
+					item: { count: 1, id: "minecraft:purpur_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6F50CC7BD2BB6CC0"
+					item: { count: 1, id: "minecraft:ice" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_sloth"
+			}
+			id: "2E482F756B203D5F"
+			tasks: [
+				{
+					disable_toast: true
+					id: "45F24EDB881DE970"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "39A4D109DF0967FB"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "48A1EE2FF34798EA"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "0B92B4F5D7D9403F"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "69F38DCE2613AE64"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_wrath"
+			}
+			id: "6E49EDC470E7ADB5"
+			tasks: [
+				{
+					disable_toast: true
+					id: "712AEB0BC5E58B80"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7F438F6ECBE3A426"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2D69B7A207BDB223"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5B363C80B70DE0B6"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7DCA1FFFF46E36CF"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6FC54343428BDDB3"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2C181A99246EEDB0"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7CD463E63C81E0D0"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "70C3E7A86D6486E7"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5A771ED5D78B9B7C"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "71428AE66FCEFE34"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1CCA7174406A605C"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1B70F9FBBE6FAF0E"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6058E42D697BBE62"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5F3C7D168199BB94"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5104258EB2E3A385"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6C3A87054497D35E"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4495C86A4FEFFA23"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "44FA94D2B24EA68D"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "44F708EDF9CCA57C"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "71C50DD2BEEB282C"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3003940DCC724E84"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "01EBAEE1A1F78CC8"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7C163F893C76B4A7"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "037051AB749BDC48"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3009F97CD0A2E97F"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_greed"
+			}
+			id: "1F04D57448370239"
+			tasks: [
+				{
+					disable_toast: true
+					id: "54C25306FDF1BA69"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "66EEA940DCFBA4DC"
+					item: { count: 1, id: "minecraft:iron_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "693EE0606F719CC3"
+					item: { count: 1, id: "minecraft:copper_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4E74B7318DEBE5E0"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "11D78AE3B8FAB0F3"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6EACDECA3997BA67"
+					item: { count: 1, id: "minecraft:gold_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "508D04E1A214F153"
+					item: { count: 1, id: "minecraft:redstone_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "755CCBC7207945F6"
+					item: { count: 1, id: "minecraft:lapis_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "292FEE01B624CD3E"
+					item: { count: 1, id: "mekanism:tin_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6FBDDA0BD9FF4984"
+					item: { count: 1, id: "mekanism:osmium_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1FAE17CCE75120B3"
+					item: { count: 1, id: "minecraft:nether_quartz_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "340C5BC951CFF5BA"
+					item: { count: 1, id: "mekanism:lead_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "542382468AA679FE"
+					item: { count: 1, id: "minecraft:diamond_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "76E53CD90888B45C"
+					item: { count: 1, id: "minecraft:emerald_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0C72E3479A8B7614"
+					item: { count: 1, id: "minecraft:amethyst_cluster" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1C5867A283F037CE"
+					item: { count: 1, id: "ae2:certus_quartz_crystal" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7DEA1584EDCEE52E"
+					item: { count: 1, id: "botania:manasteel_ingot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "015418B9B0504651"
+					item: { count: 1, id: "botania:mana_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "63D1C2A28D9AE398"
+					item: { count: 1, id: "botania:mana_diamond" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "76C610264529A703"
+					item: { count: 1, id: "botania:pixie_dust" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1BEB600B54B26A0C"
+					item: { count: 1, id: "botania:elementium_ingot" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_pride"
+			}
+			id: "7A0E395DF5265276"
+			tasks: [
+				{
+					disable_toast: true
+					id: "308DF801BE122F82"
+					item: { count: 1, id: "minecraft:cactus" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0E41216EAAA9BFE4"
+					item: { count: 1, id: "minecraft:kelp" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "35E093F9AC7AA549"
+					item: { count: 1, id: "minecraft:bamboo" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2A4482164D5EA1DE"
+					item: { count: 1, id: "minecraft:sea_pickle" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4680971F050D8BCE"
+					item: { count: 1, id: "minecraft:mangrove_propagule" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "19118E61AE84E78C"
+					item: { count: 1, id: "minecraft:cherry_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "046DBA10A4F90FC7"
+					item: { count: 1, id: "minecraft:dark_oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6D7541069F76989C"
+					item: { count: 1, id: "minecraft:acacia_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "68589C9341B15B79"
+					item: { count: 1, id: "minecraft:spore_blossom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5ECD836CDDCACCEB"
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "06829E414C014CA2"
+					item: { count: 1, id: "minecraft:glow_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "12CF20F896D11F94"
+					item: { count: 1, id: "minecraft:lily_pad" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5F99184895C651FC"
+					item: { count: 1, id: "minecraft:peony" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "34415BED2C96B42B"
+					item: { count: 1, id: "minecraft:rose_bush" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "209BB6C1B768859A"
+					item: { count: 1, id: "minecraft:sunflower" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7A4FD428CD10D74B"
+					item: { count: 1, id: "minecraft:lilac" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "55ACE1043A528F94"
+					item: { count: 1, id: "minecraft:small_dripleaf" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0FA7631F85F39DA8"
+					item: { count: 1, id: "minecraft:big_dripleaf" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0157214ABA479F01"
+					item: { count: 1, id: "minecraft:pink_petals" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2F5B9AEE94EA17BC"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7A5CA8FF6E805D2C"
+					item: { count: 1, id: "minecraft:grass_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "170C5472AE12EFC3"
+					item: { count: 1, id: "minecraft:glow_lichen" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "49679783F64571AB"
+					item: { count: 1, id: "minecraft:mycelium" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "285924445A459A53"
+					item: { count: 1, id: "minecraft:brown_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "12A091C87A0FFF85"
+					item: { count: 1, id: "minecraft:red_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2042BF66D8ABA94A"
+					item: { count: 1, id: "minecraft:dandelion" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3ADF30B03688B107"
+					item: { count: 1, id: "minecraft:poppy" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "55D6352FF8AEF618"
+					item: { count: 1, id: "minecraft:blue_orchid" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "64A8DCA594E6BB02"
+					item: { count: 1, id: "minecraft:allium" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "68C5AE01834BF780"
+					item: { count: 1, id: "minecraft:red_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "27EDF6D9BC9FD4FD"
+					item: { count: 1, id: "minecraft:orange_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "013D582694D34DEB"
+					item: { count: 1, id: "minecraft:pink_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2B7D377E0E0A8B1E"
+					item: { count: 1, id: "minecraft:white_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4B522A2422B4A5EA"
+					item: { count: 1, id: "minecraft:azure_bluet" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7908BBB2F6DB89F9"
+					item: { count: 1, id: "minecraft:lily_of_the_valley" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "49FEE6E9779DC5B3"
+					item: { count: 1, id: "minecraft:cornflower" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0C5989EEB418016E"
+					item: { count: 1, id: "minecraft:oxeye_daisy" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "37BED315E813D0E0"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "52BB276576D4B89F"
+					item: { count: 1, id: "minecraft:seagrass" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "613661F021FF2C3D"
+					item: { count: 1, id: "minecraft:vine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "43FFB955F6F000AF"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "03879844EADC9CE3"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "655704B8F0C22301"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3F6D7C094F78D2BB"
+					item: { count: 1, id: "minecraft:melon_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6AAB3568A1815750"
+					item: { count: 1, id: "minecraft:pumpkin_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "58716B9BCC516061"
+					item: { count: 1, id: "minecraft:beetroot_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "00C6A913CA52214A"
+					item: { count: 1, id: "minecraft:cocoa_beans" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "648EFFC2C5C025A7"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "376349C8F46F02FB"
+					item: { count: 1, id: "minecraft:large_fern" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1A66FFF5F1C99517"
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6921B72C974477C0"
+					item: { count: 1, id: "minecraft:pitcher_pod" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0B2A38DCFEF2B9B8"
+					item: { count: 1, id: "minecraft:torchflower_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0BB33C978F4C83A1"
+					item: { count: 1, id: "minecraft:moss_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "544756AB5BA900D7"
+					item: { count: 1, id: "minecraft:azalea" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "08C762A90BB33716"
+					item: { count: 1, id: "minecraft:birch_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4502D1976AE23F2E"
+					item: { count: 1, id: "minecraft:spruce_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7EA5A866BCB1A960"
+					item: { count: 1, id: "minecraft:jungle_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5DEAD90A14A7775B"
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "649E4C745C9B7D93"
+					item: { count: 1, id: "minecraft:spruce_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "15E0984992C75486"
+					item: { count: 1, id: "minecraft:birch_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7207E0493E933D1D"
+					item: { count: 1, id: "minecraft:jungle_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "693DE85792713667"
+					item: { count: 1, id: "minecraft:acacia_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0298AFDF7089F52D"
+					item: { count: 1, id: "minecraft:dark_oak_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6F3E20F6C5715F4E"
+					item: { count: 1, id: "minecraft:mangrove_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "59268BD4087FCF04"
+					item: { count: 1, id: "minecraft:cherry_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "515A4E85064D29C0"
+					item: { count: 1, id: "minecraft:mushroom_stem" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "63A8258271E7680F"
+					item: { count: 1, id: "minecraft:brown_mushroom_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1CA89EFD777F88C0"
+					item: { count: 1, id: "minecraft:red_mushroom_block" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_gluttony"
+			}
+			id: "299938DDB6FF5FF0"
+			tasks: [
+				{
+					disable_toast: true
+					id: "25D3F809CB35AC75"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "773A572607681AD5"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3952D593A8DEF80E"
+					item: { count: 1, id: "minecraft:apple" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1F9C368ACF3EDC17"
+					item: { count: 1, id: "minecraft:melon_slice" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5A71E8FD3CF03266"
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1506469BFDCE657B"
+					item: { count: 1, id: "minecraft:porkchop" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "34CB92DB4682F381"
+					item: { count: 1, id: "minecraft:beef" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "01B8B04B0216D0E1"
+					item: { count: 1, id: "minecraft:chicken" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "26827AC330FF7E5F"
+					item: { count: 1, id: "minecraft:mutton" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "58CF59416CA53B26"
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "341A676726E8BD09"
+					item: { count: 1, id: "minecraft:glow_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1B778A238FB432E3"
+					item: { count: 1, id: "minecraft:honey_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "41F384B975F29A5F"
+					item: { count: 1, id: "minecraft:pumpkin_pie" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "77A23F16D52859B2"
+					item: { count: 1, id: "minecraft:cooked_cod" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2E387C6F2ADD690A"
+					item: { count: 1, id: "minecraft:cooked_salmon" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "10C9EDB895CCFF1E"
+					item: { count: 1, id: "minecraft:cooked_chicken" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5A21F0EF79B1475F"
+					item: { count: 1, id: "minecraft:cooked_mutton" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1C29B8EB72A5BD49"
+					item: { count: 1, id: "minecraft:honey_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "57B0793124F2544A"
+					item: { count: 1, id: "minecraft:ominous_bottle" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "72675148A9D26120"
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3BB0204847CDAE20"
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2D9A718B95B0E7C0"
+					item: { count: 1, id: "minecraft:enchanted_book" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "090B5115535A55A4"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_envy"
+			}
+			id: "07DC2FFE814F9BB9"
+			tasks: [
+				{
+					disable_toast: true
+					id: "30D1F2D12A986406"
+					item: { count: 1, id: "minecraft:dirt" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5FBEE0E876DDDEDA"
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "798829306EF9FB95"
+					item: { count: 1, id: "minecraft:clay" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "27B7BCC85670C547"
+					item: { count: 1, id: "minecraft:gravel" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "26E0E28FA82DE2B8"
+					item: { count: 1, id: "minecraft:end_stone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "280514A18548AD75"
+					item: { count: 1, id: "minecraft:basalt" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "269C492E6C93D7ED"
+					item: { count: 1, id: "minecraft:netherrack" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2C8CF86D6F3110E4"
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2074C406DD37404B"
+					item: { count: 1, id: "minecraft:andesite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "63104C7458757D99"
+					item: { count: 1, id: "minecraft:diorite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "29BDC273F593329B"
+					item: { count: 1, id: "minecraft:granite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2ED372BBD2AF48C9"
+					item: { count: 1, id: "minecraft:tuff" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "598988B33A9D30F1"
+					item: { count: 1, id: "minecraft:calcite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "61BED5D48DBA9A05"
+					item: { count: 1, id: "minecraft:blackstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6283F96C0450364F"
+					item: { count: 1, id: "minecraft:pointed_dripstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "580DABE1B0AE3317"
+					item: { count: 1, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0827329DA592ECD4"
+					item: { count: 1, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "64F8864AA15D05E3"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2B2A6DA11B201136"
+					item: { count: 1, id: "minecraft:red_sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3F3F44E3B6E00B2F"
+					item: { count: 1, id: "minecraft:purpur_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3EB1462D14C69BB3"
+					item: { count: 1, id: "minecraft:deepslate" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "446EE377DE747271"
+					item: { count: 1, id: "minecraft:prismarine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0E13176EEDE54340"
+					item: { count: 1, id: "minecraft:prismarine_bricks" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "55B0B3F1307D28D7"
+					item: { count: 1, id: "minecraft:sea_lantern" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6B6668C5581A4297"
+					item: { count: 1, id: "minecraft:dark_prismarine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "422F12D2E5E5B0F7"
+					item: { count: 1, id: "minecraft:ice" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "52FA891074A8D941"
+					item: { count: 1, id: "ae2:sky_stone_block" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_sloth"
+			}
+			id: "563AE8C33AEC5245"
+			tasks: [
+				{
+					disable_toast: true
+					id: "3CF412153564AF17"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "0C9BE1C08D183EB0"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "7F5341C962FFD501"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "36B0D35AFC7955FD"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "4E05F2A9F3EEC6EA"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "1198062F02678576"
+					item: { count: 1, id: "ae2:cell_component_16k" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_wrath"
+			}
+			id: "61724C5A9CD6DD03"
+			tasks: [
+				{
+					disable_toast: true
+					id: "15AFAAAB7A8FCF9B"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "37A2C88B8AD5E903"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "578A4095C1671743"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "096645692521DA3D"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5ADE85C06BA2C515"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7313D35CBBBE101E"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "568A5B4007454EF5"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7D1552B2BA8AF529"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4EFEC47B25B1253D"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "36766572F0AFB533"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "18A115C72B04FE42"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1725F245BD4FA62D"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7AD58BA72F82CF18"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "359EA54A651B319E"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "730DAFA3A973421F"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "13A9B65519BB0227"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "659A40D85EB06599"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "63DDB00B7B7C9B75"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "572A6D419F350E08"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "654F365FF75F04B4"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5CB4BFA1247AA757"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4C5C305B3459E1BD"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "78E16E6D57766461"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "581EAD0A6A62C38B"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "44084A3DD41CFD74"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1D5C67A63C6952B8"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "394BE1F3D4907C72"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "235FE452E23A1976"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "203ED1111F0275FF"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "711EB8D4C9922919"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "411F963A658EF138"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7A22B9DB4A144A57"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "17B9A6D01889773D"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4626512D3F274BD2"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_greed"
+			}
+			id: "4D7BFDB98B2EABF2"
+			tasks: [
+				{
+					disable_toast: true
+					id: "69E5D074C99AFB70"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "51EF3266933DDFDD"
+					item: { count: 1, id: "minecraft:iron_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7B7F3216121E3AF1"
+					item: { count: 1, id: "minecraft:copper_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "105D3DF9D9015FAE"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "724F724C88CDD272"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3EF97084931B4D50"
+					item: { count: 1, id: "minecraft:gold_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "35DD0C63612148E2"
+					item: { count: 1, id: "minecraft:redstone_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2C4D1A1A1CF6D261"
+					item: { count: 1, id: "minecraft:lapis_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2321D19B7ECA9BFD"
+					item: { count: 1, id: "mekanism:tin_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "213613C65C88D108"
+					item: { count: 1, id: "mekanism:osmium_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "06A345B331F84270"
+					item: { count: 1, id: "minecraft:nether_quartz_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "188FE78A68851F52"
+					item: { count: 1, id: "mekanism:lead_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "12DDC7A6CF4A5C52"
+					item: { count: 1, id: "minecraft:diamond_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4EB876EC4D7645BE"
+					item: { count: 1, id: "minecraft:emerald_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4EF705A8C5E66052"
+					item: { count: 1, id: "minecraft:amethyst_cluster" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "135FC15E76D6D422"
+					item: { count: 1, id: "ae2:certus_quartz_crystal" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0D59890E8B961727"
+					item: { count: 1, id: "minecraft:ancient_debris" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "70F247FFB43933AB"
+					item: { count: 1, id: "mekanism:uranium_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2103BBD2E9DF5B97"
+					item: { count: 1, id: "mekanism:fluorite_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "29C1AD9726512FD4"
+					item: { count: 1, id: "botania:manasteel_ingot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "708A21D30184F209"
+					item: { count: 1, id: "botania:mana_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "512AF8545B943B40"
+					item: { count: 1, id: "botania:mana_diamond" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3617B633868A8F1E"
+					item: { count: 1, id: "botania:pixie_dust" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3E41E11F866F6F50"
+					item: { count: 1, id: "botania:elementium_ingot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4D2CDE5F1956C1FE"
+					item: { count: 1, id: "botania:dragonstone" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_pride"
+			}
+			id: "0A5D0BD91231BF6F"
+			tasks: [
+				{
+					disable_toast: true
+					id: "580388A26C1B75BD"
+					item: { count: 1, id: "minecraft:nether_wart" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "08F2EB6CFA268659"
+					item: { count: 1, id: "minecraft:chorus_flower" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "01A8DE9A58194F25"
+					item: { count: 1, id: "minecraft:shroomlight" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0D9962D6B010E6B0"
+					item: { count: 1, id: "minecraft:crimson_nylium" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "282816AB7F2BF0B9"
+					item: { count: 1, id: "minecraft:warped_nylium" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "704522E1D6EA7DAC"
+					item: { count: 1, id: "minecraft:weeping_vines" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "460B1845C787D8E9"
+					item: { count: 1, id: "minecraft:twisting_vines" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5A6FED3629BFAA13"
+					item: { count: 1, id: "minecraft:crimson_fungus" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "054AE8141FE6203B"
+					item: { count: 1, id: "minecraft:warped_fungus" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "50AD446EDB667D1F"
+					item: { count: 1, id: "minecraft:cactus" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1AA1D9EB18AC746C"
+					item: { count: 1, id: "minecraft:kelp" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "40CB8588A2208B2E"
+					item: { count: 1, id: "minecraft:bamboo" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0E20D131E7A13212"
+					item: { count: 1, id: "minecraft:sea_pickle" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "480794921F3A806D"
+					item: { count: 1, id: "minecraft:mangrove_propagule" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "304279A1DB9710D1"
+					item: { count: 1, id: "minecraft:cherry_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2E1AC0DFD999C070"
+					item: { count: 1, id: "minecraft:dark_oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7433E5E13370919A"
+					item: { count: 1, id: "minecraft:acacia_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "37FD110F32104D8F"
+					item: { count: 1, id: "minecraft:spore_blossom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0433EF5C1D3717F2"
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4669990A9B56B692"
+					item: { count: 1, id: "minecraft:glow_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6B18030554BC6F23"
+					item: { count: 1, id: "minecraft:lily_pad" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "27B89D131DF4C4D9"
+					item: { count: 1, id: "minecraft:peony" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4DB9FEB12291D6A8"
+					item: { count: 1, id: "minecraft:rose_bush" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1A186D7F3B5A1EAB"
+					item: { count: 1, id: "minecraft:sunflower" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6F68E6273FD00F65"
+					item: { count: 1, id: "minecraft:lilac" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "44E02AC966B67C98"
+					item: { count: 1, id: "minecraft:small_dripleaf" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "66F8FD8CCDDDCC34"
+					item: { count: 1, id: "minecraft:big_dripleaf" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "06A15409341B341D"
+					item: { count: 1, id: "minecraft:pink_petals" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "768E0DB9AB89BF2F"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0800561E4C04800C"
+					item: { count: 1, id: "minecraft:grass_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5FE314DD408F63D1"
+					item: { count: 1, id: "minecraft:glow_lichen" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "047F446BF8152B41"
+					item: { count: 1, id: "minecraft:brown_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0E7128B8CEC19E6F"
+					item: { count: 1, id: "minecraft:red_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "269897F87379F284"
+					item: { count: 1, id: "minecraft:dandelion" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5D11C48D6C7A0019"
+					item: { count: 1, id: "minecraft:poppy" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2A578AC157BC8777"
+					item: { count: 1, id: "minecraft:blue_orchid" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4B809FA28A044F70"
+					item: { count: 1, id: "minecraft:allium" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4BD312D22AD4D07C"
+					item: { count: 1, id: "minecraft:red_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6A258B87865C2773"
+					item: { count: 1, id: "minecraft:orange_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2642FDDD3E656BE2"
+					item: { count: 1, id: "minecraft:pink_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "43D08650DCE87A44"
+					item: { count: 1, id: "minecraft:white_tulip" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2F597313D3AB834D"
+					item: { count: 1, id: "minecraft:azure_bluet" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2E60322F8FC291A0"
+					item: { count: 1, id: "minecraft:lily_of_the_valley" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2FF7697C5A451320"
+					item: { count: 1, id: "minecraft:cornflower" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4F466A9B96570220"
+					item: { count: 1, id: "minecraft:oxeye_daisy" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5171F8E04CE5A433"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "647736D213F817C8"
+					item: { count: 1, id: "minecraft:seagrass" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1A716455CBED371C"
+					item: { count: 1, id: "minecraft:vine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "06B8578C138D136E"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1247AE6460C8ACB3"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7350FD80DB652B25"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "16A12E04BA566C52"
+					item: { count: 1, id: "minecraft:melon_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5C9709A93F4DDE08"
+					item: { count: 1, id: "minecraft:pumpkin_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "45E77ECA0EE429A5"
+					item: { count: 1, id: "minecraft:beetroot_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "726E5EEAF8CF1592"
+					item: { count: 1, id: "minecraft:cocoa_beans" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6AFF5640BD1C88FF"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5098B3D8C6ACF447"
+					item: { count: 1, id: "minecraft:large_fern" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "04F7650B0BF422C8"
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "12237F868DB857C7"
+					item: { count: 1, id: "minecraft:pitcher_pod" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "577052051DFED21A"
+					item: { count: 1, id: "minecraft:torchflower_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "67198134013D5ADC"
+					item: { count: 1, id: "minecraft:moss_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "07AAEB42C642D6CB"
+					item: { count: 1, id: "minecraft:azalea" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "564BC5FA01969422"
+					item: { count: 1, id: "minecraft:birch_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5F9B671F458AD661"
+					item: { count: 1, id: "minecraft:spruce_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "16370BB4EF507459"
+					item: { count: 1, id: "minecraft:jungle_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "618CE84C708F8EFE"
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6696EC221A395325"
+					item: { count: 1, id: "minecraft:warped_stem" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "66B3564B51E64C59"
+					item: { count: 1, id: "minecraft:crimson_stem" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6E008D4890DF41BD"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7F993DA236B742E6"
+					item: { count: 1, id: "minecraft:spruce_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1CDB67E9ECFD307C"
+					item: { count: 1, id: "minecraft:birch_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0225010FA50EFF85"
+					item: { count: 1, id: "minecraft:jungle_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2779CEFE6D1CE847"
+					item: { count: 1, id: "minecraft:acacia_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "42AE7BA835180E9B"
+					item: { count: 1, id: "minecraft:dark_oak_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "53AEEBFF5BC69A84"
+					item: { count: 1, id: "minecraft:mangrove_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2AE5D8AEA3AA9B45"
+					item: { count: 1, id: "minecraft:cherry_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "328F2162CB400F45"
+					item: { count: 1, id: "minecraft:mushroom_stem" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5E5A6619BD2E7CEE"
+					item: { count: 1, id: "minecraft:brown_mushroom_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1A06C16A1AAE32E8"
+					item: { count: 1, id: "minecraft:red_mushroom_block" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_gluttony"
+			}
+			id: "73FFD1EBD649F875"
+			tasks: [
+				{
+					disable_toast: true
+					id: "01C279C41FFA8EE8"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "524DCB6973EC5119"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "45A216B6678E852D"
+					item: { count: 1, id: "minecraft:apple" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3235B78ACA37D044"
+					item: { count: 1, id: "minecraft:melon_slice" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "62ED7A1D6727633D"
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3D1F49DF2405A506"
+					item: { count: 1, id: "minecraft:porkchop" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "04A0168592000DD1"
+					item: { count: 1, id: "minecraft:beef" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "432415EC9792EE43"
+					item: { count: 1, id: "minecraft:chicken" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1747C997F672904F"
+					item: { count: 1, id: "minecraft:mutton" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "78C0943575A64118"
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "57E675F66600BF2F"
+					item: { count: 1, id: "minecraft:glow_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "52F2746D307AFA05"
+					item: { count: 1, id: "minecraft:honey_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "12F80129942241E3"
+					item: { count: 1, id: "minecraft:pumpkin_pie" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1B788C68AE44BB1D"
+					item: { count: 1, id: "minecraft:cooked_cod" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2BFE13DBA4BC5246"
+					item: { count: 1, id: "minecraft:cooked_salmon" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2BA6526330D1D14B"
+					item: { count: 1, id: "minecraft:cooked_chicken" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "11D495333E8DACEE"
+					item: { count: 1, id: "minecraft:cooked_mutton" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2372924A6079B81E"
+					item: { count: 1, id: "minecraft:honey_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2CC32F8AD1B28147"
+					item: { count: 1, id: "minecraft:cooked_porkchop" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "449DD1DD3F79619A"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4887FEE0FB276B0D"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5931923C5D2F2234"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1379123225BC586A"
+					item: { count: 1, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3206957D0AF8FEBC"
+					item: { count: 1, id: "minecraft:ominous_bottle" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "72873D5EA08F175A"
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "12970AECE25BB8BF"
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3464E1240EB27988"
+					item: { count: 1, id: "minecraft:enchanted_book" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1970CEE64C424399"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_envy"
+			}
+			id: "62DE517DFEFF0D88"
+			tasks: [
+				{
+					disable_toast: true
+					id: "5C5EA169F930BC85"
+					item: { count: 1, id: "minecraft:dirt" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1FDB05FE85979D91"
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "091960A590F59D11"
+					item: { count: 1, id: "minecraft:clay" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6549222D38ADF701"
+					item: { count: 1, id: "minecraft:gravel" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "04A8EAC3D6921B90"
+					item: { count: 1, id: "minecraft:end_stone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5049DEE79D0E2665"
+					item: { count: 1, id: "minecraft:basalt" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0F7A891299155BED"
+					item: { count: 1, id: "minecraft:netherrack" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5B3BEC9E4E990A04"
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "634D3E31706ACEBF"
+					item: { count: 1, id: "minecraft:andesite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "344F2FA4AD153D57"
+					item: { count: 1, id: "minecraft:diorite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "032BA218E7823910"
+					item: { count: 1, id: "minecraft:granite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3F6C48077EA431DD"
+					item: { count: 1, id: "minecraft:tuff" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "171425AAC57BBF4C"
+					item: { count: 1, id: "minecraft:calcite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "71572666FE91C9DD"
+					item: { count: 1, id: "minecraft:blackstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3E3DF18BB462FCF6"
+					item: { count: 1, id: "minecraft:pointed_dripstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3F3FD34545739B58"
+					item: { count: 1, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4DBDCA1A40E3778B"
+					item: { count: 1, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1A2280460E2E7087"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "60D871EE910FCCDC"
+					item: { count: 1, id: "minecraft:crying_obsidian" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2B335818997191E6"
+					item: { count: 1, id: "thevoidcult:volatile_portal_matter_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4F24721C2B052E9C"
+					item: { count: 1, id: "minecraft:amethyst_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1EA708505B0F4A4B"
+					item: { count: 1, id: "minecraft:red_sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2A5F8B6060A5F083"
+					item: { count: 1, id: "minecraft:purpur_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6FB563690F06E2F2"
+					item: { count: 1, id: "minecraft:deepslate" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3E959BB89B9A15AC"
+					item: { count: 1, id: "minecraft:prismarine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "784581F2BC917E0D"
+					item: { count: 1, id: "minecraft:prismarine_bricks" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "73E9D68B3B9E80D7"
+					item: { count: 1, id: "minecraft:sea_lantern" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6008C10E2A0C7A24"
+					item: { count: 1, id: "minecraft:dark_prismarine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5BD5DA4DBE9D3FBF"
+					item: { count: 1, id: "minecraft:ice" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "428D3C62E32B5CF5"
+					item: { count: 1, id: "ae2:sky_stone_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2AD90F4701E8E640"
+					item: { count: 1, id: "minecraft:sculk_catalyst" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_sloth"
+			}
+			id: "16877DECD5ABCE06"
+			tasks: [
+				{
+					disable_toast: true
+					id: "30A34C60362C6A13"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "44D08C2ACEEB0734"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "629482A85F081347"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "0E46EB99621F94DB"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "51CDF535FABABCE0"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "68D49FDC6D1E4F7A"
+					item: { count: 1, id: "ae2:cell_component_64k" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "34A18C3048138879"
+					item: { count: 1, id: "botania:terrasteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_wrath"
+			}
+			id: "29480FF98365B204"
+			tasks: [
+				{
+					disable_toast: true
+					id: "0EAECB0BB383E676"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "103AF8D927DF0160"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "106BCA3814C70BFF"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4043776D4968366F"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "47576773E86AA918"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "71ABB4A075DBE0A1"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "526D1221A2802558"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "16A8D7CB25AEADA6"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6A7968675EE59E93"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "708B61AB9F774D37"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "118693F5F38E0096"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "72ED3E4C12C1AF53"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "63F194D6643D5A5D"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "04A295B089347B99"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "56DA8F2D4D0D71D7"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5F08CF9CCBBE1085"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0C2BF0DA018A4B0F"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "109939376DAAAAED"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "779D8E7E5BE002F6"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "688F7EF002ABDE2D"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "76B9D5A7BB6678CE"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2CE03E9B32317DFF"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "61464F443EF9965D"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "218AFD1517574F91"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "48FB61B7AC006E02"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3C3E500159A1D1C8"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "76845F3F6B2C6F63"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "582BBF2D81787F14"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "27690E5087CFEC0A"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6B3BFA4895B5EF85"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "15EC3E7A28037A0A"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "76A00F3CF2C2601D"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "247D8609D6A90EA2"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "292218535FFAC6C7"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5B1578EDB8174E0F"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7A26925D2B5A816A"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6E19D1A2FA0E67FC"
+					item: { count: 1, id: "thevoidcult:mob_pearl" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_greed"
+			}
+			id: "28EAAABE5CF8459D"
+			tasks: [
+				{
+					disable_toast: true
+					id: "06426A4BF1DBDD53"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0DC92D1DB850048A"
+					item: { count: 1, id: "minecraft:iron_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "11ECD6AACF76BF75"
+					item: { count: 1, id: "minecraft:copper_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "15E09B3C6CB589C7"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "270A45AC7C53A887"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0EA2B06375B0A5FD"
+					item: { count: 1, id: "minecraft:gold_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "58E541E346452B21"
+					item: { count: 1, id: "minecraft:redstone_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6D72F8ACC5FFFD83"
+					item: { count: 1, id: "minecraft:lapis_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3B25E9E8FA600E70"
+					item: { count: 1, id: "mekanism:tin_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2C310D4F6E1A344F"
+					item: { count: 1, id: "mekanism:osmium_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1B8F4CF74AAE461B"
+					item: { count: 1, id: "minecraft:nether_quartz_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5E09AEC4BEAD26E5"
+					item: { count: 1, id: "mekanism:lead_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "44873B24AA4F094A"
+					item: { count: 1, id: "minecraft:diamond_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1A86C95B328D0DEB"
+					item: { count: 1, id: "minecraft:emerald_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "458DEACD6B3B35BF"
+					item: { count: 1, id: "minecraft:amethyst_cluster" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "23A46D7B7A208F6D"
+					item: { count: 1, id: "ae2:certus_quartz_crystal" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4E3994751B8B14B9"
+					item: { count: 1, id: "minecraft:ancient_debris" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0BAC7CB0DE58D252"
+					item: { count: 1, id: "mekanism:uranium_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "70AAF8A1BF4A6F5C"
+					item: { count: 1, id: "mekanism:fluorite_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "43C023770140E0C5"
+					item: { count: 1, id: "draconicevolution:overworld_draconium_ore" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "20E1BEFE2734E3CA"
+					item: { count: 1, id: "draconicevolution:small_chaos_frag" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "064B818D0826F28C"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "72D6276210A01EEA"
+					item: { count: 1, id: "botania:manasteel_ingot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "59927CFF6043F5AA"
+					item: { count: 1, id: "botania:mana_pearl" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2FE2D6473D946F70"
+					item: { count: 1, id: "botania:mana_diamond" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "011F22F97D17FBD7"
+					item: { count: 1, id: "botania:pixie_dust" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "20B8966AB1CBBFB1"
+					item: { count: 1, id: "botania:elementium_ingot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "30F9D4B5C9312599"
+					item: { count: 1, id: "botania:dragonstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3AB40D0AAC5FACD9"
+					item: { count: 1, id: "botania:terrasteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_pride"
+			}
+			id: "7223231BE80A2D30"
+			tasks: [
+				{
+					disable_toast: true
+					id: "5A665DB0DCB7A18E"
+					item: { count: 1, id: "minecraft:wither_rose" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "33946A3345A5063D"
+					item: { count: 1, id: "minecraft:sculk_vein" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2A7D5FA33165AB39"
+					item: { count: 1, id: "minecraft:horn_coral_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "24E891C87504F052"
+					item: { count: 1, id: "minecraft:horn_coral" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4E7D22021CAFF42E"
+					item: { count: 1, id: "minecraft:horn_coral_fan" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4FBEB3DF54CF4112"
+					item: { count: 1, id: "minecraft:bubble_coral_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1E39FCE264B3321F"
+					item: { count: 1, id: "minecraft:bubble_coral" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7B9EABE7B5C3398F"
+					item: { count: 1, id: "minecraft:bubble_coral_fan" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "52DCE29E9DF21FDA"
+					item: { count: 1, id: "minecraft:fire_coral_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6146386EBD71BD62"
+					item: { count: 1, id: "minecraft:fire_coral" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "557140CC7CD8B380"
+					item: { count: 1, id: "minecraft:fire_coral_fan" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "16FD43B102B183F9"
+					item: { count: 1, id: "minecraft:brain_coral_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "751D85A72F768777"
+					item: { count: 1, id: "minecraft:brain_coral" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1636AB242BA27867"
+					item: { count: 1, id: "minecraft:brain_coral_fan" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "45DC5A27D0D863FD"
+					item: { count: 1, id: "minecraft:tube_coral_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7921E7E2BE4BADA1"
+					item: { count: 1, id: "minecraft:tube_coral" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0621F20C7FA71DA5"
+					item: { count: 1, id: "minecraft:tube_coral_fan" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0E3BC3A73D34C15C"
+					item: { count: 1, id: "minecraft:nether_wart" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1CAE852492424E23"
+					item: { count: 1, id: "minecraft:chorus_flower" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "01E5B351936A799F"
+					item: { count: 1, id: "minecraft:shroomlight" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "42451EB973EEFE78"
+					item: { count: 1, id: "minecraft:crimson_nylium" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0710455D85766811"
+					item: { count: 1, id: "minecraft:warped_nylium" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "173478EF5D5F418C"
+					item: { count: 1, id: "minecraft:weeping_vines" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5FD9E44C8B038F95"
+					item: { count: 1, id: "minecraft:twisting_vines" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6E65E364B299C6AE"
+					item: { count: 1, id: "minecraft:crimson_fungus" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5A5CD749F663C4F0"
+					item: { count: 1, id: "minecraft:warped_fungus" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "020F5A48E3DFF460"
+					item: { count: 1, id: "minecraft:cactus" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7C1A31632B336E69"
+					item: { count: 1, id: "minecraft:kelp" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6E14876D6A004C60"
+					item: { count: 1, id: "minecraft:bamboo" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5CF1AE52697F8372"
+					item: { count: 1, id: "minecraft:mangrove_propagule" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4FA9DA4BEB36D960"
+					item: { count: 1, id: "minecraft:cherry_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4325C9A4ABB75BCA"
+					item: { count: 1, id: "minecraft:dark_oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2CF5E0AA323C33FD"
+					item: { count: 1, id: "minecraft:acacia_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "669160158FBC93D8"
+					item: { count: 1, id: "minecraft:spore_blossom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "76E7A091748451E9"
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "55176A04DEA3FE04"
+					item: { count: 1, id: "minecraft:glow_berries" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4AB7FFC51611FF37"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "22A6F5AB53B3C30E"
+					item: { count: 1, id: "minecraft:grass_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6B658B1B127404B2"
+					item: { count: 1, id: "minecraft:glow_lichen" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "15C5935A9281EF1E"
+					item: { count: 1, id: "minecraft:brown_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "467FA2BBF402271D"
+					item: { count: 1, id: "minecraft:red_mushroom" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "51D47000065C8F2E"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "36BD9012A3BAC051"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "01A7CB4A15110FA7"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2266AA519867A81D"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "13200D18ED03CF4E"
+					item: { count: 1, id: "minecraft:melon_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4A5AC769E47A46E7"
+					item: { count: 1, id: "minecraft:pumpkin_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "160D9DF27196E13F"
+					item: { count: 1, id: "minecraft:beetroot_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7BBA19A474BB53A6"
+					item: { count: 1, id: "minecraft:cocoa_beans" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4D9302FFD4C26ED5"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0A68869FE15103BC"
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "17148BE24E8C7D13"
+					item: { count: 1, id: "minecraft:moss_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4943642DC9946FA6"
+					item: { count: 1, id: "minecraft:azalea" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "26793F9D51DE0416"
+					item: { count: 1, id: "minecraft:birch_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3D1CF80FB292EBF7"
+					item: { count: 1, id: "minecraft:spruce_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5E68AD274D3890F1"
+					item: { count: 1, id: "minecraft:jungle_sapling" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "11ABA6A4B92C7CA8"
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "652664AF6C1C6445"
+					item: { count: 1, id: "minecraft:warped_stem" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "33924B9E5AB69EA5"
+					item: { count: 1, id: "minecraft:crimson_stem" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "08088008BE7D0817"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "43065B970C05A3F3"
+					item: { count: 1, id: "minecraft:spruce_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "031411CA893DE76A"
+					item: { count: 1, id: "minecraft:birch_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1206CF606C475C50"
+					item: { count: 1, id: "minecraft:jungle_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3D30B3C88E86EAAB"
+					item: { count: 1, id: "minecraft:acacia_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "210DC677CB3D3CBD"
+					item: { count: 1, id: "minecraft:dark_oak_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "53F6BC38D94F0372"
+					item: { count: 1, id: "minecraft:mangrove_log" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2E807B890AAD493A"
+					item: { count: 1, id: "minecraft:cherry_log" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_gluttony"
+			}
+			id: "624DD8330F3BF6D5"
+			tasks: [
+				{
+					disable_toast: true
+					id: "31617F2D92F368B8"
+					item: { count: 1, id: "minecraft:honey_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0DD0CFE4CF61FE14"
+					item: { count: 1, id: "minecraft:pumpkin_pie" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1ECAC26C80D56EB4"
+					item: { count: 1, id: "minecraft:cooked_cod" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1DB9A829FB054AF3"
+					item: { count: 1, id: "minecraft:cooked_salmon" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3B1AA4CE4FF13084"
+					item: { count: 1, id: "minecraft:cooked_chicken" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2D7AD1536DF0A5A4"
+					item: { count: 1, id: "minecraft:cooked_mutton" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5B2E0F0ACAB5D4E7"
+					item: { count: 1, id: "minecraft:honey_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2F71E675CF1E4226"
+					item: { count: 1, id: "minecraft:cooked_porkchop" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0C91B098672E47E4"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0F2CA680C5CF8120"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "740ABC3856044204"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6F348921195C4E68"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6FEB0220FFDADB6E"
+					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "467D285B62F91104"
+					item: { count: 1, id: "minecraft:ominous_bottle" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0C47CA655F14CEA4"
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "68CAEA37C84F8642"
+					item: { count: 1, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1710258F3972F409"
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7EA4B64F60106855"
+					item: { count: 1, id: "minecraft:enchanted_book" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "25D4B51B0A080AD9"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "16E21E58D7DCC301"
+					item: { count: 1, id: "minecraft:popped_chorus_fruit" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_envy"
+			}
+			id: "72C43A297C253FBD"
+			tasks: [
+				{
+					disable_toast: true
+					id: "18C0734735CB7FB3"
+					item: { count: 1, id: "minecraft:dirt" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1F3EDF977419EB9B"
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "72C501737A01646C"
+					item: { count: 1, id: "minecraft:clay" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "19A12B1FD6A081CE"
+					item: { count: 1, id: "minecraft:gravel" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4A6B81BED9B51D6F"
+					item: { count: 1, id: "minecraft:end_stone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1008E2FB0277150F"
+					item: { count: 1, id: "minecraft:basalt" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "31030AA1988D5D1C"
+					item: { count: 1, id: "minecraft:netherrack" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "654E06FDAD3CEF28"
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "761A908C2B0A1362"
+					item: { count: 1, id: "minecraft:andesite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1D170BE965676CF5"
+					item: { count: 1, id: "minecraft:diorite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "34D57B86E2EB9DA2"
+					item: { count: 1, id: "minecraft:granite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "13866A7F2FF2DCA2"
+					item: { count: 1, id: "minecraft:tuff" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0DFF5BB800A75A36"
+					item: { count: 1, id: "minecraft:calcite" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "18F6F701869D582A"
+					item: { count: 1, id: "minecraft:blackstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3571A4772D972676"
+					item: { count: 1, id: "minecraft:pointed_dripstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "639D9195C57C2255"
+					item: { count: 1, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "40AC1A5614C82231"
+					item: { count: 1, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2D74EC5E0E6438A1"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6D7D1E407080CDD5"
+					item: { count: 1, id: "minecraft:crying_obsidian" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6D187E282A816AB8"
+					item: { count: 1, id: "thevoidcult:volatile_portal_matter_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6AC9EB66E205839C"
+					item: { count: 1, id: "minecraft:amethyst_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4C52D0BC543ECC38"
+					item: { count: 1, id: "minecraft:red_sand" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "19BF5370B249E67E"
+					item: { count: 1, id: "minecraft:purpur_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7A818BB07701760E"
+					item: { count: 1, id: "minecraft:deepslate" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0CF771895370AFC6"
+					item: { count: 1, id: "minecraft:prismarine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7A30533BACCA2406"
+					item: { count: 1, id: "minecraft:prismarine_bricks" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "32CF9B5657785ED2"
+					item: { count: 1, id: "minecraft:sea_lantern" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0CA4DC4C1109C31F"
+					item: { count: 1, id: "minecraft:dark_prismarine" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0880868A575FA657"
+					item: { count: 1, id: "minecraft:ice" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7607EB281B4156B9"
+					item: { count: 1, id: "ae2:sky_stone_block" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4C5D15DFFF271D84"
+					item: { count: 1, id: "minecraft:sculk_catalyst" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "thevoidcult:fruit_of_sloth"
+			}
+			id: "25CCCC868F9A1639"
+			tasks: [
+				{
+					disable_toast: true
+					id: "10C042DFA2FC7517"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "1C345B7364EF17D7"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "652922CA733B778A"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "5145BD8F057E34DC"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "59DEE5EA68A74C38"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "514F4F63A9C87ACF"
+					item: { count: 1, id: "ae2:cell_component_256k" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "57F7C8E097953B74"
+					item: { count: 1, id: "botania:terrasteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 4.0d
+		}
+	]
 }

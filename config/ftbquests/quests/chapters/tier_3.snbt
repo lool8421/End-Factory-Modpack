@@ -633,7 +633,7 @@
 		{
 			dependencies: [
 				"4139EDB5722BEF7A"
-				"0E8DB5D28E93ADC3"
+				"7EF53E999506682C"
 			]
 			id: "79896772711B9AB0"
 			tasks: [
@@ -693,6 +693,9 @@
 		}
 		{
 			dependencies: ["732003AF8861CDBF"]
+			icon: {
+				id: "mekanism:rotary_condensentrator"
+			}
 			id: "33A1761A40F0E12B"
 			tasks: [
 				{

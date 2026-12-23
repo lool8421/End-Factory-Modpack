@@ -217,6 +217,9 @@
 				"56B287F1B3DB28C0"
 				"2698ABE95B3C4E80"
 			]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
 			id: "66EA52EC64B0E683"
 			size: 1.5d
 			tasks: [

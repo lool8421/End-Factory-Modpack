@@ -18,7 +18,7 @@
 				item: { count: 1, id: "minecraft:dragon_breath" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: 1.0d
 			y: -4.5d
 		}
 		{
@@ -84,7 +84,7 @@
 				type: "item"
 			}]
 			x: -2.0d
-			y: -4.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["63003222F3CA0AEA"]
@@ -95,7 +95,7 @@
 				type: "item"
 			}]
 			x: 2.5d
-			y: -4.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["0425481CDA22A812"]
@@ -213,7 +213,7 @@
 				id: "761630C8FEA7522B"
 				type: "checkmark"
 			}]
-			x: -3.5d
+			x: -2.0d
 			y: -4.5d
 		}
 	]

@@ -403,7 +403,10 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["68A73CA76DACCA2D"]
+			dependencies: [
+				"68A73CA76DACCA2D"
+				"4A126F88C675E437"
+			]
 			id: "39D2DEBC3F7A4998"
 			tasks: [{
 				id: "5BF6DDB81175E43B"
@@ -499,6 +502,9 @@
 		}
 		{
 			dependencies: ["6205EF3BB70DCC15"]
+			icon: {
+				id: "draconicevolution:chaos_shard"
+			}
 			id: "27B541EAE8915F8E"
 			size: 1.5d
 			tasks: [{
@@ -588,17 +594,6 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["68A73CA76DACCA2D"]
-			id: "4A324B29C5789F72"
-			tasks: [{
-				id: "0375E747C4C36FBB"
-				item: { count: 1, id: "mekanism:modification_station" }
-				type: "item"
-			}]
-			x: -11.0d
-			y: -3.0d
-		}
-		{
 			dependencies: ["2BC59E9B826FD628"]
 			id: "579404B4446A21DE"
 			tasks: [{
@@ -608,6 +603,37 @@
 			}]
 			x: -12.5d
 			y: -1.5d
+		}
+		{
+			dependencies: ["68A73CA76DACCA2D"]
+			id: "4A126F88C675E437"
+			tasks: [
+				{
+					count: 60L
+					id: "34CD9CBFBD137C80"
+					item: { count: 1, id: "mekanism:sps_casing" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "6CCD49F46425198F"
+					item: { count: 1, id: "mekanism:sps_port" }
+					type: "item"
+				}
+				{
+					count: 123L
+					id: "523506327BB55640"
+					item: { count: 1, id: "mekanism:structural_glass" }
+					type: "item"
+				}
+				{
+					id: "035D54DF19288C8D"
+					item: { count: 1, id: "mekanism:supercharged_coil" }
+					type: "item"
+				}
+			]
+			x: -11.0d
+			y: -3.0d
 		}
 	]
 }

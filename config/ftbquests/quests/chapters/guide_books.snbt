@@ -3,9 +3,96 @@
 	default_quest_shape: ""
 	filename: "guide_books"
 	group: "57BD7FBE97823163"
+	icon: {
+		id: "minecraft:writable_book"
+	}
 	id: "2FB7A32BA830F35C"
 	images: [ ]
 	order_index: 3
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "4E0C85B9C6EECB06"
+			tasks: [{
+				id: "5D9DA70F3AA7A2F9"
+				item: { count: 1, id: "botania:lexicon" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4E0C85B9C6EECB06"]
+			id: "69DA0E3654C582AB"
+			tasks: [{
+				id: "5F73191EBCFA2666"
+				item: { components: { "minecraft:custom_data": { "botania:elven_unlock": 1b } }, count: 1, id: "botania:lexicon" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			id: "7556B4286BE6DD31"
+			tasks: [
+				{
+					id: "06460D10C53D6B16"
+					type: "checkmark"
+				}
+				{
+					disable_toast: true
+					id: "3B8ACCD21EA9736F"
+					item: { count: 1, id: "ae2:controller" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:ultimate_control_circuit"
+			}
+			id: "417700E4477ED9A0"
+			tasks: [{
+				id: "580AC35403C731C2"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "draconicevolution:draconium_core"
+			}
+			id: "76ED35C865F1D159"
+			tasks: [{
+				id: "17E9A689E3BA04A2"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			id: "35E2436B5CEFB13A"
+			tasks: [{
+				id: "02AF353D4D39D215"
+				item: { count: 1, id: "tconstruct:materials_and_you" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "74C4585E2D939254"
+			tasks: [{
+				id: "3365DF5B2E7C3F1F"
+				item: { count: 1, id: "ftbquests:book" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+	]
 }

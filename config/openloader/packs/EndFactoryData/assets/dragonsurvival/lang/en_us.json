@@ -2312,8 +2312,8 @@
 
   
   "dragon_species.dragonsurvival.dseda_ender_dragon": "Ender Dragon",
-  "dragon_species.dragonsurvival.dseda_ender_dragon.altar.desc": "§7■ §5Ender Dragons §r§7are creatures capable of more potent magic but lack regeneration. Early game is going to be easier if you decide to become one since you're already in the end dimension.",
-  "dragon_species.dragonsurvival.dseda_ender_dragon.banner.desc": "§7■ §5Ender Dragons §r§7are creatures capable of more potent magic but lack regeneration. Early game is going to be easier if you decide to become one since you're already in the end dimension.",
+  "dragon_species.dragonsurvival.dseda_ender_dragon.altar.desc": "§7■ §5Ender Dragons §r§7are creatures capable of more potent magic but lack regeneration. Early game is going to be easier if you decide to become one since you're already in the end dimension. The modpack was designed with this option in mind.",
+  "dragon_species.dragonsurvival.dseda_ender_dragon.banner.desc": "§7■ §5Ender Dragons §r§7are creatures capable of more potent magic but lack regeneration. Early game is going to be easier if you decide to become one since you're already in the end dimension. The modpack was designed with this option in mind.",
   "dragon_ability.dragonsurvival.dseda_ender_breath": "Ender Breath",
   "dragon_ability.dragonsurvival.dseda_ender_breath.desc": "§7■ Deals magic damage to mobs in range. Damage scales with level. High damage output but low mana efficiency. \n\n§7■ Attack range scales with dragon growth. \n\n§7■ Holding a glass bottle will fill it up with your own breath.",
   "dragon_ability.dragonsurvival.dseda_ender_dragon_fireball": "Ender Fireball",

@@ -33,6 +33,9 @@
 			y: -0.5d
 		}
 		{
+			icon: {
+				id: "ae2:controller"
+			}
 			id: "7556B4286BE6DD31"
 			tasks: [
 				{

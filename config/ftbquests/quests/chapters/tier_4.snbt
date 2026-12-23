@@ -424,8 +424,8 @@
 				item: { count: 1, id: "mekanism:antiprotonic_nucleosynthesizer" }
 				type: "item"
 			}]
-			x: -12.5d
-			y: -4.5d
+			x: -11.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -439,8 +439,8 @@
 				item: { count: 1, id: "draconicevolution:awakened_draconium_block" }
 				type: "item"
 			}]
-			x: -11.0d
-			y: -6.0d
+			x: -9.5d
+			y: -7.5d
 		}
 		{
 			dependencies: [
@@ -454,8 +454,8 @@
 				item: { count: 1, id: "draconicevolution:awakened_crafting_injector" }
 				type: "item"
 			}]
-			x: -9.5d
-			y: -7.5d
+			x: -8.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["2B18D77E3EB2E6DA"]
@@ -467,37 +467,6 @@
 				type: "item"
 			}]
 			x: -11.0d
-			y: -9.0d
-		}
-		{
-			dependencies: ["47C59D83E23149FB"]
-			icon: {
-				id: "draconicevolution:basic_relay_crystal"
-			}
-			id: "6CC69FE4669D2984"
-			tasks: [
-				{
-					id: "26A598EC530FD9C0"
-					item: { count: 1, id: "draconicevolution:basic_io_crystal" }
-					type: "item"
-				}
-				{
-					id: "362828897A08F5B3"
-					item: { count: 1, id: "draconicevolution:basic_relay_crystal" }
-					type: "item"
-				}
-				{
-					id: "6F2BDCE2D71029E1"
-					item: { count: 1, id: "draconicevolution:basic_wireless_crystal" }
-					type: "item"
-				}
-				{
-					id: "6531E2C27CCFD905"
-					item: { count: 1, id: "draconicevolution:crystal_binder" }
-					type: "item"
-				}
-			]
-			x: -8.0d
 			y: -9.0d
 		}
 		{
@@ -513,7 +482,7 @@
 				type: "item"
 			}]
 			x: -12.5d
-			y: -7.5d
+			y: -10.5d
 		}
 		{
 			dependencies: ["1D4E70AB3F84E021"]
@@ -596,11 +565,18 @@
 		{
 			dependencies: ["2BC59E9B826FD628"]
 			id: "579404B4446A21DE"
-			tasks: [{
-				id: "16D1D2917D102DBD"
-				item: { count: 1, id: "mekanism:chargepad" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "16D1D2917D102DBD"
+					item: { count: 1, id: "mekanism:chargepad" }
+					type: "item"
+				}
+				{
+					id: "3ED565133EB1A8C4"
+					item: { count: 1, id: "mekanism:modification_station" }
+					type: "item"
+				}
+			]
 			x: -12.5d
 			y: -1.5d
 		}

@@ -14,13 +14,15 @@
 		{
 			dependencies: ["03227DA8CD52156C"]
 			id: "5F0F40D10D9F4964"
+			shape: "square"
+			size: 3.0d
 			tasks: [{
 				count: 12L
 				id: "792B743C0B02B6BF"
 				item: { count: 1, id: "minecraft:end_portal_frame" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 1.5d
 			y: 0.0d
 		}
 		{

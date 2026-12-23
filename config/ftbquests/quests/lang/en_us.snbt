@@ -96,11 +96,13 @@
 	quest.1307ACBDDFCFD7E0.title: "Envy 1"
 	quest.14030464169FBB36.quest_desc: ["Best chest in the game. No questions asked."]
 	quest.1438EA53603D6E78.quest_desc: ["Placing an egg on top of magma blocks will turn it into a fire dragon egg."]
+	quest.14AE9C8E794A0176.quest_desc: ["Lets you connect crystals to each other. Shift-click one crystal and do a regular click on an another crystal to connect them."]
 	quest.153629B726FE46D9.quest_desc: ["The primary ME cable, allows for connecting up to 8 network devices through it."]
 	quest.15CC2098D8626501.quest_desc: ["This machine lets you transmute certain items into other ones with antimatter. "]
 	quest.15CC2098D8626501.title: "Shoudln't it like... destroy these?"
 	quest.16877DECD5ABCE06.quest_desc: ["The loot table performs 1 roll."]
 	quest.16877DECD5ABCE06.title: "Sloth 4"
+	quest.173A8003D647E172.quest_desc: ["Can be used to establish multiple crystal connections to move energy over larger distances wirelessly."]
 	quest.175F4010F5872C9B.quest_desc: ["Using tom's simple storage you can gain an access to entirety of your storage from 1 place. Start from building an inventory connector which will create a network and link all adjacent storage blocks into one network."]
 	quest.175F4010F5872C9B.title: "Making storage simpler"
 	quest.17DCBA993E2DB67E.quest_desc: [
@@ -138,6 +140,7 @@
 	]
 	quest.1C552E38CDBA47CF.title: "Pi = 3"
 	quest.1C7FB21981415BC2.quest_desc: ["QIO is a wireless storage system added by mekanism. It doesn't consume energy to function and has potential for storing even more items, but it doesn't support auto-crafting unless you run hybrid networks. Higher tier items of QIO technology require late game materials."]
+	quest.1CD01877792CB6B8.quest_desc: ["Can be attached to machines to supply or take power and connected to other crystals."]
 	quest.1D4E70AB3F84E021.quest_desc: ["This machine will let you process sulfuric acid into hydrofluoric acid, also dissolving ores is the first step in quintupling ore yield"]
 	quest.1D4E70AB3F84E021.title: "Don't take a bath in it, okay?"
 	quest.1D7D1A2AB14231AD.quest_desc: ["Lets you lock slots inside of drawer to never change what items those can store."]
@@ -256,6 +259,7 @@
 	quest.3D39EF5F2C0E64DA.title: "Spinny power"
 	quest.3EA4A61325CFC8A4.quest_desc: ["The loot table performs 1 roll."]
 	quest.3EA4A61325CFC8A4.title: "Sloth 1"
+	quest.3ECA35E6B9DCE457.quest_desc: ["Like I/O crystals, except you don't have to connect these to machines at all, just pick which machines this crystal has to connect with wirelessly."]
 	quest.40C915CCB46762E6.quest_desc: ["Tier 3 wrath rituals can kidnap you some zombie villagers and tier 3 gluttony rituals can produce ominous bottles. You can make use of these to create conditions for a pillager raid."]
 	quest.40C915CCB46762E6.title: "Pillagers want to know your location."
 	quest.417700E4477ED9A0.quest_desc: [
@@ -398,6 +402,7 @@
 	quest.5780B51A049D58A2.quest_desc: ["This machine is used for separating isotopes by spinning them... very fast."]
 	quest.5780B51A049D58A2.title: "Just a really big mixer"
 	quest.579404B4446A21DE.quest_desc: ["Charge pad and modification stations let you charge and upgrade your meka suit further."]
+	quest.579404B4446A21DE.title: "Meka-workshop"
 	quest.57E256F41FDF4FF6.quest_desc: ["ME P2P tunnels can be used to condense multiple channels into one, letting you split up your network and be able to extract a lot of channels out of ME controller faces."]
 	quest.57E256F41FDF4FF6.title: "Channel preservation"
 	quest.57FC7BA6EA7F949A.quest_desc: ["Lets you merge drawers in a large area into 1, making it the access point through which you can insert items or attach an inventory cable connector to view all drawer contents in your storage network."]
@@ -526,7 +531,6 @@
 	quest.6C1ECF3412D5B77A.quest_desc: ["Placing an egg above y=200 altitude will cause it to turn into an aether egg over time."]
 	quest.6CA6E8645806C19E.quest_desc: ["Needed to begin the ritual of gaia. Center piece of the altar."]
 	quest.6CA6E8645806C19E.title: "Just a warmup boss"
-	quest.6CC69FE4669D2984.quest_desc: ["Draconic evolution crystals can be used to transfer energy effectively wirelessly between machines. I/O crystals can be connected to machines, relays can be used to transfer energy over vast distances and wireless energy crystals can inject energy into several machines directly over distance with no cables. Can come in handy when your processing infrastructure gets complicated and you got little space for energy cables."]
 	quest.6D581692208BE34F.quest_desc: [
 		"With chorus pickaxe, you can mine crying obsidian to construct your first void altar. Make sure to preserve a 3x3 platform of crying obsidian in the center of your starting island because it will be the base for the altar."
 		""

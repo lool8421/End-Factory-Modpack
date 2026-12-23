@@ -311,5 +311,65 @@
 			x: 3.5d
 			y: 2.0d
 		}
+		{
+			id: "173A8003D647E172"
+			tasks: [{
+				id: "4E9984461DDA0CCA"
+				item: { count: 1, id: "draconicevolution:basic_relay_crystal" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -8.0d
+		}
+		{
+			id: "3ECA35E6B9DCE457"
+			tasks: [{
+				id: "436BFFC899C8B199"
+				item: { count: 1, id: "draconicevolution:basic_wireless_crystal" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -8.0d
+		}
+		{
+			id: "1CD01877792CB6B8"
+			tasks: [{
+				id: "716F427CFFCCA103"
+				item: { count: 1, id: "draconicevolution:basic_io_crystal" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -8.0d
+		}
+		{
+			id: "5B458CAFB763FAE3"
+			tasks: [{
+				id: "46D9157B4E440253"
+				item: { count: 1, id: "draconicevolution:wyvern_relay_crystal" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			id: "679E31A4FCED3438"
+			tasks: [{
+				id: "34811DC5AA6A82F7"
+				item: { count: 1, id: "draconicevolution:draconic_relay_crystal" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			id: "14AE9C8E794A0176"
+			tasks: [{
+				id: "3DF0EA4A975942C5"
+				item: { count: 1, id: "draconicevolution:crystal_binder" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -7.0d
+		}
 	]
 }

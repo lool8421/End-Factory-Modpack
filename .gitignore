@@ -13,3 +13,4 @@ usercache.json
 usernamecache.json
 downloads/
 simplebackups/
+*.bak

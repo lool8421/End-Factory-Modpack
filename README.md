@@ -7,6 +7,8 @@
 - remove the doubled end crystal recipe
 - remove double iron chests mod due to a dupe risk (suspicious behavior with storage mods)
 - resolve recipe conflict between copper chest upgrade and energy acceptor
+- swap amounts for blocks in terrasteel crafting plate thing
+- make tier 4 resources quest not ask for draconium ore
 
 ### early game balances:
 - make envy rituals start off even slimmer, by giving it even less weight on the flowers to make it less rng depndent
@@ -18,6 +20,7 @@
 - make netherite smithing templates obtainable 
 - make certain structure exclusive items obtainable such as heavy cores, tridents through sloth rituals
 - remove liquid ethene bucket requirement from the condensator quest
+- remove ancient debris crushing recipe
 
 ### misc changes:
 - add some gravestone mod so obsidian is less likely to be lost early on

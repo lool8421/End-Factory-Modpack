@@ -5,6 +5,21 @@
       "rolls": 3,
       "entries": [
 
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_wart",
+          "weight": 100,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+
         {"type": "minecraft:item",
           "name": "minecraft:cactus",
           "weight": 100,
@@ -531,24 +546,32 @@
           "name": "minecraft:mushroom_stem",
           "weight": 250,
           "functions": [{"function": "minecraft:set_count", "count": {
-            "min": 2,
-            "max": 8
+            "min": 4,
+            "max": 12
           }}]},
 
         {"type": "minecraft:item",
           "name": "minecraft:brown_mushroom_block",
           "weight": 250,
           "functions": [{"function": "minecraft:set_count", "count": {
-            "min": 2,
-            "max": 8
+            "min": 4,
+            "max": 12
           }}]},
 
         {"type": "minecraft:item",
           "name": "minecraft:red_mushroom_block",
           "weight": 250,
           "functions": [{"function": "minecraft:set_count", "count": {
+            "min": 4,
+            "max": 12
+          }}]},
+
+                  {"type": "minecraft:item",
+          "name": "minecraft:chorus_flower",
+          "weight": 100,
+          "functions": [{"function": "minecraft:set_count", "count": {
             "min": 2,
-            "max": 8
+            "max": 3
           }}]}
       ]
     }

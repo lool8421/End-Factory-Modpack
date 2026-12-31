@@ -27,6 +27,10 @@
 	exchange = 0
 	#Allow wand upgrading by putting the wand together with a wand core in a crafting grid.
 	upgradeable = false
+	#Wand blueprint block limit (0 to disable blueprint core)
+	# Default: 5
+	# Range: > 0
+	blueprint = 5
 
 [stone_wand]
 	#Wand durability
@@ -51,6 +55,10 @@
 	exchange = 0
 	#Allow wand upgrading by putting the wand together with a wand core in a crafting grid.
 	upgradeable = false
+	#Wand blueprint block limit (0 to disable blueprint core)
+	# Default: 9
+	# Range: > 0
+	blueprint = 9
 
 [copper_wand]
 	#Wand durability
@@ -75,6 +83,10 @@
 	exchange = 5
 	#Allow wand upgrading by putting the wand together with a wand core in a crafting grid.
 	upgradeable = true
+	#Wand blueprint block limit (0 to disable blueprint core)
+	# Default: 18
+	# Range: > 0
+	blueprint = 18
 
 [iron_wand]
 	#Wand durability
@@ -99,6 +111,10 @@
 	exchange = 9
 	#Allow wand upgrading by putting the wand together with a wand core in a crafting grid.
 	upgradeable = true
+	#Wand blueprint block limit (0 to disable blueprint core)
+	# Default: 27
+	# Range: > 0
+	blueprint = 27
 
 [gold_wand]
 	#Wand durability
@@ -123,6 +139,10 @@
 	exchange = 15
 	#Allow wand upgrading by putting the wand together with a wand core in a crafting grid.
 	upgradeable = true
+	#Wand blueprint block limit (0 to disable blueprint core)
+	# Default: 60
+	# Range: > 0
+	blueprint = 60
 
 [diamond_wand]
 	#Wand durability
@@ -147,6 +167,10 @@
 	exchange = 25
 	#Allow wand upgrading by putting the wand together with a wand core in a crafting grid.
 	upgradeable = true
+	#Wand blueprint block limit (0 to disable blueprint core)
+	# Default: 128
+	# Range: > 0
+	blueprint = 128
 
 [netherite_wand]
 	#Wand durability
@@ -171,6 +195,10 @@
 	exchange = 75
 	#Allow wand upgrading by putting the wand together with a wand core in a crafting grid.
 	upgradeable = true
+	#Wand blueprint block limit (0 to disable blueprint core)
+	# Default: 512
+	# Range: > 0
+	blueprint = 512
 
 [infinity_wand]
 	#Wand block limit
@@ -191,6 +219,10 @@
 	exchange = 81
 	#Allow wand upgrading by putting the wand together with a wand core in a crafting grid.
 	upgradeable = true
+	#Wand blueprint block limit (0 to disable blueprint core)
+	# Default: 1024
+	# Range: > 0
+	blueprint = 1024
 
 [misc]
 	#Block limit for Infinity Wand used in creative mode
@@ -202,8 +234,8 @@
 	# Range: > 0
 	MaxRange = 100
 	#Number of operations that can be undone
-	# Default: 3
-	# Range: > 0
+	# Default: 20
+	# Range: 0 ~ 100
 	UndoHistory = 3
 	#Place blocks below you while falling > 10 blocks with angel core (Can be used to save you from drops/the void)
 	AngelFalling = false

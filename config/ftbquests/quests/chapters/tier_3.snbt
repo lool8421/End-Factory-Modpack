@@ -307,11 +307,6 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "7BB59927195C5173"
-					item: { count: 1, id: "draconicevolution:overworld_draconium_ore" }
-					type: "item"
-				}
-				{
 					id: "4E9D8EF67A6C855B"
 					item: { count: 1, id: "minecraft:ancient_debris" }
 					type: "item"
@@ -545,13 +540,13 @@
 					type: "item"
 				}
 				{
-					count: 5L
+					count: 4L
 					id: "5B44A04648A5B573"
 					item: { count: 1, id: "minecraft:lapis_block" }
 					type: "item"
 				}
 				{
-					count: 4L
+					count: 5L
 					id: "40CD581BD9B679F1"
 					item: { count: 1, id: "botania:livingrock" }
 					type: "item"
@@ -616,8 +611,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 1.5d
+			x: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["732003AF8861CDBF"]
@@ -697,23 +692,19 @@
 				id: "mekanism:rotary_condensentrator"
 			}
 			id: "33A1761A40F0E12B"
-			tasks: [
-				{
-					id: "058652AE326EB545"
-					item: { count: 1, id: "mekanism:ethene_bucket" }
-					type: "item"
-				}
-				{
-					id: "7386630F07CCF64F"
-					item: { count: 1, id: "mekanism:rotary_condensentrator" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7386630F07CCF64F"
+				item: { count: 1, id: "mekanism:rotary_condensentrator" }
+				type: "item"
+			}]
 			x: 4.0d
 			y: 6.0d
 		}
 		{
-			dependencies: ["6393521617DB8537"]
+			dependencies: [
+				"6393521617DB8537"
+				"329B16CAA102B41B"
+			]
 			icon: {
 				id: "dragonsurvival:dragon_soul"
 			}

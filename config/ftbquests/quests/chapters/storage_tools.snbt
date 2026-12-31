@@ -259,7 +259,6 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			id: "274A244E9F1F3E1B"
 			tasks: [{
 				id: "47CA7BFAA49FDBD5"
@@ -270,7 +269,6 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			id: "46D7AFF78112FC73"
 			tasks: [{
 				id: "28A0BE4DA2AEE01E"
@@ -281,7 +279,6 @@
 			y: -5.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			icon: {
 				id: "ae2:export_bus"
 			}
@@ -355,7 +352,6 @@
 			y: -9.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			icon: {
 				id: "ae2:crafting_accelerator"
 			}
@@ -381,7 +377,6 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			icon: {
 				id: "ae2:molecular_assembler"
 			}
@@ -435,7 +430,6 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			icon: {
 				id: "ae2:energy_cell"
 			}
@@ -456,7 +450,6 @@
 			y: -5.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			icon: {
 				id: "ae2:blank_pattern"
 			}
@@ -482,7 +475,6 @@
 			y: -4.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			id: "10B6D0A48A51F9DB"
 			tasks: [{
 				id: "06E7871A7FB17595"
@@ -493,7 +485,6 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			id: "75C3E074D3264D6A"
 			tasks: [{
 				id: "50DEA14590B2BF27"
@@ -504,7 +495,6 @@
 			y: -5.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			icon: {
 				id: "ae2:wireless_crafting_terminal"
 			}
@@ -525,7 +515,6 @@
 			y: -4.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			id: "4211BB839193CFC1"
 			tasks: [{
 				id: "260FC9357A41D8C7"
@@ -657,7 +646,7 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
+			dependencies: ["153629B726FE46D9"]
 			id: "736B1817B2971F19"
 			tasks: [{
 				id: "6F9B71ED39C21AC2"
@@ -679,7 +668,6 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			icon: {
 				id: "ae2:me_p2p_tunnel"
 			}
@@ -711,7 +699,6 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["7ED83583BE3AD4CD"]
 			id: "30B6F1C423E9253A"
 			tasks: [{
 				id: "3441C0CE080796B9"

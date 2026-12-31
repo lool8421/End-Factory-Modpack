@@ -2,7 +2,7 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "rolls": 4,
+      "rolls": 3,
       "entries": [
         {
           "type": "minecraft:item",
@@ -79,7 +79,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -96,7 +96,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -113,7 +113,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -130,7 +130,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -147,7 +147,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -164,7 +164,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -181,7 +181,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -215,7 +215,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -232,7 +232,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -249,7 +249,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -266,7 +266,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {"min": 2, "max": 3}
+              "count": {"min": 1, "max": 2}
             },
             {
               "function": "minecraft:set_components",
@@ -432,7 +432,7 @@
         {
           "type": "minecraft:item",
           "name": "thevoidcult:mob_pearl",
-          "weight": 500,
+          "weight": 1000,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -442,6 +442,26 @@
               "function": "minecraft:set_components",
               "components": {
                 "thevoidcult:stored_entity": "minecraft:endermite"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thevoidcult:mob_pearl",
+          "weight": 150,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 1
+              }
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "thevoidcult:stored_entity": "minecraft:breeze"
               }
             }
           ]

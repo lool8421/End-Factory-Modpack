@@ -12,8 +12,8 @@
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 2,
-                "max": 8
+                "min": 5,
+                "max": 16
               }
             }
           ]
@@ -26,8 +26,8 @@
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 2,
-                "max": 8
+                "min": 5,
+                "max": 16
               }
             }
           ]
@@ -41,7 +41,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 5
               }
             }
           ]
@@ -54,8 +54,8 @@
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 2,
-                "max": 8
+                "min": 5,
+                "max": 16
               }
             }
           ]
@@ -68,8 +68,8 @@
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 2,
-                "max": 8
+                "min": 5,
+                "max": 16
               }
             }
           ]
@@ -83,7 +83,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -97,7 +97,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -111,7 +111,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -125,7 +125,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -139,7 +139,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -153,7 +153,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -167,7 +167,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -181,7 +181,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -195,7 +195,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 5
               }
             }
           ]
@@ -209,7 +209,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 5
               }
             }
           ]
@@ -217,13 +217,13 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:obsidian",
-          "weight": 1000,
+          "weight": 300,
           "functions": [
             {
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 3
               }
             }
           ]
@@ -237,7 +237,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 5
               }
             }
           ]
@@ -251,7 +251,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 5
               }
             }
           ]
@@ -259,7 +259,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:crying_obsidian",
-          "weight": 1000,
+          "weight": 300,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -273,7 +273,7 @@
         {
           "type": "minecraft:item",
           "name": "thevoidcult:volatile_portal_matter_block",
-          "weight": 100,
+          "weight": 25,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -307,7 +307,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -321,7 +321,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 6
               }
             }
           ]
@@ -335,7 +335,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 5
               }
             }
           ]
@@ -348,8 +348,8 @@
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 2,
-                "max": 8
+                "min": 3,
+                "max": 10
               }
             }
           ]
@@ -363,7 +363,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 5
               }
             }
           ]
@@ -377,7 +377,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 5
               }
             }
           ]
@@ -391,7 +391,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 4
+                "max": 5
               }
             }
           ]
@@ -405,7 +405,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 5
               }
             }
           ]
@@ -419,7 +419,7 @@
               "function": "minecraft:set_count",
               "count": {
                 "min": 1,
-                "max": 2
+                "max": 3
               }
             }
           ]

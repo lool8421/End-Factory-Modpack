@@ -32,8 +32,24 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:air",
-          "weight": 2500
+          "weight": 5000
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thevoidcult:warped_iron_block",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
         }
+
+        
       ]
     }
   ]

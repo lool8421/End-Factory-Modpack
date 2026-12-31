@@ -78,12 +78,42 @@
 			y: -1.5d
 		}
 		{
+			icon: {
+				id: "tconstruct:materials_and_you"
+			}
 			id: "35E2436B5CEFB13A"
-			tasks: [{
-				id: "02AF353D4D39D215"
-				item: { count: 1, id: "tconstruct:materials_and_you" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "02AF353D4D39D215"
+					item: { count: 1, id: "tconstruct:materials_and_you" }
+					type: "item"
+				}
+				{
+					id: "18860E457E67B01C"
+					item: { count: 1, id: "tconstruct:tinkers_gadgetry" }
+					type: "item"
+				}
+				{
+					id: "015BF3719F4C465B"
+					item: { count: 1, id: "tconstruct:puny_smelting" }
+					type: "item"
+				}
+				{
+					id: "3227FDD23ED1E9E4"
+					item: { count: 1, id: "tconstruct:mighty_smelting" }
+					type: "item"
+				}
+				{
+					id: "52F5E351629E8C22"
+					item: { count: 1, id: "tconstruct:fantastic_foundry" }
+					type: "item"
+				}
+				{
+					id: "087DE290374F3EFD"
+					item: { count: 1, id: "tconstruct:encyclopedia" }
+					type: "item"
+				}
+			]
 			x: -0.5d
 			y: -3.0d
 		}

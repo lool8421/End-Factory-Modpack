@@ -137,6 +137,7 @@ key_key.modernfix.config:key.keyboard.unknown
 key_key.configured.open_mod_list:key.keyboard.unknown
 key_key.guideme.guide:key.keyboard.g
 key_chloride.zoom:key.keyboard.unknown
+key_key.papyrus.configs:key.keyboard.unknown
 key_key.dragonmounts.flight_descent:key.keyboard.z
 key_key.dragonmounts.camera_flight:key.keyboard.f6
 key_key.freelookneoforge.freelook:key.keyboard.y
@@ -275,6 +276,8 @@ key_key.jei.closeRecipeGui:key.keyboard.escape
 key_key.jei.copy.recipe.id:key.keyboard.unknown
 key_key.constructionwand.void_sack_toggle:key.keyboard.m
 key_key.constructionwand.wand_undo:key.keyboard.k
+key_key.constructionwand.wheel:key.keyboard.r
+key_key.constructionwand.wand_redo:key.keyboard.j
 key_key.constructionwand.exchange_select:key.keyboard.keypad.7
 soundCategory_master:0.51
 soundCategory_music:1.0

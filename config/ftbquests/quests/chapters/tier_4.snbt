@@ -476,11 +476,18 @@
 			}
 			id: "27B541EAE8915F8E"
 			size: 1.5d
-			tasks: [{
-				id: "66462E987CE6107F"
-				item: { count: 1, id: "draconicevolution:small_chaos_frag" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "66462E987CE6107F"
+					item: { count: 1, id: "draconicevolution:small_chaos_frag" }
+					type: "item"
+				}
+				{
+					id: "6E640655F8A222C6"
+					item: { count: 1, id: "draconicevolution:overworld_draconium_ore" }
+					type: "item"
+				}
+			]
 			x: -12.5d
 			y: -10.5d
 		}
@@ -564,6 +571,9 @@
 		}
 		{
 			dependencies: ["2BC59E9B826FD628"]
+			icon: {
+				id: "mekanism:modification_station"
+			}
 			id: "579404B4446A21DE"
 			tasks: [
 				{
@@ -582,6 +592,9 @@
 		}
 		{
 			dependencies: ["68A73CA76DACCA2D"]
+			icon: {
+				id: "mekanism:supercharged_coil"
+			}
 			id: "4A126F88C675E437"
 			tasks: [
 				{

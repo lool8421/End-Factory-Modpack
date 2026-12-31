@@ -32,7 +32,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:air",
-          "weight": 2500
+          "weight": 5000
         }
       ]
     }

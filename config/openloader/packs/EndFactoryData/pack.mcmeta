@@ -84,6 +84,14 @@
       {
         "namespace": "dragonsurvival",
         "path": "advancement/.*/be_dragon.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/end_crystal.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/beacon.json"
       }
     ]
   }

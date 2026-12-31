@@ -59,6 +59,8 @@ struct GeneratedQuest {
 struct ItemDetails {
     int minimum = 1;
     int maximum = 1;
+    int enchantingLevel = 0;
+    bool hasEnchantingLevel = false;
     std::string storedEntity;
 };
 
@@ -322,12 +324,30 @@ ItemDetails parseItemDetails(const Json& entry) {
                     }
                     details.storedEntity = entity->get<std::string>();
                 }
-            } else if (type != "minecraft:enchant_with_levels") {
+            } else if (type == "minecraft:enchant_with_levels") {
+                if (details.hasEnchantingLevel) {
+                    throw std::runtime_error(
+                        "Loot entry contains multiple enchant_with_levels functions");
+                }
+                details.enchantingLevel =
+                    requiredInteger(function.at("levels"), "enchant_with_levels.levels");
+                details.hasEnchantingLevel = true;
+            } else {
                 throw std::runtime_error("Unsupported loot function: " + type);
             }
         }
     }
     return details;
+}
+
+std::string enchantedBookDisplayName(int enchantingLevel) {
+    if (enchantingLevel <= 10) {
+        return "Enchanted Book (weak)";
+    }
+    if (enchantingLevel <= 20) {
+        return "Enchanted Book (medium)";
+    }
+    return "Enchanted Book (strong)";
 }
 
 Task makeCheckmarkTask(const std::string& title, const std::string& id) {
@@ -344,9 +364,13 @@ Task makeItemTask(const Json& entry, const std::string& ritual, int tier,
                   const std::string& id) {
     const std::string sourceItemId = entry.at("name").get<std::string>();
     const bool isAir = sourceItemId == "minecraft:air";
-    const std::string itemId = isAir ? "minecraft:barrier" : sourceItemId;
     const int weight = requiredInteger(entry.at("weight"), "weight");
     const ItemDetails details = parseItemDetails(entry);
+    const bool isEnchantedBook =
+        sourceItemId == "minecraft:book" && details.hasEnchantingLevel;
+    const std::string itemId =
+        isAir ? "minecraft:barrier"
+              : isEnchantedBook ? "minecraft:enchanted_book" : sourceItemId;
     const bool isMobPearl = itemId == "thevoidcult:mob_pearl";
     if (isMobPearl && details.storedEntity.empty()) {
         throw std::runtime_error("Mob pearl entry is missing its stored_entity component in " +
@@ -364,10 +388,16 @@ Task makeItemTask(const Json& entry, const std::string& ritual, int tier,
         amount = std::to_string(details.minimum) + "-" + std::to_string(details.maximum);
     }
 
-    const std::string displayName =
-        isAir ? "Nothing"
-              : isMobPearl ? "Mob Pearl - " + itemDisplayName(details.storedEntity)
-                           : itemDisplayName(itemId);
+    std::string displayName;
+    if (isAir) {
+        displayName = "Nothing";
+    } else if (isEnchantedBook) {
+        displayName = enchantedBookDisplayName(details.enchantingLevel);
+    } else if (isMobPearl) {
+        displayName = "Mob Pearl - " + itemDisplayName(details.storedEntity);
+    } else {
+        displayName = itemDisplayName(itemId);
+    }
     std::string title = displayName + " - Weight: " + std::to_string(weight);
     if (!isAir) {
         title += ", Amount: " + amount;

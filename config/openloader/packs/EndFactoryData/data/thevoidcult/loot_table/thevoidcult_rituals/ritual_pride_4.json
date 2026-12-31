@@ -17,8 +17,8 @@
           "name": "minecraft:chorus_flower",
           "weight": 100,
           "functions": [{"function": "minecraft:set_count", "count": {
-            "min": 1,
-            "max": 2
+            "min": 3,
+            "max": 5
           }}]},
 
         {"type": "minecraft:item",
@@ -617,24 +617,24 @@
           "name": "minecraft:mushroom_stem",
           "weight": 250,
           "functions": [{"function": "minecraft:set_count", "count": {
-            "min": 2,
-            "max": 8
+            "min": 5,
+            "max": 14
           }}]},
 
         {"type": "minecraft:item",
           "name": "minecraft:brown_mushroom_block",
           "weight": 250,
           "functions": [{"function": "minecraft:set_count", "count": {
-            "min": 2,
-            "max": 8
+            "min": 5,
+            "max": 14
           }}]},
 
         {"type": "minecraft:item",
           "name": "minecraft:red_mushroom_block",
           "weight": 250,
           "functions": [{"function": "minecraft:set_count", "count": {
-            "min": 2,
-            "max": 8
+            "min": 5,
+            "max": 14
           }}]}
       ]
     }

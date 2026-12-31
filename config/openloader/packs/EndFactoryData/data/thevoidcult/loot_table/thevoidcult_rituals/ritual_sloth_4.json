@@ -43,6 +43,20 @@
           "type": "minecraft:item",
           "name": "botania:terrasteel_ingot",
           "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "thevoidcult:ender_effigy",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
         }
       ]
     }

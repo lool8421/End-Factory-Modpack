@@ -138,16 +138,16 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:pillager": true
-			"minecraft:vindicator": true
-			"minecraft:ravager": true
+			"minecraft:evoker": true
 			"minecraft:endermite": true
-			"alexsmobs:cosmic_cod": true
+			"minecraft:witch": true
 			"thevoidcult:enderman_cultist": true
 			"minecraft:villager": true
-			"minecraft:witch": true
+			"minecraft:pillager": true
+			"minecraft:ravager": true
+			"alexsmobs:cosmic_cod": true
 			"dragonmounts:dragon": true
-			"minecraft:evoker": true
+			"minecraft:vindicator": true
 			"minecraft:enderman": true
 		}
 		
